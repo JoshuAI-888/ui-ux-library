@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Joshua UI/UX Library — live demos</title>
+<style>
+:root{--bg:#0f1115;--card:#171a21;--ink:#e8eaf0;--mut:#9aa3b2;--acc:#5eead4;--acc2:#fbbf24;--line:#262b36;--bad:#f87171}
+*{box-sizing:border-box}body{margin:0;font:16px/1.55 system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+header{padding:28px 20px 8px;max-width:1200px;margin:auto}
+h1{font-size:28px;margin:0 0 6px}header p{color:var(--mut);max-width:70ch}
+.controls{position:sticky;top:0;background:var(--bg);padding:12px 20px;z-index:5;border-bottom:1px solid var(--line)}
+.controls .wrap{max-width:1200px;margin:auto;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+input[type=search]{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:9px 12px;font-size:16px;min-width:200px}
+.chip{background:var(--card);color:var(--mut);border:1px solid var(--line);border-radius:999px;padding:7px 13px;cursor:pointer;font-size:14px}
+.chip[aria-pressed=true]{background:var(--acc);color:#06231d;border-color:var(--acc);font-weight:600}
+main{max-width:1200px;margin:auto;padding:20px;display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:8px}
+.card h3{margin:0;font-size:17px}.src{color:var(--acc);font-size:13px}.how{color:var(--mut);font-size:14px;margin:0}
+.stage{background:#10131a;border:1px dashed var(--line);border-radius:12px;min-height:110px;display:grid;place-items:center;padding:16px;overflow:hidden;position:relative}
+details{font-size:13px}summary{cursor:pointer;color:var(--mut)}pre{white-space:pre-wrap;word-break:break-word;background:#0b0d11;padding:10px;border-radius:8px;max-height:180px;overflow:auto}
+button.act{background:var(--acc);color:#06231d;border:0;border-radius:10px;padding:10px 18px;font-weight:600;cursor:pointer;font-size:15px}
+button.ghost{background:transparent;color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:9px 16px;cursor:pointer}
+:focus-visible{outline:3px solid var(--acc2);outline-offset:2px}
+.num{font-variant-numeric:tabular-nums;font-size:34px;font-weight:700}
+/* tilt */ .tilt{transition:transform .35s cubic-bezier(.2,1.4,.3,1);background:linear-gradient(135deg,#134e4a,#0f766e);padding:22px 30px;border-radius:14px;font-weight:700}
+.tilt:hover{transform:perspective(500px) rotateX(10deg) rotateY(-12deg) scale(1.04)}
+.pop{display:inline-block}.pop.go{animation:pop .45s cubic-bezier(.2,1.6,.3,1)}@keyframes pop{40%{transform:scale(1.35)}}
+.swap span{display:inline-block;transition:.3s}.swap:hover span{transform:translateY(-3px);color:var(--acc)}
+.gooey{width:54px;height:54px;border-radius:50%;background:var(--acc);color:#06231d;font-size:28px;border:0;cursor:pointer;transition:.4s cubic-bezier(.3,1.6,.4,1)}
+.gooey:hover{border-radius:38% 62% 55% 45%/48% 40% 60% 52%;transform:rotate(90deg) scale(1.1)}
+.iconswap{font-size:30px;background:none;border:0;cursor:pointer;color:var(--ink)}
+.check{width:64px;height:64px}.check circle{fill:none;stroke:var(--acc);stroke-width:3;stroke-dasharray:190;stroke-dashoffset:60;transition:.6s}
+.check path{fill:none;stroke:var(--acc);stroke-width:4;stroke-linecap:round;stroke-dasharray:50;stroke-dashoffset:50;transition:.4s .35s}
+.stage:hover .check circle,.stage:hover .check path{stroke-dashoffset:0}
+.avatars{display:flex}.avatars i{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,#0f766e,#5eead4);border:3px solid var(--card);display:grid;place-items:center;font-style:normal;font-weight:700;color:#06231d;margin-left:-10px;transition:.3s}
+.avatars i:hover{transform:translateY(-8px) scale(1.12);z-index:2}
+.stack{position:relative;width:150px;height:96px}.stack i{position:absolute;inset:0;border-radius:12px;background:#134e4a;transition:.4s cubic-bezier(.2,1.3,.3,1);display:grid;place-items:center;font-style:normal}
+.stack i:nth-child(2){background:#155e56;transform:rotate(-4deg)}.stack i:nth-child(3){background:#0f766e}
+.stack:hover i:nth-child(1){transform:translate(-46px,8px) rotate(-9deg)}.stack:hover i:nth-child(3){transform:translate(46px,8px) rotate(9deg)}
+.shake.go{animation:shake .4s}@keyframes shake{20%,60%{transform:translateX(-7px)}40%,80%{transform:translateX(7px)}}
+.err{color:var(--bad);font-size:14px}
+.field{display:flex;align-items:center;background:#0b0d11;border:1px solid var(--line);border-radius:10px;padding:4px 6px 4px 12px}
+.field input{background:none;border:0;color:var(--ink);font-size:16px;outline:none;width:150px}
+.field button{background:none;border:0;color:var(--mut);cursor:pointer;font-size:16px;opacity:0;transition:.25s}
+.field:focus-within button{opacity:1}
+.skel{width:220px}.skel i{display:block;height:14px;border-radius:7px;margin:8px 0;background:linear-gradient(90deg,#1e242f 25%,#2b3342 50%,#1e242f 75%);background-size:200% 100%;animation:shim 1.2s infinite}
+@keyframes shim{to{background-position:-200% 0}}
+.reveal span{display:inline-block;opacity:.25;transform:translateY(14px);transition:.5s}
+.stage:hover .reveal span{opacity:1;transform:none}
+.shimmer{background:linear-gradient(90deg,var(--mut),#fff,var(--mut));background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shim 2s infinite;font-weight:700;font-size:20px}
+.menu{position:relative}.menu ul{position:absolute;left:0;top:110%;margin:0;padding:6px;list-style:none;background:#1c212b;border:1px solid var(--line);border-radius:12px;min-width:170px;transform-origin:top left;transform:scale(.7);opacity:0;pointer-events:none;transition:.28s cubic-bezier(.2,1.4,.3,1)}
+.menu.open ul{transform:scale(1);opacity:1;pointer-events:auto}.menu li{padding:7px 10px;border-radius:8px}.menu li:hover{background:#262d3b}
+.toast{position:absolute;bottom:12px;left:50%;transform:translate(-50%,80px);background:#1c212b;border:1px solid var(--line);padding:10px 16px;border-radius:12px;transition:.45s cubic-bezier(.2,1.3,.3,1);white-space:nowrap}
+.toast.show{transform:translate(-50%,0)}
+.like{background:none;border:0;font-size:34px;cursor:pointer;color:var(--mut);transition:.3s cubic-bezier(.2,1.8,.3,1)}
+.like.on{color:#fb7185;transform:scale(1.25)}
+.learn .arr{display:inline-block;transition:.3s}.learn:hover .arr{transform:translateX(6px)}
+.cbox{display:flex;gap:10px;align-items:center;cursor:pointer}.cbox i{width:26px;height:26px;border:2px solid var(--mut);border-radius:8px;display:grid;place-items:center;color:#06231d;font-style:normal;transition:.25s}
+.cbox.on i{background:var(--acc);border-color:var(--acc)}
+/* Den */
+.relay{overflow:hidden}.relay .arr{display:inline-block;transition:.35s}.relay:hover .arr{transform:translateX(4px)}
+.roll{overflow:hidden;height:1.3em;display:inline-block;vertical-align:bottom}.roll b{display:block;transition:.4s cubic-bezier(.2,1.2,.3,1)}
+.rollwrap:hover .roll b{transform:translateY(-1.3em)}
+.square{position:relative;overflow:hidden;z-index:0}.square::before{content:"";position:absolute;inset:0;background:var(--acc2);transform:scaleX(0);transform-origin:left;transition:.4s;z-index:-1}
+.square:hover::before{transform:scaleX(1)}
+.trace{position:relative;padding:12px 22px;background:none;border:0;color:var(--ink);cursor:pointer}
+.trace svg{position:absolute;inset:0;width:100%;height:100%}.trace rect{fill:none;stroke:var(--acc);stroke-width:2;stroke-dasharray:400;stroke-dashoffset:400;transition:.7s}
+.trace:hover rect{stroke-dashoffset:0}
+.brackets{font-size:20px}.brackets b{color:var(--acc);display:inline-block;transition:.35s}
+.brackets:hover b:first-child{transform:translateX(-6px)}.brackets:hover b:last-child{transform:translateX(6px)}
+.plus{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:26px;cursor:pointer;transition:.4s cubic-bezier(.2,1.4,.3,1)}
+.plus:hover{transform:rotate(135deg);background:var(--acc);color:#06231d}
+.underline{background:none;border:0;color:var(--ink);font-size:18px;cursor:pointer;padding:4px}
+.underline span{background:linear-gradient(var(--acc),var(--acc)) left bottom/0 3px no-repeat;transition:background-size .45s;padding-bottom:3px}
+.underline:hover span{background-size:100% 3px}
+.pillnav{position:relative;display:flex;background:#0b0d11;border-radius:999px;padding:4px}
+.pillnav button{position:relative;z-index:1;background:none;border:0;color:var(--mut);padding:8px 16px;cursor:pointer;font-size:15px}
+.pillnav button.on{color:#06231d;font-weight:700}
+.pillnav .pill{position:absolute;top:4px;bottom:4px;background:var(--acc);border-radius:999px;transition:.4s cubic-bezier(.2,1.3,.3,1)}
+.odo{display:flex;gap:2px}.odo .col{height:1.2em;overflow:hidden;font-size:36px;font-weight:700;font-variant-numeric:tabular-nums}
+.odo .col b{display:block;transition:transform .8s cubic-bezier(.2,1,.3,1);line-height:1.2em}
+.splitbtn{display:flex}.splitbtn button:first-child{border-radius:10px 0 0 10px}.splitbtn button:last-child{border-radius:0 10px 10px 0;border-left:1px solid #06231d33}
+.stamp{width:76px;height:76px;border:3px dashed var(--acc2);border-radius:50%;display:grid;place-items:center;color:var(--acc2);font-weight:700;animation:spin 9s linear infinite;text-align:center;font-size:12px}
+@keyframes spin{to{transform:rotate(360deg)}}
+.focusline input{background:none;border:0;border-bottom:2px solid var(--line);color:var(--ink);font-size:16px;padding:8px 2px;outline:none;background-image:linear-gradient(var(--acc),var(--acc));background-size:0 2px;background-repeat:no-repeat;background-position:left bottom;transition:background-size .45s}
+.focusline input:focus{background-size:100% 2px}
+.ticket{display:flex;justify-content:space-between;width:230px;background:#1c212b;border-radius:12px;padding:12px 16px;transition:.4s}
+.ticket:hover{transform:rotate(-2deg) translateY(-4px);box-shadow:0 12px 24px #0008}
+.marquee{overflow:hidden;white-space:nowrap;width:100%}.marquee div{display:inline-block;animation:mq 9s linear infinite;font-weight:700}
+@keyframes mq{to{transform:translateX(-50%)}}
+.footer-reveal{width:100%;text-align:center}.footer-reveal .big{font-size:34px;font-weight:800;background:linear-gradient(180deg,#fff,#5eead455);-webkit-background-clip:text;background-clip:text;color:transparent}
+/* seed */
+.sheetwrap{width:200px;height:130px;background:#0b0d11;border-radius:14px;position:relative;overflow:hidden}
+.sheet{position:absolute;left:0;right:0;bottom:0;height:78px;background:#1c212b;border-radius:16px 16px 0 0;transform:translateY(46px);transition:.5s cubic-bezier(.2,1.25,.3,1);padding:8px 14px}
+.sheet::before{content:"";display:block;width:40px;height:5px;border-radius:3px;background:var(--mut);margin:0 auto 8px}
+.sheetwrap:hover .sheet{transform:none}
+.tip{position:relative}.tip em{position:absolute;bottom:130%;left:50%;transform:translateX(-50%) scale(.6);transform-origin:bottom center;background:#1c212b;border:1px solid var(--line);padding:6px 12px;border-radius:10px;font-style:normal;white-space:nowrap;opacity:0;transition:.3s cubic-bezier(.2,1.5,.3,1)}
+.tip:hover em,.tip:focus-within em{opacity:1;transform:translateX(-50%) scale(1)}
+.dots{display:flex;gap:6px;background:#1c212b;padding:12px 16px;border-radius:18px}.dots i{width:9px;height:9px;border-radius:50%;background:var(--mut);animation:bob 1s infinite}
+.dots i:nth-child(2){animation-delay:.15s}.dots i:nth-child(3){animation-delay:.3s}
+@keyframes bob{30%{transform:translateY(-6px);background:var(--acc)}}
+.cartwrap{position:relative;width:230px;height:110px}.cart{position:absolute;right:8px;bottom:8px;font-size:30px}
+.fly{position:absolute;left:8px;bottom:14px;width:20px;height:20px;border-radius:50%;background:var(--acc2);opacity:0}
+.fly.go{animation:arc .8s cubic-bezier(.3,.7,.4,1)}@keyframes arc{0%{opacity:1}60%{transform:translate(95px,-72px) scale(.8);opacity:1}100%{transform:translate(185px,-16px) scale(.4);opacity:0}}
+.submit{transition:.35s;min-width:150px}.submit.busy{min-width:52px;border-radius:999px}
+.ptr{text-align:center;color:var(--mut)}.ptr .ring{width:44px;height:44px;border:3px solid var(--line);border-top-color:var(--acc);border-radius:50%;margin:0 auto 8px;animation:spin 1.1s linear infinite}
+.press{transition:.15s}.press:active{transform:scale(.95)}
+.stagger li{opacity:0;transform:translateY(10px);transition:.4s}.stage:hover .stagger li{opacity:1;transform:none}
+.scale-demo div{background:#134e4a;border-radius:6px;margin-bottom:4px;color:#d1fae5;font-size:12px;padding:2px 8px}
+.state{border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center;width:230px}
+.age{text-align:center}.age .val{font-size:40px;font-weight:800;font-variant-numeric:tabular-nums}
+.age input[type=range]{width:210px;accent-color:var(--acc)}
+/* dashboard / hero / type */
+.kpi{width:230px;background:linear-gradient(150deg,#ffffff14,#ffffff05);backdrop-filter:blur(8px);border:1px solid #ffffff22;border-radius:16px;padding:16px}
+.kpi small{color:var(--mut)}.kpi .delta{color:var(--acc);font-weight:700}
+.gauge{position:relative;width:150px;height:84px}.gauge svg{width:150px;height:84px}
+.gauge .lbl{position:absolute;inset:auto 0 0;text-align:center;font-weight:800;font-size:22px}
+.fluted{position:relative;width:250px;height:130px;border-radius:14px;overflow:hidden;background:linear-gradient(120deg,#0f766e,#f59e0b 60%,#7c2d12)}
+.fluted::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,#ffffff2e 0 6px,#00000026 6px 12px);backdrop-filter:blur(1px)}
+.fluted b{position:relative;z-index:1;display:grid;place-items:center;height:100%;font-size:24px;text-shadow:0 2px 12px #000a}
+.scrim{position:relative;width:250px;height:130px;border-radius:14px;overflow:hidden;background:linear-gradient(140deg,#155e75,#0f766e 55%,#fbbf24)}
+.scrim div{position:absolute;inset:auto 0 0;padding:26px 14px 10px;background:linear-gradient(transparent,#000c);font-weight:700}
+.motif{width:250px;height:110px;position:relative}.motif svg{width:100%;height:100%}
+.type-demo h4{margin:0;font-size:26px;line-height:1.1;text-wrap:balance}.type-demo p{color:var(--mut);line-height:1.6;margin:6px 0 0}
+.trunc{width:230px;white-space:nowrap;overflow:hidden;font-family:ui-monospace,monospace;font-size:14px}
+.prox label{display:block;font-size:13px;color:var(--mut)}.prox .grp{margin-bottom:18px}.prox input{width:210px;background:#0b0d11;border:1px solid var(--line);border-radius:8px;color:var(--ink);padding:8px;font-size:16px}
+.checklist{margin:0;padding-left:18px;color:var(--mut);font-size:14px;text-align:left}
+.hidden{display:none!important}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:opacity .2s!important}}
+</style></head><body>
+<header><h1>UI/UX Library — live demos</h1>
+<p>Original vanilla CSS/JS implementations of the named rules and patterns in
+Joshua's library. Every card retains its source and how to use it.
+Springs, 200–400ms, reduced-motion respected, keyboard focus visible.</p></header>
+<div class="controls"><div class="wrap">
+<input type="search" id="q" placeholder="Search demos…" aria-label="Search demos">
+<button class="chip" data-f="all" aria-pressed="true">All</button>
+<button class="chip" data-f="motion" aria-pressed="false">Motion</button>
+<button class="chip" data-f="micro" aria-pressed="false">Micro-interactions</button>
+<button class="chip" data-f="dashboard" aria-pressed="false">Dashboard</button>
+<button class="chip" data-f="hero" aria-pressed="false">Hero</button>
+<button class="chip" data-f="principles" aria-pressed="false">Principles</button>
+<span id="count" style="color:var(--mut)"></span>
+</div></div>
+<main id="grid">
+<article class="card" id="tilt" data-cat="motion" data-text="tilt card charles liu 20-transition spec hover: perspective tilt + scale, spring back. product/feature cards.">
+<h3>Tilt card</h3><div class="src">Source: Charles Liu 20-transition spec</div><p class="how">Hover: perspective tilt + scale, spring back. Product/feature cards.</p>
+<div class="stage"><div class="tilt">Hover me</div></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="number-pop" data-cat="motion" data-text="number pop-in charles liu 20-transition spec value change pops once; tabular figures stop layout shift.">
+<h3>Number pop-in</h3><div class="src">Source: Charles Liu 20-transition spec</div><p class="how">Value change pops once; tabular figures stop layout shift.</p>
+<div class="stage"><span class="num pop" id="popnum">1,284</span>&nbsp;<button class="act" onclick="popIt()">Update</button></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="text-swap" data-cat="motion" data-text="text swap lift charles liu 20-transition spec label lifts and recolours on hover; keep text readable at rest.">
+<h3>Text swap lift</h3><div class="src">Source: Charles Liu 20-transition spec</div><p class="how">Label lifts and recolours on hover; keep text readable at rest.</p>
+<div class="stage"><button class="ghost swap"><span>Continue</span> →</button></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="confetti" data-cat="motion" data-text="confetti burst charles liu 20-transition spec success moment only; pieces under gravity, reduced-motion off.">
+<h3>Confetti burst</h3><div class="src">Source: Charles Liu 20-transition spec</div><p class="how">Success moment only; pieces under gravity, reduced-motion off.</p>
+<div class="stage"><button class="act" onclick="burst(this)">Complete ✓</button></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="gooey-plus" data-cat="motion" data-text="gooey plus reveal charles liu 20-transition spec add button morphs blob-like and rotates to cross.">
+<h3>Gooey plus reveal</h3><div class="src">Source: Charles Liu 20-transition spec</div><p class="how">Add button morphs blob-like and rotates to cross.</p>
+<div class="stage"><button class="gooey" aria-label="Add">+</button></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="icon-swap" data-cat="motion" data-text="icon swap charles liu 20-transition spec play/pause style state swap with rotation.">
+<h3>Icon swap</h3><div class="src">Source: Charles Liu 20-transition spec</div><p class="how">Play/pause style state swap with rotation.</p>
+<div class="stage"><button class="iconswap" onclick="this.textContent=this.textContent==='▶'?'⏸':'▶'" aria-label="Toggle play">▶</button></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="success-check" data-cat="motion" data-text="success check draw charles liu 20-transition spec circle then tick draw in sequence, ~470ms total.">
+<h3>Success check draw</h3><div class="src">Source: Charles Liu 20-transition spec</div><p class="how">Circle then tick draw in sequence, ~470ms total.</p>
+<div class="stage"><svg class="check" viewBox="0 0 64 64"><circle cx="32" cy="32" r="29"/><path d="M20 33l8 8 16-17"/></svg></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="avatar-hover" data-cat="motion" data-text="avatar group hover charles liu 20-transition spec hovered avatar lifts above the stack; name tooltip in real ui.">
+<h3>Avatar group hover</h3><div class="src">Source: Charles Liu 20-transition spec</div><p class="how">Hovered avatar lifts above the stack; name tooltip in real UI.</p>
+<div class="stage"><div class="avatars"><i>A</i><i>B</i><i>C</i><i>+9</i></div></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="card-stack" data-cat="motion" data-text="card stack hover charles liu 20-transition spec stack fans out on hover to preview depth.">
+<h3>Card stack hover</h3><div class="src">Source: Charles Liu 20-transition spec</div><p class="how">Stack fans out on hover to preview depth.</p>
+<div class="stage"><div class="stack"><i>1</i><i>2</i><i>3</i></div></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="error-shake" data-cat="motion" data-text="error shake + text charles liu 20-transition spec shake always paired with a written explanation, never colour alone.">
+<h3>Error shake + text</h3><div class="src">Source: Charles Liu 20-transition spec</div><p class="how">Shake always paired with a written explanation, never colour alone.</p>
+<div class="stage"><div><div class="field shake" id="shakef"><input value="not-an-email" aria-label="Email"></div><p class="err">Enter a valid email address.</p><button class="ghost" onclick="shakeIt()">Validate</button></div></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="input-clear" data-cat="motion" data-text="input clear dissolve charles liu 20-transition spec clear button fades in on focus; 16px text stops ios zoom.">
+<h3>Input clear dissolve</h3><div class="src">Source: Charles Liu 20-transition spec</div><p class="how">Clear button fades in on focus; 16px text stops iOS zoom.</p>
+<div class="stage"><div class="field"><input id="clr" value="Search funds…" aria-label="Search"><button onclick="document.getElementById('clr').value=''" aria-label="Clear">✕</button></div></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="skeleton" data-cat="motion" data-text="skeleton loader / reveal charles liu 20-transition spec shimmer placeholders matching final layout; reveal content in place.">
+<h3>Skeleton loader / reveal</h3><div class="src">Source: Charles Liu 20-transition spec</div><p class="how">Shimmer placeholders matching final layout; reveal content in place.</p>
+<div class="stage"><div class="skel"><i style="width:60%"></i><i></i><i style="width:80%"></i></div></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="text-reveal" data-cat="motion" data-text="text reveal stagger charles liu 20-transition spec words rise in sequence on entrance; ≤600ms total.">
+<h3>Text reveal stagger</h3><div class="src">Source: Charles Liu 20-transition spec</div><p class="how">Words rise in sequence on entrance; ≤600ms total.</p>
+<div class="stage"><div class="reveal" style="font-size:22px;font-weight:700"><span>Build</span> <span style="transition-delay:.08s">with</span> <span style="transition-delay:.16s">intent.</span></div></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="shimmer-text" data-cat="motion" data-text="shimmer / organic shimmer text charles liu 20-transition spec ai thinking/wait states; pair with a status word.">
+<h3>Shimmer / organic shimmer text</h3><div class="src">Source: Charles Liu 20-transition spec</div><p class="how">AI thinking/wait states; pair with a status word.</p>
+<div class="stage"><div class="shimmer">Thinking…</div></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="dropdown-morph" data-cat="motion" data-text="dropdown morph charles liu 20-transition spec menu scales from its trigger corner, spring overshoot.">
+<h3>Dropdown morph</h3><div class="src">Source: Charles Liu 20-transition spec</div><p class="how">Menu scales from its trigger corner, spring overshoot.</p>
+<div class="stage"><div class="menu" id="menu"><button class="ghost" onclick="document.getElementById('menu').classList.toggle('open')">Options ▾</button><ul><li>Export</li><li>Duplicate</li><li>Archive</li></ul></div></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="toast" data-cat="motion" data-text="toast open/close charles liu 20-transition spec slides up, old toast steps back; undo action inside.">
+<h3>Toast open/close</h3><div class="src">Source: Charles Liu 20-transition spec</div><p class="how">Slides up, old toast steps back; undo action inside.</p>
+<div class="stage"><div><button class="act" onclick="toastIt()">Save</button><div class="toast" id="toast">Saved ✓ <u>Undo</u></div></div></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="like-button" data-cat="motion" data-text="like button charles liu 20-transition spec scale spring + colour; state announced to screen readers in real ui.">
+<h3>Like button</h3><div class="src">Source: Charles Liu 20-transition spec</div><p class="how">Scale spring + colour; state announced to screen readers in real UI.</p>
+<div class="stage"><button class="like" onclick="this.classList.toggle('on')" aria-label="Like">♥</button></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="learn-more" data-cat="motion" data-text="learn-more hover charles liu 20-transition spec arrow nudges forward on hover/focus.">
+<h3>Learn-more hover</h3><div class="src">Source: Charles Liu 20-transition spec</div><p class="how">Arrow nudges forward on hover/focus.</p>
+<div class="stage"><button class="ghost learn">Learn more <span class="arr">→</span></button></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="checkbox-check" data-cat="motion" data-text="checkbox check charles liu 20-transition spec box fills, tick appears; whole label is the target (fitts).">
+<h3>Checkbox check</h3><div class="src">Source: Charles Liu 20-transition spec</div><p class="how">Box fills, tick appears; whole label is the target (Fitts).</p>
+<div class="stage"><label class="cbox" onclick="this.classList.toggle('on');this.querySelector('i').textContent=this.classList.contains('on')?'✓':''"><i></i> Include dividends</label></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="arrow-relay" data-cat="micro" data-text="arrow relay den kravchu 66 patterns arrow hands off to a second arrow on hover; cta direction cue.">
+<h3>Arrow relay</h3><div class="src">Source: Den Kravchu 66 patterns</div><p class="how">Arrow hands off to a second arrow on hover; CTA direction cue.</p>
+<div class="stage"><button class="act relay">Get started <span class="arr">→</span></button></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="letter-roll" data-cat="micro" data-text="letter roll den kravchu 66 patterns label rolls to a duplicate on hover; nav/cta links.">
+<h3>Letter roll</h3><div class="src">Source: Den Kravchu 66 patterns</div><p class="how">Label rolls to a duplicate on hover; nav/CTA links.</p>
+<div class="stage"><button class="ghost rollwrap"><span class="roll"><b>Portfolio</b><b>Portfolio</b></span></button></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="square-fill" data-cat="micro" data-text="square / directional fill den kravchu 66 patterns fill sweeps in from the entry side on hover.">
+<h3>Square / directional fill</h3><div class="src">Source: Den Kravchu 66 patterns</div><p class="how">Fill sweeps in from the entry side on hover.</p>
+<div class="stage"><button class="ghost square">Hover fill</button></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="tracing-outline" data-cat="micro" data-text="tracing outline den kravchu 66 patterns border draws itself around the button on hover.">
+<h3>Tracing outline</h3><div class="src">Source: Den Kravchu 66 patterns</div><p class="how">Border draws itself around the button on hover.</p>
+<div class="stage"><button class="trace"><svg preserveAspectRatio="none" viewBox="0 0 160 48"><rect x="2" y="2" width="156" height="44" rx="10"/></svg>Trace me</button></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="closing-brackets" data-cat="micro" data-text="closing brackets den kravchu 66 patterns brackets close in around the word on hover; code/dev products.">
+<h3>Closing brackets</h3><div class="src">Source: Den Kravchu 66 patterns</div><p class="how">Brackets close in around the word on hover; code/dev products.</p>
+<div class="stage"><div class="brackets"><b>[</b> deploy <b>]</b></div></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="button-sent" data-cat="micro" data-text="button becomes sent den kravchu 66 patterns submit morphs to confirmation state in place.">
+<h3>Button becomes Sent</h3><div class="src">Source: Den Kravchu 66 patterns</div><p class="how">Submit morphs to confirmation state in place.</p>
+<div class="stage"><button class="act" onclick="this.textContent='Sent ✓';this.disabled=true">Send</button></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="selection-hop" data-cat="micro" data-text="selection hop den kravchu 66 patterns chosen chip hops once; segmented controls and filters.">
+<h3>Selection hop</h3><div class="src">Source: Den Kravchu 66 patterns</div><p class="how">Chosen chip hops once; segmented controls and filters.</p>
+<div class="stage"><div><button class="ghost pop" onclick="this.classList.remove('go');void this.offsetWidth;this.classList.add('go')">1M</button> <button class="ghost pop" onclick="this.classList.remove('go');void this.offsetWidth;this.classList.add('go')">1Y</button> <button class="ghost pop" onclick="this.classList.remove('go');void this.offsetWidth;this.classList.add('go')">All</button></div></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="plus-cross" data-cat="micro" data-text="plus to cross den kravchu 66 patterns accordion/expand affordance rotates 135°.">
+<h3>Plus to cross</h3><div class="src">Source: Den Kravchu 66 patterns</div><p class="how">Accordion/expand affordance rotates 135°.</p>
+<div class="stage"><button class="plus" aria-label="Expand">+</button></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="pen-underline" data-cat="micro" data-text="pen underline den kravchu 66 patterns underline draws left-to-right like a pen stroke.">
+<h3>Pen underline</h3><div class="src">Source: Den Kravchu 66 patterns</div><p class="how">Underline draws left-to-right like a pen stroke.</p>
+<div class="stage"><button class="underline"><span>Read the thesis</span></button></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="pill-morph" data-cat="micro" data-text="pill morph nav den kravchu 66 patterns active pill slides between nav items with spring.">
+<h3>Pill morph nav</h3><div class="src">Source: Den Kravchu 66 patterns</div><p class="how">Active pill slides between nav items with spring.</p>
+<div class="stage"><nav class="pillnav" id="pillnav"><span class="pill"></span><button class="on">Overview</button><button>Holdings</button><button>Risk</button></nav></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="odometer" data-cat="micro" data-text="odometer counter den kravchu 66 patterns digits roll into place, 100ms apart; kpi value changes.">
+<h3>Odometer counter</h3><div class="src">Source: Den Kravchu 66 patterns</div><p class="how">Digits roll into place, 100ms apart; KPI value changes.</p>
+<div class="stage"><div><div class="odo" id="odo"></div><button class="ghost" onclick="odoTo(48213)">Roll</button></div></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="split-button" data-cat="micro" data-text="split button den kravchu 66 patterns primary action + menu chevron as one unit.">
+<h3>Split button</h3><div class="src">Source: Den Kravchu 66 patterns</div><p class="how">Primary action + menu chevron as one unit.</p>
+<div class="stage"><div class="splitbtn"><button class="act">Export</button><button class="act" aria-label="Export options">▾</button></div></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="spinning-stamp" data-cat="micro" data-text="spinning stamp den kravchu 66 patterns rotating badge for offers/awards; pause on reduced-motion.">
+<h3>Spinning stamp</h3><div class="src">Source: Den Kravchu 66 patterns</div><p class="how">Rotating badge for offers/awards; pause on reduced-motion.</p>
+<div class="stage"><div class="stamp">NEW • 2026 • NEW •</div></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="drawn-focus" data-cat="micro" data-text="drawn focus line den kravchu 66 patterns focus underline draws in; visible keyboard state.">
+<h3>Drawn focus line</h3><div class="src">Source: Den Kravchu 66 patterns</div><p class="how">Focus underline draws in; visible keyboard state.</p>
+<div class="stage"><div class="focusline"><input placeholder="Fund name" aria-label="Fund name"></div></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="row-ticket" data-cat="micro" data-text="row turns into ticket den kravchu 66 patterns list row lifts and tilts like a ticket on hover.">
+<h3>Row turns into ticket</h3><div class="src">Source: Den Kravchu 66 patterns</div><p class="how">List row lifts and tilts like a ticket on hover.</p>
+<div class="stage"><div class="ticket"><span>AKL → WLG</span><b>$129</b></div></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="marquee" data-cat="micro" data-text="marquee strip den kravchu cta sections scrolling proof/logo strip; pause on hover in real ui.">
+<h3>Marquee strip</h3><div class="src">Source: Den Kravchu CTA sections</div><p class="how">Scrolling proof/logo strip; pause on hover in real UI.</p>
+<div class="stage"><div class="marquee"><div>ALPHA • BETA • GAMMA • DELTA • ALPHA • BETA • GAMMA • DELTA •&nbsp;</div></div></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="footer-reveal" data-cat="hero" data-text="footer reveal / reward den kravchu footers + charles liu giant wordmark gradient as scroll reward at page end.">
+<h3>Footer reveal / reward</h3><div class="src">Source: Den Kravchu footers + Charles Liu</div><p class="how">Giant wordmark gradient as scroll reward at page end.</p>
+<div class="stage"><div class="footer-reveal"><div class="big">ALPHA</div><small style="color:var(--mut)">Footer as the best part of the page</small></div></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="bottom-sheet" data-cat="micro" data-text="bottom sheet spring seed micro-interactions sheet follows finger, springs to snap point; grab handle visible.">
+<h3>Bottom sheet spring</h3><div class="src">Source: Seed micro-interactions</div><p class="how">Sheet follows finger, springs to snap point; grab handle visible.</p>
+<div class="stage"><div class="sheetwrap"><div class="sheet"><b>Filters</b><br><small style="color:var(--mut)">Sector · Region · Size</small></div></div></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="tooltip-grow" data-cat="micro" data-text="tooltip grows from arrow seed micro-interactions tooltip scales from its anchor, never pops; focus parity.">
+<h3>Tooltip grows from arrow</h3><div class="src">Source: Seed micro-interactions</div><p class="how">Tooltip scales from its anchor, never pops; focus parity.</p>
+<div class="stage"><span class="tip"><button class="ghost">Sharpe ⓘ</button><em>Return per unit of volatility</em></span></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="typing-dots" data-cat="micro" data-text="typing dots seed micro-interactions dots rise 100ms apart, bubble opens; chat/agent wait state.">
+<h3>Typing dots</h3><div class="src">Source: Seed micro-interactions</div><p class="how">Dots rise 100ms apart, bubble opens; chat/agent wait state.</p>
+<div class="stage"><div class="dots"><i></i><i></i><i></i></div></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="add-cart" data-cat="micro" data-text="add-to-cart arc seed micro-interactions item flies an arc into cart, badge bumps (~500ms).">
+<h3>Add-to-cart arc</h3><div class="src">Source: Seed micro-interactions</div><p class="how">Item flies an arc into cart, badge bumps (~500ms).</p>
+<div class="stage"><div class="cartwrap"><button class="act" onclick="flyIt()">Add</button><span class="fly" id="fly"></span><span class="cart">🛒</span></div></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="submit-morph" data-cat="micro" data-text="submit morph seed micro-interactions pill → spinner → tick, one shape, width animates.">
+<h3>Submit morph</h3><div class="src">Source: Seed micro-interactions</div><p class="how">Pill → spinner → tick, one shape, width animates.</p>
+<div class="stage"><button class="act submit" id="submit" onclick="submitIt()">Submit</button></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="pull-refresh" data-cat="micro" data-text="pull-to-refresh resistance seed micro-interactions list moves 35% of finger travel; spinner ring at threshold.">
+<h3>Pull-to-refresh resistance</h3><div class="src">Source: Seed micro-interactions</div><p class="how">List moves 35% of finger travel; spinner ring at threshold.</p>
+<div class="stage"><div class="ptr"><div class="ring"></div>Pull to refresh</div></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="button-press" data-cat="micro" data-text="button press sink seed micro-interactions press sinks to 95%, springs back; tactile confirmation.">
+<h3>Button press sink</h3><div class="src">Source: Seed micro-interactions</div><p class="how">Press sinks to 95%, springs back; tactile confirmation.</p>
+<div class="stage"><button class="act press">Press me</button></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="list-load" data-cat="micro" data-text="list load stagger seed micro-interactions rows arrive 70ms apart on load/hover.">
+<h3>List load stagger</h3><div class="src">Source: Seed micro-interactions</div><p class="how">Rows arrive 70ms apart on load/hover.</p>
+<div class="stage"><ul class="stagger" style="margin:0;padding-left:18px"><li style="transition-delay:0s">Equities</li><li style="transition-delay:.07s">Bonds</li><li style="transition-delay:.14s">Cash</li></ul></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="spacing-scale" data-cat="principles" data-text="spacing scale seed principles (spacing rules) one 4/8px scale; grouping gaps ≥2× inner gaps; three values per screen.">
+<h3>Spacing scale</h3><div class="src">Source: Seed principles (spacing rules)</div><p class="how">One 4/8px scale; grouping gaps ≥2× inner gaps; three values per screen.</p>
+<div class="stage"><div class="scale-demo" style="width:220px"><div style="width:25%">4</div><div style="width:50%">8</div><div style="width:75%">16</div><div>32</div></div></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="failure-states" data-cat="principles" data-text="failure / empty states seed principles (failure states) offline, explained error, first-run empty — designed, not blank.">
+<h3>Failure / empty states</h3><div class="src">Source: Seed principles (failure states)</div><p class="how">Offline, explained error, first-run empty — designed, not blank.</p>
+<div class="stage"><div class="state"><b>No holdings yet</b><p style="color:var(--mut);margin:6px 0">Add your first fund to see performance here.</p><button class="act">Add fund</button></div></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="age-picker" data-cat="principles" data-text="age picker principles seed principles (age picker) fitts full-width drag, one accent, snapping, tabular figures, animate only the delta.">
+<h3>Age picker principles</h3><div class="src">Source: Seed principles (age picker)</div><p class="how">Fitts full-width drag, one accent, snapping, tabular figures, animate only the delta.</p>
+<div class="stage"><div class="age"><div class="val" id="ageval">35</div><input type="range" min="18" max="90" value="35" aria-label="Age" oninput="document.getElementById('ageval').textContent=this.value"><div style="color:var(--mut)">years</div></div></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="mobile-checklist" data-cat="principles" data-text="mobile breakage checklist den kravchu mobile checklist 16px inputs, no sideways wobble, no hover-only menus, banners, squeezed buttons, unclosable popups.">
+<h3>Mobile breakage checklist</h3><div class="src">Source: Den Kravchu mobile checklist</div><p class="how">16px inputs, no sideways wobble, no hover-only menus, banners, squeezed buttons, unclosable popups.</p>
+<div class="stage"><ul class="checklist"><li>Input text ≥16px</li><li>No sideways scroll</li><li>Menus work by tap</li><li>Popup can close</li><li>Test on a real phone</li></ul></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="polish-rules" data-cat="principles" data-text="17 polish rules (visual subset) charles liu polish rules focus ring kept, button text never wraps, slashed zeros, urgency in words.">
+<h3>17 polish rules (visual subset)</h3><div class="src">Source: Charles Liu polish rules</div><p class="how">Focus ring kept, button text never wraps, slashed zeros, urgency in words.</p>
+<div class="stage"><div style="text-align:left"><button class="act" style="white-space:nowrap">Never wraps</button><p style="color:var(--mut);margin:8px 0 0">Code: <code>0O1lI</code> · <b style="color:var(--bad)">Expires Friday</b> (words, not only red)</p></div></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="kpi-glass" data-cat="dashboard" data-text="glass kpi card + counter code &amp; chill catalogue / lucent frosted kpi, animated counter (reduced-motion safe), delta in words+colour.">
+<h3>Glass KPI card + counter</h3><div class="src">Source: Code & Chill catalogue / Lucent</div><p class="how">Frosted KPI, animated counter (reduced-motion safe), delta in words+colour.</p>
+<div class="stage"><div class="kpi"><small>Portfolio value</small><div class="num" id="kpi">$0</div><span class="delta">▲ 2.4% this month</span></div></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="gauge" data-cat="dashboard" data-text="gauge with numeric label code &amp; chill catalogue risk/quota ring or gauge always carries the number; never colour alone.">
+<h3>Gauge with numeric label</h3><div class="src">Source: Code & Chill catalogue</div><p class="how">Risk/quota ring or gauge always carries the number; never colour alone.</p>
+<div class="stage"><div class="gauge"><svg viewBox="0 0 150 84"><path d="M10 80 A65 65 0 0 1 140 80" fill="none" stroke="#262b36" stroke-width="12"/><path d="M10 80 A65 65 0 0 1 112 34" fill="none" stroke="#5eead4" stroke-width="12" stroke-linecap="round"/></svg><div class="lbl">72%</div></div></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="fluted-glass" data-cat="hero" data-text="fluted glass hero charles liu hero/polish dec 2026 reeded glass over imagery; headline stays sharp above the glass layer.">
+<h3>Fluted glass hero</h3><div class="src">Source: Charles Liu hero/polish Dec 2026</div><p class="how">Reeded glass over imagery; headline stays sharp above the glass layer.</p>
+<div class="stage"><div class="fluted"><b>Alpha Library</b></div></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="scrim" data-cat="hero" data-text="scrim over photo charles liu hero/polish dec 2026 dark gradient behind text on imagery instead of a solid box.">
+<h3>Scrim over photo</h3><div class="src">Source: Charles Liu hero/polish Dec 2026</div><p class="how">Dark gradient behind text on imagery instead of a solid box.</p>
+<div class="stage"><div class="scrim"><div>Conviction, sized properly.</div></div></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="motif-thread" data-cat="hero" data-text="motif thread through sections facebook save: relay / getlayers one light/motif line counts in, folds into logo, flows through sections.">
+<h3>Motif thread through sections</h3><div class="src">Source: Facebook save: Relay / GetLayers</div><p class="how">One light/motif line counts in, folds into logo, flows through sections.</p>
+<div class="stage"><div class="motif"><svg viewBox="0 0 250 110"><path d="M0 90 C70 90 80 20 140 20 S230 60 250 30" fill="none" stroke="#a3e635" stroke-width="3"/><circle cx="140" cy="20" r="6" fill="#a3e635"/></svg></div></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="type-scale" data-cat="principles" data-text="type scale + text-wrap charles liu polish dec 2026 headline 110% line-height, body 160%, balanced wrapping, no lone last word.">
+<h3>Type scale + text-wrap</h3><div class="src">Source: Charles Liu polish Dec 2026</div><p class="how">Headline 110% line-height, body 160%, balanced wrapping, no lone last word.</p>
+<div class="stage"><div class="type-demo" style="width:240px"><h4>Markets reward patience and preparation</h4><p>Body text breathes at 160% line height so long research notes stay readable.</p></div></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="middle-truncation" data-cat="principles" data-text="middle truncation for ids charles liu polish dec 2026 paths/ids truncate in the middle so both ends stay distinguishable.">
+<h3>Middle truncation for IDs</h3><div class="src">Source: Charles Liu polish Dec 2026</div><p class="how">Paths/IDs truncate in the middle so both ends stay distinguishable.</p>
+<div class="stage"><div class="trunc" title="funds/2026/q4/holdings-final-v9.csv">funds/2026/…/holdings-final-v9.csv</div></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="proximity" data-cat="principles" data-text="proximity grouping charles liu polish dec 2026 label+field tight; group gap at least twice the inner gap.">
+<h3>Proximity grouping</h3><div class="src">Source: Charles Liu polish Dec 2026</div><p class="how">Label+field tight; group gap at least twice the inner gap.</p>
+<div class="stage"><form class="prox"><div class="grp"><label>Fund</label><input value="Growth"></div><div class="grp"><label>Amount</label><input value="10,000"></div></form></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article></main>
+<footer style="max-width:1200px;margin:auto;padding:0 20px 32px;color:var(--mut)">
+Sources retained per card; patterns paraphrased and reimplemented originally.
+Paid source/prompts never copied. See ../SOURCES.md and ../IMPLEMENTATION.md.
+</footer>
+<script>
+const cards=[...document.querySelectorAll('.card')];
+cards.forEach(c=>{const pre=c.querySelector('pre');
+  pre.textContent=c.querySelector('.stage').innerHTML.trim();
+  c.querySelector('.copy').onclick=e=>{navigator.clipboard&&navigator.clipboard.writeText(pre.textContent);
+    e.target.textContent='Copied ✓';setTimeout(()=>e.target.textContent='Copy stage HTML',1200)};});
+let filter='all';
+function apply(){const q=document.getElementById('q').value.toLowerCase();let n=0;
+  cards.forEach(c=>{const show=(filter==='all'||c.dataset.cat===filter)&&c.dataset.text.includes(q);
+    c.classList.toggle('hidden',!show);if(show)n++});
+  document.getElementById('count').textContent=n+' of '+cards.length+' demos';}
+document.getElementById('q').oninput=apply;
+document.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{filter=b.dataset.f;
+  document.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x===b));apply()});
+apply();
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function popIt(){const el=document.getElementById('popnum');
+  el.textContent=(1200+Math.floor(Math.random()*400)).toLocaleString();
+  el.classList.remove('go');void el.offsetWidth;el.classList.add('go')}
+function burst(btn){if(reduced)return;const r=btn.getBoundingClientRect();
+  for(let i=0;i<18;i++){const p=document.createElement('i');
+    p.style.cssText=`position:fixed;left:${r.left+r.width/2}px;top:${r.top}px;width:8px;height:8px;z-index:9;background:${['#5eead4','#fbbf24','#fb7185'][i%3]}`;
+    document.body.appendChild(p);const a=Math.random()*Math.PI*2,d=60+Math.random()*80;
+    p.animate([{transform:'none',opacity:1},
+      {transform:`translate(${Math.cos(a)*d}px,${Math.sin(a)*d+90}px) rotate(540deg)`,opacity:0}],
+      {duration:750,easing:'cubic-bezier(.2,.8,.4,1)'}).onfinish=()=>p.remove()}}
+function shakeIt(){const f=document.getElementById('shakef');
+  f.classList.remove('go');void f.offsetWidth;f.classList.add('go')}
+function toastIt(){const t=document.getElementById('toast');t.classList.add('show');
+  setTimeout(()=>t.classList.remove('show'),2600)}
+function flyIt(){const f=document.getElementById('fly');
+  f.classList.remove('go');void f.offsetWidth;f.classList.add('go')}
+function submitIt(){const b=document.getElementById('submit');
+  b.classList.add('busy');b.textContent='◌';
+  setTimeout(()=>{b.textContent='✓';setTimeout(()=>{b.classList.remove('busy');
+    b.textContent='Submit'},1100)},900)}
+const odo=document.getElementById('odo');
+function odoTo(v){const s=String(v);odo.innerHTML='';
+  [...s].forEach((d,i)=>{const col=document.createElement('span');col.className='col';
+    col.innerHTML='<b>'+[0,1,2,3,4,5,6,7,8,9].join('<br>')+'</b>';odo.appendChild(col);
+    requestAnimationFrame(()=>setTimeout(()=>{
+      col.querySelector('b').style.transform=`translateY(-${d*1.2}em)`},i*90))})}
+odoTo(10240);
+const nav=document.getElementById('pillnav'),pill=nav.querySelector('.pill');
+function movePill(btn){pill.style.left=btn.offsetLeft+'px';pill.style.width=btn.offsetWidth+'px'}
+nav.querySelectorAll('button').forEach(b=>b.onclick=()=>{
+  nav.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));movePill(b)});
+movePill(nav.querySelector('.on'));
+const kpi=document.getElementById('kpi');let kv=0;const target=128450;
+if(reduced){kpi.textContent='$'+target.toLocaleString()}
+else{const t=setInterval(()=>{kv+=target/40;if(kv>=target){kv=target;clearInterval(t)}
+  kpi.textContent='$'+Math.floor(kv).toLocaleString()},30)}
+</script></body></html>

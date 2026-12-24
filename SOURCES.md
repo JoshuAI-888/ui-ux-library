@@ -1,0 +1,22 @@
+# Sources — verification scan
+
+Scan date: 2026-12-24. Own-words paraphrase; source URLs retained. Limits stated honestly.
+
+| Source | Type | Last verified | Watch status | Licence | Limits |
+|---|---|---|---|---|---|
+| Charles Liu (@charles.unemployed) | channel+repo | 2026-12-24 (Thu watch) | Active Thursday watch | MIT / CC BY 4.0 unslop | Facebook timeline 403; Instagram/GitHub used |
+| Code & Chill (Hasibul Hasan) | channel+store | 2026-12-24 (Thu watch) | Active Thursday watch | Paid templates; pattern only | Facebook timeline 403; store/Instagram used |
+| Den Kravchu (@thedzianis) | channel | 2026-12-24 (trial run 1) | Trial 24/31 Dec, 7/14 Jan | Paid GetLayers untouched | Founder funnel; claims unverified |
+| janm_ux (Jan Mraz) | channel | 2026-12-24 (trial run 1) | Trial 24/31 Dec, 7/14 Jan | Paid prompts untouched | Sponsored/affiliate heavy; 108-caption sample of 1,140 posts |
+| Lindsay.ai | channel | 2026-12-21 | No watch (relay) | Free skills verified on GitHub | Not originator of four-skills list |
+| Sean Galt (seanaiux) | channel | 2026-12-23 | No watch | Pattern only | Skills behind funnel, not public |
+| AITMPL / davila7 | tool/repo | 2026-12-12 | Standing first check | MIT | 1,980+ components; preview before install |
+| Impeccable (pbakaus) | skill repo | 2026-12-21 | Trial first, not installed | Free | Largest of Lindsay four |
+| transitions.dev (Jakub Antalik) | skill repo | 2026-12-21 | Not installed | Free | 43+ transitions |
+| GSAP skills (GreenSock) | skill repo | 2026-12-21 | Not installed | Free official | Scroll layer |
+| Make Interfaces Feel Better (Jakub Krehel) | skill repo | 2026-12-21 | Not installed | Free | Overlap risk with Charles polish |
+| Facebook Design and UI collection | saved list | 2026-12-24 live check | 12 items | Paraphrase only | 1 poster post misfiled; ~2,285 unfiled saves not yet triaged for UX/UI |
+| Alpha Library seed entries | library | 2026-12-24 fold (104 entries) | Mirrored | Own-words | Drive canonical until brain migration |
+| UI Element Chooser | library | 2026-12-24 (22 entries/16 sources) | Canonical growing home | Own-words | This repo syncs with it |
+| Saved GitHub forks (JoshuAI-888) | repos | 2026-12-24 topic search | Inbox/unvetted | Check per repo | Stars not visible via connector; Repo Compass pending Dot |
+| Component libraries (BoardUI etc.) | libraries | 2026-12-24 cross-check | Reference | Mixed MIT/paid | Counts/pricing vary by source/date |

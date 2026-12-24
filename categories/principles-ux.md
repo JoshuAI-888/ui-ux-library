@@ -1,0 +1,23 @@
+# principles-ux
+
+UX principles — build order, failure states, Fitts, Jakob's law, spacing.
+
+## Sean Galt anti-AI-slop stack (brand, components, deploy)
+- Source: Sean Galt (seanaiux) — https://facebook.com/reel/1479031246999858/
+- Licence: Pattern only; skills not public | Status: filed | Implementation: reference | Verified: 2026-12-24
+- How to use: Build order every site/app: brand kit file first, named components second, deploy gate last (performance/SEO/GEO). One owner skill per layer.
+
+## Seed principles (spacing, failure states, premium micro-interactions, age picker, Emil/Phosphor)
+- Source: Alpha Library seed entries / Facebook Design and UI saves — https://facebook.com/reel/1324677346454502/
+- Licence: Paraphrased principles | Status: filed | Implementation: demo | Verified: 2026-12-24
+- How to use: One spacing scale, grouping gaps; design offline/error/empty states; premium motions (bottom-sheet spring, tooltip growth, typing dots, add-to-cart arc, submit morph, button press, pull-to-refresh); Fitts target size; Phosphor Icons. Demo: [demos/index.html#spacing-scale](../demos/index.html#spacing-scale).
+
+## Failure states
+- Source: Seed principles — https://facebook.com/reel/1829906794685478/
+- Implementation: demo | Verified: 2026-12-24
+- How to use: Design offline, error-with-explanation, and first-run empty states — the moments between the happy path win the second visit. Demo: [demos/index.html#failure-states](../demos/index.html#failure-states).
+
+## Age picker principles
+- Source: Seed principles — https://facebook.com/reel/1297190012534063/
+- Implementation: demo | Verified: 2026-12-24
+- How to use: Fitts full-width drag, hierarchy, one accent (Von Restorff), object constancy, snapping, tabular figures, animate only the delta, inertia. Demo: [demos/index.html#age-picker](../demos/index.html#age-picker).
