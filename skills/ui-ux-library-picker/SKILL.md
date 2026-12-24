@@ -18,8 +18,13 @@ read the repo directly.
 4. Implement from the demo card's approach in `demos/index.html`; adapt,
    don't paste paid source (there is none here — demos are original).
 5. Cite source name + URL in code comments/PR description for each rule used.
-6. New find while working? Follow AGENTS.md "Adding a new find" — dedupe,
-   retain source, demo if feasible, sync Chooser + Alpha same run.
+6. New find while working? Scan existing content first (index.json,
+   categories, references, demo names; URL/title/author/synonyms) and
+   never duplicate: update the existing entry, or file in the right
+   area, or create a new area (category file + index category + demo
+   filter tab + docs section) if it's a genuinely new type. Then follow
+   AGENTS.md "Adding a new find" — retain source, demo if feasible,
+   sync Chooser + Alpha same run.
 
 ## Guardrails
 

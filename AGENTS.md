@@ -35,15 +35,38 @@ You are building UI for Joshua. This repo is the shared UI/UX canon. Follow it.
 - Verify licence per component before use (mixed MIT/paid libraries;
   Kobra free tier is personal-use only; HorizonX is subscription).
 
+## Scan first — never duplicate (Joshua, 24 Dec 2026)
+
+Before adding ANYTHING, always scan existing content first:
+`index.json` (entries, references, skills), every `categories/*.md`,
+`references/SITES-AND-REPOS.md`, `SOURCES.md`, and demo card names in
+`demos/index.html`. Search by source URL, title, author, pattern name and
+synonyms (e.g. "pill morph" = sliding-pill tabs).
+
+- **Already exists** → do not duplicate. Update/enrich the existing entry
+  in place: new detail, better demo, fresh verified date, extra source.
+  Note the merge in `IMPLEMENTATION.md`.
+- **Same pattern, new source** → add the source to the existing entry;
+  one canonical entry per pattern/rule/skill/site.
+- **Genuinely new** → file it in the right existing area (category file +
+  demo filter category). Pick the area by what the agent is building when
+  they need it, not by who posted it.
+- **New type that fits no existing area** → create a new area: new
+  `categories/<area>.md`, new category value in `index.json`, new filter
+  tab in `demos/index.html`, new section/link in `docs/index.html` and
+  README category list — same run, so the area is browsable everywhere,
+  never an orphan file. Name areas in plain building terms
+  (e.g. `forms-inputs`, not `misc` or an author's name).
+
 ## Adding a new find
 
-Same run, all of: (1) entry in `index.json`, (2) rule in the right
-`categories/*.md` with source + how-to-use, (3) live demo card in
-`demos/index.html` if implementable (else mark reference/pending in
-`IMPLEMENTATION.md` with reason), (4) UI Element Chooser entry,
-(5) Alpha Library Pillar 1 mirror. Dedupe by source URL/title first —
-update the existing entry instead of adding a copy. Update `SOURCES.md`
-verified date and watch status. Paraphrase in your own words.
+After the scan above, same run, all of: (1) entry in `index.json`,
+(2) rule in the right `categories/*.md` (or new area per above) with
+source + how-to-use, (3) live demo card in `demos/index.html` if
+implementable (else mark reference/pending in `IMPLEMENTATION.md` with
+reason), (4) UI Element Chooser entry, (5) Alpha Library Pillar 1
+mirror. Update `SOURCES.md` verified date and watch status. Paraphrase
+in your own words, retain source name + URL + licence always.
 
 ## Watch cadence
 
