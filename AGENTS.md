@@ -96,3 +96,30 @@ in your own words, retain source name + URL + licence always.
 Thursday weekly: Code & Chill + Charles Liu (active). Trial to 14 Jan 2027:
 Den Kravchu + janm_ux (keep/drop verdict after 24/31 Dec, 7/14 Jan runs).
 Silent unless material. No comment/follow/buy/signup on any watch.
+
+## Build preflight checklist (mandatory, from A/B test 24 Dec 2026)
+
+Before writing code, list which of these apply; before finishing, verify
+each in the rendered page (390px + desktop screenshot or DOM check) and
+state pass/fail in your notes. Agents using this library missed these
+even when the rule existed — checking is part of the build, not optional.
+
+- [ ] Period/tab controls fit 390px: pill-morph track must not clip or
+      overlap labels ("All" test); allow shrink/wrap, test longest label.
+- [ ] `100svh` used; no horizontal scroll at 390px (measure scrollWidth).
+- [ ] Every input font-size >= 16px.
+- [ ] States: empty, error-with-explanation + retry, AND offline notice;
+      retry shows skeleton loader, not a frozen panel.
+- [ ] Skip link; table `scope`/caption; chart has data-table or
+      keyboard-readable values (arrows/Home/End), tooltip on tap+focus,
+      not hover-only.
+- [ ] Gauge: numeric value + word band; avoid rainbow colour bands
+      (colour-alone + slop signal) — single accent arc on neutral track.
+- [ ] Signed values carry sign + arrow/word, never colour alone;
+      tabular figures; allocation bars preferred over donut when values
+      must be compared (donut only for share-of-whole glance, labelled).
+- [ ] Contrast: muted text on dark >= 4.5:1 — measure, do not eyeball.
+- [ ] Motion: springs 200-400ms, reduced-motion = opacity only;
+      1-2 named motions per component, cite pattern + source in notes.
+- [ ] KPI sparklines labelled or clearly decorative (aria-hidden);
+      weights/contributions sum to the stated total.

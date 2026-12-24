@@ -3,6 +3,7 @@
 Start: AGENTS.md (rules + routing table) -> index.json (machine index) -> categories/<area>.md -> demos/index.html#<demo-id>.
 Stack order: brand kit -> AITMPL first check -> one owner skill per layer -> deploy gate.
 Rules: scan first, never duplicate; retain source+licence; never copy paid source; never name the owner; preview skill scripts; no install/buy/signup without owner approval.
+MANDATORY before/after any build: AGENTS.md "Build preflight checklist" (390px fit, svh, 16px inputs, empty/error/offline+skeleton, chart keyboard values, gauge numeric+word, measured contrast) — verify rendered, report pass/fail.
 Validate after any edit: python3 scripts/validate.py
 
 ## Areas (category = area id in index.json)

@@ -29,3 +29,12 @@ Data Formulator (exploration UI patterns), Financial Agent UI (unknown
 licence, interface examples only), Tweakpane (parameter panels),
 Diagram Design / Archify / SeeCode (diagrams; animation never source of
 truth).
+
+## Dashboard build checklist (A/B test 24 Dec 2026)
+- Source: library A/B test vs unaided builds — AGENTS.md "Build preflight checklist"
+- How to use: Mandatory preflight for any dashboard/KPI/chart/table build:
+  390px tab-track fit, svh, 16px inputs, empty/error/offline+skeleton,
+  skip link, table scope, chart keyboard values + data table, single-accent
+  gauge with numeric+word, sign+arrow never colour alone, bars over donut
+  for comparison, measured contrast, sums reconcile. Verify rendered at
+  390px and desktop before finishing; report pass/fail per item.
