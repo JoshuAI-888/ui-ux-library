@@ -5,7 +5,7 @@ Channels and sources — watch status, verdicts, verification limits.
 ## Channel: Lindsay.ai, no watch (relay, not originator)
 - Source: Lindsay.ai — https://facebook.com/reel/1480388100921444/
 - Licence: No comment keyword needed | Status: filed | Implementation: reference | Verified: 2026-12-24
-- How to use: Four-skills list circulated since Sep 2026; skills filed individually; re-check only if Joshua shares another reel.
+- How to use: Four-skills list circulated since Sep 2026; skills filed individually; re-check only if the owner shares another reel.
 
 ## Thursday watch
 - Source: Code & Chill + Charles Liu — https://codeandchill.store
@@ -20,4 +20,4 @@ Channels and sources — watch status, verdicts, verification limits.
 ## No-watch verdicts
 - Source: Lindsay.ai, Sean Galt, @getlayers.ai — 
 - Implementation: reference | Verified: 2026-12-24
-- How to use: Relay/funnel channels; re-check only on a new share from Joshua. Demo: [demos/index.html#](../demos/index.html#).
+- How to use: Relay/funnel channels; re-check only on a new share from the owner. Demo: [demos/index.html#](../demos/index.html#).

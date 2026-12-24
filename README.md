@@ -1,11 +1,11 @@
-# Joshua UI/UX Library
+# UI/UX Library
 
 Agent-usable library of UI/UX rules, named patterns, transitions, skills and
 component sources — each with its **source retained**, **how to use it**, and,
 where feasible, a **live implementation** in `demos/index.html` showing agents
 exactly how to build it.
 
-Built 24 Dec 2026 from a full verification scan of Joshua's sources
+Built 24 Dec 2026 from a full verification scan of the owner's sources
 (see `SOURCES.md`). Kept in sync with the UI Element Chooser (canonical
 growing home, 22 entries / 16 sources at build; 23 repo entries here because
 Charles Liu's 17 polish rules are unpacked as their own entry) and the Alpha
@@ -41,7 +41,7 @@ dashboards, hero/polish, component sources. Not yet complete: WCAG depth,
 form validation, data-table/chart encoding, UX writing, information
 architecture, native mobile, design tokens, performance budgets, i18n,
 user research. Skills named here are verified but **not installed**;
-trial Impeccable first, only with Joshua's approval. Paid source/prompts are
+trial Impeccable first, only with the owner's approval. Paid source/prompts are
 never copied — patterns are paraphrased and reimplemented originally.
 
 ## Viewing / GitHub Pages

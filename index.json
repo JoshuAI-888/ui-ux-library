@@ -1,5 +1,5 @@
 {
-  "library": "Joshua UI/UX Library",
+  "library": "UI/UX Library",
   "version": "0.1.0",
   "verified": "2026-12-24",
   "stack_order": [
@@ -359,7 +359,7 @@
       "status": "filed",
       "implementation": "reference",
       "demo_anchor": null,
-      "how_to_use": "Four-skills list circulated since Sep 2026; skills filed individually; re-check only if Joshua shares another reel.",
+      "how_to_use": "Four-skills list circulated since Sep 2026; skills filed individually; re-check only if the owner shares another reel.",
       "named_items": 0,
       "verified": "2026-12-24"
     }
@@ -370,7 +370,7 @@
       "url": "https://60fps.design",
       "type": "inspiration",
       "licence": "Free browse; PRO paid for filters/export/MCP",
-      "summary": "Curated recordings of animations from well-made shipped apps (mostly iOS, ~2,200 shots), filterable by the gesture itself — bottom sheet, card stack, pull, morph, confetti. It is a motion-quality benchmark, not a code source: agents should study trigger/start/move/settle timing here before implementing a mobile-feeling interaction, then build original code. A paid PRO MCP can expose breakdowns to agents; do not buy without Joshua's approval.",
+      "summary": "Curated recordings of animations from well-made shipped apps (mostly iOS, ~2,200 shots), filterable by the gesture itself — bottom sheet, card stack, pull, morph, confetti. It is a motion-quality benchmark, not a code source: agents should study trigger/start/move/settle timing here before implementing a mobile-feeling interaction, then build original code. A paid PRO MCP can expose breakdowns to agents; do not buy without the owner's approval.",
       "mentioned_by": "janm_ux",
       "verified": "2026-12-24"
     },
@@ -442,7 +442,7 @@
       "url": "https://ui-skills.com",
       "type": "skills directory",
       "licence": "Mixed; verify per skill",
-      "summary": "Directory of UI-focused agent skills (named in janm_ux's skill roundups alongside /animate, /interface-design, /data-visualization style skills). Agents browse it to discover a skill for a gap, then apply our rule: AITMPL first, preview scripts, Joshua approves any install. Exact catalogue not independently verified 24 Dec — treat listings as leads.",
+      "summary": "Directory of UI-focused agent skills (named in janm_ux's skill roundups alongside /animate, /interface-design, /data-visualization style skills). Agents browse it to discover a skill for a gap, then apply our rule: AITMPL first, preview scripts, owner approves any install. Exact catalogue not independently verified 24 Dec — treat listings as leads.",
       "mentioned_by": "janm_ux / seed tips",
       "verified": "2026-12-24"
     },
@@ -451,7 +451,7 @@
       "url": "https://skills.sh",
       "type": "skills directory",
       "licence": "Mixed; verify per skill",
-      "summary": "Large agent-skills directory (frontend-design, prototype, ui-taste etc.) installable via skills CLI. WARNING from 24 Dec Facebook core check: skills.sh rankings were gamed by ~9,100 fake skills dropping a Windows infostealer (LeaderboardCoup; doctor.mjs payload). Never install from rankings; verify publisher/repo, preview every script, Joshua approves.",
+      "summary": "Large agent-skills directory (frontend-design, prototype, ui-taste etc.) installable via skills CLI. WARNING from 24 Dec Facebook core check: skills.sh rankings were gamed by ~9,100 fake skills dropping a Windows infostealer (LeaderboardCoup; doctor.mjs payload). Never install from rankings; verify publisher/repo, preview every script, owner approves.",
       "mentioned_by": "janm_ux",
       "verified": "2026-12-24"
     },
@@ -470,7 +470,7 @@
       "type": "tool/repo",
       "licence": "MIT repo (davila7/claude-code-templates)",
       "summary": "1,980+ Claude Code components — skills, agents, commands, MCPs — installable via npx claude-code-templates. Standing rule: check creative-design/frontend-design skill, then frontend-developer agent, before any front-end build. Preview every file before install.",
-      "mentioned_by": "Joshua standing rule 12 Dec",
+      "mentioned_by": "the owner standing rule 12 Dec",
       "verified": "2026-12-24"
     },
     {
@@ -541,7 +541,7 @@
       "url": "https://horizonx.so",
       "type": "kits/shaders",
       "licence": "Subscription from ~US$24.99/mo",
-      "summary": "1,000+ UI kits, templates, shaders and 3D scenes as Figma files or code, MCP with membership. Paid catalogue — inspiration only for us; never copy assets without a subscription Joshua approved.",
+      "summary": "1,000+ UI kits, templates, shaders and 3D scenes as Figma files or code, MCP with membership. Paid catalogue — inspiration only for us; never copy assets without a subscription the owner approved.",
       "mentioned_by": "Charles Liu index",
       "verified": "2026-12-24"
     },
@@ -559,7 +559,7 @@
       "url": "https://github.com/pbakaus/impeccable",
       "type": "skill repo",
       "licence": "Free; not installed",
-      "summary": "Design-vocabulary/taste skill for coding agents: steer with polish/bolder, review with critique/audit, catch AI slop before shipping. Trial first on a real page vs unskilled output, only with Joshua's approval.",
+      "summary": "Design-vocabulary/taste skill for coding agents: steer with polish/bolder, review with critique/audit, catch AI slop before shipping. Trial first on a real page vs unskilled output, only with the owner's approval.",
       "mentioned_by": "Lindsay.ai",
       "verified": "2026-12-24"
     },
@@ -595,7 +595,7 @@
       "url": "https://codeandchill.store",
       "type": "template store",
       "licence": "Paid templates/apps; pattern only",
-      "summary": "277 templates / 85 components / 32 apps (24 Dec 2026): glass dashboards, KPI cards, gauges, liquid forms, progress buttons. Licence allows unlimited client projects but no resell/share of source. For us: pattern taxonomy and inspiration; build original unless Joshua approves a purchase.",
+      "summary": "277 templates / 85 components / 32 apps (24 Dec 2026): glass dashboards, KPI cards, gauges, liquid forms, progress buttons. Licence allows unlimited client projects but no resell/share of source. For us: pattern taxonomy and inspiration; build original unless owner approves a purchase.",
       "mentioned_by": "Code & Chill watch",
       "verified": "2026-12-24"
     },
@@ -622,7 +622,7 @@
       "url": "https://github.com/JoshuAI-888",
       "type": "repos (unvetted)",
       "licence": "Check per repo",
-      "summary": "Joshua's saved UI/design forks found by topic search 24 Dec: smoothui, swiftui-flx, tauri-ui, screenshot-to-code, tambo-gen-ui + openui-gen-ui (generative UI), financial-agent-ui, hallmark-design-skill, animate.css, flexoki, archify, erd-studio, WrenAI generative BI, OpenTerminal, MAM-design-kit (own, private). Inbox/unvetted: vet licence + quality before use; Repo Compass catalogue pending Dot.",
+      "summary": "the owner's saved UI/design forks found by topic search 24 Dec: smoothui, swiftui-flx, tauri-ui, screenshot-to-code, tambo-gen-ui + openui-gen-ui (generative UI), financial-agent-ui, hallmark-design-skill, animate.css, flexoki, archify, erd-studio, WrenAI generative BI, OpenTerminal, MAM-design-kit (own, private). Inbox/unvetted: vet licence + quality before use; Repo Compass catalogue pending Dot.",
       "mentioned_by": "GitHub JoshuAI-888",
       "verified": "2026-12-24"
     }
@@ -636,7 +636,7 @@
       "status": "verified",
       "layer": "taste",
       "what_when": "Design vocabulary; steer polish/bolder, critique/audit anti-slop. Trial first.",
-      "install_route": "Preview repo, then skills CLI per README; Joshua approves",
+      "install_route": "Preview repo, then skills CLI per README; owner approves",
       "verified": "2026-12-24"
     },
     {
@@ -658,7 +658,7 @@
       "status": "verified",
       "layer": "scroll-motion",
       "what_when": "Correct GSAP: ScrollTrigger, pinning, parallax, timelines.",
-      "install_route": "Preview repo, skills CLI; Joshua approves",
+      "install_route": "Preview repo, skills CLI; owner approves",
       "verified": "2026-12-24"
     },
     {
@@ -669,7 +669,7 @@
       "status": "verified",
       "layer": "taste/detail",
       "what_when": "Shadows/spacing/hover detail pass after Impeccable; overlap Charles polish.",
-      "install_route": "Preview repo, skills CLI; Joshua approves",
+      "install_route": "Preview repo, skills CLI; owner approves",
       "verified": "2026-12-24"
     },
     {
@@ -823,7 +823,7 @@
       "status": "inbox",
       "layer": "component-motion",
       "what_when": "Usable UI motion, Emil Kowalski approach. Dedupe vs transitions.dev/Charles.",
-      "install_route": "AITMPL first; preview; Joshua approves",
+      "install_route": "AITMPL first; preview; owner approves",
       "verified": "2026-12-24"
     },
     {
@@ -834,7 +834,7 @@
       "status": "inbox",
       "layer": "taste",
       "what_when": "Apple-style interface design guidance.",
-      "install_route": "AITMPL first; preview; Joshua approves",
+      "install_route": "AITMPL first; preview; owner approves",
       "verified": "2026-12-24"
     },
     {
@@ -845,7 +845,7 @@
       "status": "inbox",
       "layer": "component-motion",
       "what_when": "Recreate motion from a reference (screenshot start/middle/end workflow).",
-      "install_route": "AITMPL first; preview; Joshua approves",
+      "install_route": "AITMPL first; preview; owner approves",
       "verified": "2026-12-24"
     },
     {
@@ -856,7 +856,7 @@
       "status": "inbox",
       "layer": "figma",
       "what_when": "Figma design generation.",
-      "install_route": "AITMPL first; preview; Joshua approves",
+      "install_route": "AITMPL first; preview; owner approves",
       "verified": "2026-12-24"
     },
     {
@@ -867,7 +867,7 @@
       "status": "inbox",
       "layer": "dashboard",
       "what_when": "Dashboards/admin interfaces.",
-      "install_route": "Verify source repo first; preview; Joshua approves",
+      "install_route": "Verify source repo first; preview; owner approves",
       "verified": "2026-12-24"
     },
     {
@@ -878,7 +878,7 @@
       "status": "inbox",
       "layer": "3d",
       "what_when": "Interactive isometric SVG models; already in library via 3D skills set.",
-      "install_route": "Verify source; preview; Joshua approves",
+      "install_route": "Verify source; preview; owner approves",
       "verified": "2026-12-24"
     },
     {
@@ -889,7 +889,7 @@
       "status": "inbox",
       "layer": "figma",
       "what_when": "Shader effects in UI.",
-      "install_route": "Verify source; preview; Joshua approves",
+      "install_route": "Verify source; preview; owner approves",
       "verified": "2026-12-24"
     },
     {
@@ -900,7 +900,7 @@
       "status": "inbox",
       "layer": "taste",
       "what_when": "Teach Claude your design taste (brand-kit adjacent).",
-      "install_route": "Verify source; preview; Joshua approves",
+      "install_route": "Verify source; preview; owner approves",
       "verified": "2026-12-24"
     },
     {
@@ -911,7 +911,7 @@
       "status": "inbox",
       "layer": "research",
       "what_when": "Interview/usability/survey planning; fills research gap if verified.",
-      "install_route": "Verify source; preview; Joshua approves",
+      "install_route": "Verify source; preview; owner approves",
       "verified": "2026-12-24"
     },
     {
@@ -922,7 +922,7 @@
       "status": "inbox",
       "layer": "figma",
       "what_when": "Figma layouts and design systems from Claude.",
-      "install_route": "Verify source; preview; Joshua approves",
+      "install_route": "Verify source; preview; owner approves",
       "verified": "2026-12-24"
     },
     {
@@ -933,7 +933,7 @@
       "status": "inbox",
       "layer": "figma",
       "what_when": "3D views in Figma.",
-      "install_route": "Verify source; preview; Joshua approves",
+      "install_route": "Verify source; preview; owner approves",
       "verified": "2026-12-24"
     },
     {
@@ -944,7 +944,7 @@
       "status": "inbox",
       "layer": "hero",
       "what_when": "Landing pages without AI slop.",
-      "install_route": "Verify source; preview; Joshua approves",
+      "install_route": "Verify source; preview; owner approves",
       "verified": "2026-12-24"
     },
     {
@@ -955,7 +955,7 @@
       "status": "inbox",
       "layer": "dashboard",
       "what_when": "Interactive charts; fills chart-encoding gap if verified.",
-      "install_route": "Verify source; preview; Joshua approves",
+      "install_route": "Verify source; preview; owner approves",
       "verified": "2026-12-24"
     },
     {
@@ -966,7 +966,7 @@
       "status": "inbox",
       "layer": "hero",
       "what_when": "Liquid Glass UI implementation.",
-      "install_route": "Verify source; preview; Joshua approves",
+      "install_route": "Verify source; preview; owner approves",
       "verified": "2026-12-24"
     },
     {
@@ -977,7 +977,7 @@
       "status": "inbox",
       "layer": "figma",
       "what_when": "Figma Agent prompting (caption truncated; unverified).",
-      "install_route": "Verify source; preview; Joshua approves",
+      "install_route": "Verify source; preview; owner approves",
       "verified": "2026-12-24"
     },
     {
@@ -1021,7 +1021,7 @@
       "status": "inbox",
       "layer": "audit",
       "what_when": "Figma Community UI review skill.",
-      "install_route": "Verify source; preview; Joshua approves",
+      "install_route": "Verify source; preview; owner approves",
       "verified": "2026-12-24"
     },
     {
@@ -1054,7 +1054,7 @@
       "status": "reference",
       "layer": "deploy",
       "what_when": "Deploy gate: performance/SEO/GEO. uberdesigner-skills public repo as reference only.",
-      "install_route": "Preview before any install; Joshua approves",
+      "install_route": "Preview before any install; owner approves",
       "verified": "2026-12-24"
     },
     {
@@ -1065,7 +1065,7 @@
       "status": "inbox",
       "layer": "taste/motion",
       "what_when": "Apple-inspired UI; dedupe vs Impeccable/Charles.",
-      "install_route": "Verify exact repo; preview; Joshua approves",
+      "install_route": "Verify exact repo; preview; owner approves",
       "verified": "2026-12-24"
     },
     {
@@ -1087,7 +1087,7 @@
       "status": "inbox",
       "layer": "directory",
       "what_when": "Largest claimed skills database. WARNING: rankings gamed by fake infostealer skills (24 Dec). Never install from rankings.",
-      "install_route": "Browse only; verify publisher; preview scripts; Joshua approves",
+      "install_route": "Browse only; verify publisher; preview scripts; owner approves",
       "verified": "2026-12-24"
     },
     {
@@ -1175,7 +1175,7 @@
       "status": "verified",
       "layer": "components",
       "what_when": "Motion-tuned shadcn components. Free tier must not ship commercially.",
-      "install_route": "Paid plan only; Joshua approves purchase",
+      "install_route": "Paid plan only; owner approves purchase",
       "verified": "2026-12-24"
     },
     {
@@ -1186,7 +1186,7 @@
       "status": "verified",
       "layer": "kits",
       "what_when": "Kits/shaders/3D via MCP with membership.",
-      "install_route": "Paid only; Joshua approves",
+      "install_route": "Paid only; owner approves",
       "verified": "2026-12-24"
     },
     {
@@ -1208,7 +1208,7 @@
       "status": "unvetted",
       "layer": "taste",
       "what_when": "Anti-slop design skill fork; dedupe vs Impeccable/Charles.",
-      "install_route": "Vet licence/quality first; preview; Joshua approves",
+      "install_route": "Vet licence/quality first; preview; owner approves",
       "verified": "2026-12-24"
     },
     {
@@ -1219,7 +1219,7 @@
       "status": "unvetted",
       "layer": "taste/motion",
       "what_when": "Emil Kowalski design skills fork.",
-      "install_route": "Vet first; preview; Joshua approves",
+      "install_route": "Vet first; preview; owner approves",
       "verified": "2026-12-24"
     },
     {
@@ -1230,17 +1230,17 @@
       "status": "unvetted",
       "layer": "3d",
       "what_when": "Technical anatomy skill fork; adjacent /anatomy.",
-      "install_route": "Vet first; preview; Joshua approves",
+      "install_route": "Vet first; preview; owner approves",
       "verified": "2026-12-24"
     },
     {
       "name": "MAM-design-kit (own, private)",
-      "source": "Joshua",
+      "source": "the owner",
       "url": "https://github.com/JoshuAI-888",
       "licence": "Own private",
       "status": "inbox",
       "layer": "design-system",
-      "what_when": "Joshua's own CSS design kit (Nov 2026); candidate brand-kit base.",
+      "what_when": "Owner's own CSS design kit (Nov 2026); candidate brand-kit base.",
       "install_route": "Own repo; review before adopting as standard",
       "verified": "2026-12-24"
     },
@@ -1252,7 +1252,7 @@
       "status": "verified",
       "layer": "picker",
       "what_when": "Pick rules/patterns/demos from this library before building.",
-      "install_route": "Install only with Joshua approval; agents read repo directly meanwhile",
+      "install_route": "Install only with owner approval; agents read repo directly meanwhile",
       "verified": "2026-12-24"
     }
   ]

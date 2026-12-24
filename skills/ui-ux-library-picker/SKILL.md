@@ -1,11 +1,11 @@
 ---
 name: ui-ux-library-picker
-description: Pick UI/UX rules, named patterns, transitions and component sources from Joshua's UI/UX library repo before building any front end. Use for dashboards, landing pages, forms, navigation, motion and polish passes.
+description: Pick UI/UX rules, named patterns, transitions and component sources from the owner's UI/UX library repo before building any front end. Use for dashboards, landing pages, forms, navigation, motion and polish passes.
 ---
 
 # UI/UX Library Picker
 
-Not installed by default — Joshua approves installation. Until then, agents
+Not installed by default — owner approves installation. Until then, agents
 read the repo directly.
 
 ## Workflow
@@ -31,4 +31,4 @@ read the repo directly.
 - Springs, 200–400ms, reduced-motion fades, touch + keyboard parity.
 - Numeric labels on gauges; never colour alone; tabular figures.
 - Preview any skill's scripts before install; no installs/buys/signups
-  without Joshua's approval.
+  without the owner's approval.

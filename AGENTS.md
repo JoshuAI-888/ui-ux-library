@@ -1,6 +1,6 @@
 # AGENTS.md — instructions for coding agents
 
-You are building UI for Joshua. This repo is the shared UI/UX canon. Follow it.
+You are building UI. This repo is the shared UI/UX canon. Follow it.
 
 ## Before building
 
@@ -21,7 +21,7 @@ You are building UI for Joshua. This repo is the shared UI/UX canon. Follow it.
   GetLayers prompts, MotionSites prompts, Pro component tiers). Paraphrase
   the pattern, build original code.
 - **Preview scripts before installing** any skill; skills may run shell.
-  Do not install skills, buy, sign up, comment or follow without Joshua's
+  Do not install skills, buy, sign up, comment or follow without the owner's
   explicit approval.
 - **Motion**: spring easing, not linear; 200–400ms components, ≤600ms
   entrances; `prefers-reduced-motion` → opacity fades; touch fallback for
@@ -35,7 +35,7 @@ You are building UI for Joshua. This repo is the shared UI/UX canon. Follow it.
 - Verify licence per component before use (mixed MIT/paid libraries;
   Kobra free tier is personal-use only; HorizonX is subscription).
 
-## Scan first — never duplicate (Joshua, 24 Dec 2026)
+## Scan first — never duplicate (the owner, 24 Dec 2026)
 
 Before adding ANYTHING, always scan existing content first:
 `index.json` (entries, references, skills), every `categories/*.md`,

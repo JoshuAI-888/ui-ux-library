@@ -1,6 +1,6 @@
 # skills-tools
 
-Exhaustive skills catalogue, 2026-12-24. 57 skills/routes. Nothing installed; preview files/scripts first, Joshua approves every install. One owner per layer: taste / component-motion / scroll-motion / components / dashboard / deploy.
+Exhaustive skills catalogue, 2026-12-24. 57 skills/routes. Nothing installed; preview files/scripts first, owner approves every install. One owner per layer: taste / component-motion / scroll-motion / components / dashboard / deploy.
 
 WARNING: skills.sh rankings were gamed by ~9,100 fake infostealer skills (24 Dec 2026). Never install from rankings; verify publisher, preview scripts.
 
@@ -8,7 +8,7 @@ WARNING: skills.sh rankings were gamed by ~9,100 fake infostealer skills (24 Dec
 - Source: pbakaus via Lindsay.ai — https://github.com/pbakaus/impeccable
 - Licence: Free | Status: verified | Layer: taste | Verified: 2026-12-24
 - What/when: Design vocabulary; steer polish/bolder, critique/audit anti-slop. Trial first.
-- Install route: Preview repo, then skills CLI per README; Joshua approves
+- Install route: Preview repo, then skills CLI per README; owner approves
 
 ## transitions.dev skill
 - Source: Jakub Antalik via Lindsay.ai — https://github.com/Jakubantalik/transitions.dev
@@ -20,13 +20,13 @@ WARNING: skills.sh rankings were gamed by ~9,100 fake infostealer skills (24 Dec
 - Source: GreenSock via Lindsay.ai — https://github.com/greensock/gsap-skills
 - Licence: Free official | Status: verified | Layer: scroll-motion | Verified: 2026-12-24
 - What/when: Correct GSAP: ScrollTrigger, pinning, parallax, timelines.
-- Install route: Preview repo, skills CLI; Joshua approves
+- Install route: Preview repo, skills CLI; owner approves
 
 ## Make Interfaces Feel Better
 - Source: Jakub Krehel via Lindsay.ai — https://github.com/jakubkrehel/make-interfaces-feel-better
 - Licence: Free | Status: verified | Layer: taste/detail | Verified: 2026-12-24
 - What/when: Shadows/spacing/hover detail pass after Impeccable; overlap Charles polish.
-- Install route: Preview repo, skills CLI; Joshua approves
+- Install route: Preview repo, skills CLI; owner approves
 
 ## charles-unslop
 - Source: Charles Liu charles-skills — https://github.com/LemonFace0309/charles-skills
@@ -110,91 +110,91 @@ WARNING: skills.sh rankings were gamed by ~9,100 fake infostealer skills (24 Dec
 - Source: janm_ux via UI Skills — https://ui-skills.com
 - Licence: Verify per skill | Status: inbox | Layer: component-motion | Verified: 2026-12-24
 - What/when: Usable UI motion, Emil Kowalski approach. Dedupe vs transitions.dev/Charles.
-- Install route: AITMPL first; preview; Joshua approves
+- Install route: AITMPL first; preview; owner approves
 
 ## /apple-design
 - Source: janm_ux via UI Skills — https://ui-skills.com
 - Licence: Verify per skill | Status: inbox | Layer: taste | Verified: 2026-12-24
 - What/when: Apple-style interface design guidance.
-- Install route: AITMPL first; preview; Joshua approves
+- Install route: AITMPL first; preview; owner approves
 
 ## Reanimate
 - Source: janm_ux via UI Skills — https://ui-skills.com
 - Licence: Verify per skill | Status: inbox | Layer: component-motion | Verified: 2026-12-24
 - What/when: Recreate motion from a reference (screenshot start/middle/end workflow).
-- Install route: AITMPL first; preview; Joshua approves
+- Install route: AITMPL first; preview; owner approves
 
 ## figma-designer
 - Source: janm_ux via UI Skills — https://ui-skills.com
 - Licence: Verify per skill | Status: inbox | Layer: figma | Verified: 2026-12-24
 - What/when: Figma design generation.
-- Install route: AITMPL first; preview; Joshua approves
+- Install route: AITMPL first; preview; owner approves
 
 ## /interface-design
 - Source: janm_ux — https://facebook.com/reel/30846459618277079/
 - Licence: Verify per skill | Status: inbox | Layer: dashboard | Verified: 2026-12-24
 - What/when: Dashboards/admin interfaces.
-- Install route: Verify source repo first; preview; Joshua approves
+- Install route: Verify source repo first; preview; owner approves
 
 ## /anatomy
 - Source: janm_ux — https://facebook.com/reel/30846459618277079/
 - Licence: Verify per skill | Status: inbox | Layer: 3d | Verified: 2026-12-24
 - What/when: Interactive isometric SVG models; already in library via 3D skills set.
-- Install route: Verify source; preview; Joshua approves
+- Install route: Verify source; preview; owner approves
 
 ## /figma-shaders
 - Source: janm_ux — https://facebook.com/reel/30846459618277079/
 - Licence: Verify per skill | Status: inbox | Layer: figma | Verified: 2026-12-24
 - What/when: Shader effects in UI.
-- Install route: Verify source; preview; Joshua approves
+- Install route: Verify source; preview; owner approves
 
 ## /learn-taste
 - Source: janm_ux — https://facebook.com/reel/30846459618277079/
 - Licence: Verify per skill | Status: inbox | Layer: taste | Verified: 2026-12-24
 - What/when: Teach Claude your design taste (brand-kit adjacent).
-- Install route: Verify source; preview; Joshua approves
+- Install route: Verify source; preview; owner approves
 
 ## /user-research
 - Source: janm_ux — https://facebook.com/reel/30846459618277079/
 - Licence: Verify per skill | Status: inbox | Layer: research | Verified: 2026-12-24
 - What/when: Interview/usability/survey planning; fills research gap if verified.
-- Install route: Verify source; preview; Joshua approves
+- Install route: Verify source; preview; owner approves
 
 ## /figma-generate-design + /figma-generate-library
 - Source: janm_ux — https://facebook.com/reel/30846459618277079/
 - Licence: Verify per skill | Status: inbox | Layer: figma | Verified: 2026-12-24
 - What/when: Figma layouts and design systems from Claude.
-- Install route: Verify source; preview; Joshua approves
+- Install route: Verify source; preview; owner approves
 
 ## /figma-3d-transforms
 - Source: janm_ux — https://facebook.com/reel/30846459618277079/
 - Licence: Verify per skill | Status: inbox | Layer: figma | Verified: 2026-12-24
 - What/when: 3D views in Figma.
-- Install route: Verify source; preview; Joshua approves
+- Install route: Verify source; preview; owner approves
 
 ## /landing-page
 - Source: janm_ux — https://facebook.com/reel/30846459618277079/
 - Licence: Verify per skill | Status: inbox | Layer: hero | Verified: 2026-12-24
 - What/when: Landing pages without AI slop.
-- Install route: Verify source; preview; Joshua approves
+- Install route: Verify source; preview; owner approves
 
 ## /data-visualization
 - Source: janm_ux — https://facebook.com/reel/30846459618277079/
 - Licence: Verify per skill | Status: inbox | Layer: dashboard | Verified: 2026-12-24
 - What/when: Interactive charts; fills chart-encoding gap if verified.
-- Install route: Verify source; preview; Joshua approves
+- Install route: Verify source; preview; owner approves
 
 ## /liquid-glass
 - Source: janm_ux — https://facebook.com/reel/30846459618277079/
 - Licence: Verify per skill | Status: inbox | Layer: hero | Verified: 2026-12-24
 - What/when: Liquid Glass UI implementation.
-- Install route: Verify source; preview; Joshua approves
+- Install route: Verify source; preview; owner approves
 
 ## /better-interfaces
 - Source: janm_ux — https://facebook.com/reel/30846459618277079/
 - Licence: Verify per skill | Status: inbox | Layer: figma | Verified: 2026-12-24
 - What/when: Figma Agent prompting (caption truncated; unverified).
-- Install route: Verify source; preview; Joshua approves
+- Install route: Verify source; preview; owner approves
 
 ## Alyn Dev skills collection
 - Source: janm_ux part 21 — 
@@ -218,7 +218,7 @@ WARNING: skills.sh rankings were gamed by ~9,100 fake infostealer skills (24 Dec
 - Source: janm_ux — https://www.figma.com/community
 - Licence: Verify per skill | Status: inbox | Layer: audit | Verified: 2026-12-24
 - What/when: Figma Community UI review skill.
-- Install route: Verify source; preview; Joshua approves
+- Install route: Verify source; preview; owner approves
 
 ## Sean Galt branding skill
 - Source: Sean Galt (seanaiux) — https://facebook.com/reel/1479031246999858/
@@ -236,13 +236,13 @@ WARNING: skills.sh rankings were gamed by ~9,100 fake infostealer skills (24 Dec
 - Source: Sean Galt (seanaiux) — https://facebook.com/reel/1479031246999858/
 - Licence: Public repo is deploy-stack reference | Status: reference | Layer: deploy | Verified: 2026-12-24
 - What/when: Deploy gate: performance/SEO/GEO. uberdesigner-skills public repo as reference only.
-- Install route: Preview before any install; Joshua approves
+- Install route: Preview before any install; owner approves
 
 ## Emil Kowalski UI skill
 - Source: Seed tips / saved fork — https://github.com/emilkowalski
 - Licence: Verify per repo | Status: inbox | Layer: taste/motion | Verified: 2026-12-24
 - What/when: Apple-inspired UI; dedupe vs Impeccable/Charles.
-- Install route: Verify exact repo; preview; Joshua approves
+- Install route: Verify exact repo; preview; owner approves
 
 ## UI Skills directory
 - Source: janm_ux / seed tips — https://ui-skills.com
@@ -254,7 +254,7 @@ WARNING: skills.sh rankings were gamed by ~9,100 fake infostealer skills (24 Dec
 - Source: janm_ux part 24 — https://skills.sh
 - Licence: Mixed | Status: inbox | Layer: directory | Verified: 2026-12-24
 - What/when: Largest claimed skills database. WARNING: rankings gamed by fake infostealer skills (24 Dec). Never install from rankings.
-- Install route: Browse only; verify publisher; preview scripts; Joshua approves
+- Install route: Browse only; verify publisher; preview scripts; owner approves
 
 ## AITMPL creative-design/frontend-design skill
 - Source: davila7/claude-code-templates — https://aitmpl.com
@@ -302,13 +302,13 @@ WARNING: skills.sh rankings were gamed by ~9,100 fake infostealer skills (24 Dec
 - Source: Kobra — https://kobra.systems
 - Licence: Paid; free personal-use only | Status: verified | Layer: components | Verified: 2026-12-24
 - What/when: Motion-tuned shadcn components. Free tier must not ship commercially.
-- Install route: Paid plan only; Joshua approves purchase
+- Install route: Paid plan only; owner approves purchase
 
 ## HorizonX MCP (membership)
 - Source: HorizonX — https://horizonx.so
 - Licence: Subscription | Status: verified | Layer: kits | Verified: 2026-12-24
 - What/when: Kits/shaders/3D via MCP with membership.
-- Install route: Paid only; Joshua approves
+- Install route: Paid only; owner approves
 
 ## EvilCharts shadcn registry
 - Source: EvilCharts — https://evilcharts.com
@@ -320,28 +320,28 @@ WARNING: skills.sh rankings were gamed by ~9,100 fake infostealer skills (24 Dec
 - Source: JoshuAI-888 forks — https://github.com/JoshuAI-888
 - Licence: Unvetted | Status: unvetted | Layer: taste | Verified: 2026-12-24
 - What/when: Anti-slop design skill fork; dedupe vs Impeccable/Charles.
-- Install route: Vet licence/quality first; preview; Joshua approves
+- Install route: Vet licence/quality first; preview; owner approves
 
 ## Emil-kolwaski-design-skills (saved fork)
 - Source: JoshuAI-888 forks — https://github.com/JoshuAI-888
 - Licence: Unvetted | Status: unvetted | Layer: taste/motion | Verified: 2026-12-24
 - What/when: Emil Kowalski design skills fork.
-- Install route: Vet first; preview; Joshua approves
+- Install route: Vet first; preview; owner approves
 
 ## Technical-anatomy-skill (saved fork)
 - Source: JoshuAI-888 forks — https://github.com/JoshuAI-888
 - Licence: Unvetted | Status: unvetted | Layer: 3d | Verified: 2026-12-24
 - What/when: Technical anatomy skill fork; adjacent /anatomy.
-- Install route: Vet first; preview; Joshua approves
+- Install route: Vet first; preview; owner approves
 
 ## MAM-design-kit (own, private)
-- Source: Joshua — https://github.com/JoshuAI-888
+- Source: repo owner — https://github.com/JoshuAI-888
 - Licence: Own private | Status: inbox | Layer: design-system | Verified: 2026-12-24
-- What/when: Joshua's own CSS design kit (Nov 2026); candidate brand-kit base.
+- What/when: Owner's own CSS design kit (Nov 2026); candidate brand-kit base.
 - Install route: Own repo; review before adopting as standard
 
 ## ui-ux-library-picker (ours)
 - Source: This repo — skills/ui-ux-library-picker/SKILL.md
 - Licence: Own | Status: verified | Layer: picker | Verified: 2026-12-24
 - What/when: Pick rules/patterns/demos from this library before building.
-- Install route: Install only with Joshua approval; agents read repo directly meanwhile
+- Install route: Install only with owner approval; agents read repo directly meanwhile

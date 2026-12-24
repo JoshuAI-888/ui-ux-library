@@ -39,7 +39,7 @@ Verified 2026-12-24. Demo gallery: `demos/index.html` (self-contained, no extern
 - Saved GitHub forks shortlist: unvetted; dedupe Emil/Hallmark vs Impeccable/Charles; Repo Compass catalogue pending Dot.
 - Den patterns beyond demo subset (loading screens, 3D/globe/helix effects, CTA/footer variants): named in catalogue, demo subset only.
 - janm_ux 43 resources: reference links, not reimplemented.
-- Skills (Impeccable, transitions.dev, GSAP, Make Interfaces, charles-skills): verified, NOT installed; trial Impeccable first after Joshua approval.
+- Skills (Impeccable, transitions.dev, GSAP, Make Interfaces, charles-skills): verified, NOT installed; trial Impeccable first after owner approval.
 - Gaps not yet catalogued: WCAG accessibility depth, form validation, data-table/chart encoding, UX writing, IA, native mobile HIG/Material, design tokens, performance budgets, i18n, research/testing.
 - Unfiled Facebook saves (~2,285): UX/UI items may sit there; newest-100 triage would surface them.
 

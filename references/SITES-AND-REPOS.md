@@ -5,7 +5,7 @@ Every site/repo mentioned across the videos and sources, investigated 2026-12-24
 ## 60fps.design
 - https://60fps.design · inspiration · Free browse; PRO paid for filters/export/MCP · mentioned by: janm_ux · verified 2026-12-24
 
-Curated recordings of animations from well-made shipped apps (mostly iOS, ~2,200 shots), filterable by the gesture itself — bottom sheet, card stack, pull, morph, confetti. It is a motion-quality benchmark, not a code source: agents should study trigger/start/move/settle timing here before implementing a mobile-feeling interaction, then build original code. A paid PRO MCP can expose breakdowns to agents; do not buy without Joshua's approval.
+Curated recordings of animations from well-made shipped apps (mostly iOS, ~2,200 shots), filterable by the gesture itself — bottom sheet, card stack, pull, morph, confetti. It is a motion-quality benchmark, not a code source: agents should study trigger/start/move/settle timing here before implementing a mobile-feeling interaction, then build original code. A paid PRO MCP can expose breakdowns to agents; do not buy without the owner's approval.
 
 ## Design Spells
 - https://designspells.com · inspiration · Free to browse · mentioned by: janm_ux · verified 2026-12-24
@@ -45,12 +45,12 @@ Pixel-style icon package with a distinctive retro grid look. Use when the brand 
 ## UI Skills
 - https://ui-skills.com · skills directory · Mixed; verify per skill · mentioned by: janm_ux / seed tips · verified 2026-12-24
 
-Directory of UI-focused agent skills (named in janm_ux's skill roundups alongside /animate, /interface-design, /data-visualization style skills). Agents browse it to discover a skill for a gap, then apply our rule: AITMPL first, preview scripts, Joshua approves any install. Exact catalogue not independently verified 24 Dec — treat listings as leads.
+Directory of UI-focused agent skills (named in janm_ux's skill roundups alongside /animate, /interface-design, /data-visualization style skills). Agents browse it to discover a skill for a gap, then apply our rule: AITMPL first, preview scripts, owner approves any install. Exact catalogue not independently verified 24 Dec — treat listings as leads.
 
 ## SkillsSH (skills.sh)
 - https://skills.sh · skills directory · Mixed; verify per skill · mentioned by: janm_ux · verified 2026-12-24
 
-Large agent-skills directory (frontend-design, prototype, ui-taste etc.) installable via skills CLI. WARNING from 24 Dec Facebook core check: skills.sh rankings were gamed by ~9,100 fake skills dropping a Windows infostealer (LeaderboardCoup; doctor.mjs payload). Never install from rankings; verify publisher/repo, preview every script, Joshua approves.
+Large agent-skills directory (frontend-design, prototype, ui-taste etc.) installable via skills CLI. WARNING from 24 Dec Facebook core check: skills.sh rankings were gamed by ~9,100 fake skills dropping a Windows infostealer (LeaderboardCoup; doctor.mjs payload). Never install from rankings; verify publisher/repo, preview every script, owner approves.
 
 ## transitions.dev
 - https://transitions.dev · skill/library · Free tier; Pro paid · mentioned by: Lindsay.ai / Charles Liu · verified 2026-12-24
@@ -58,7 +58,7 @@ Large agent-skills directory (frontend-design, prototype, ui-taste etc.) install
 43+ crafted UI transitions (modals, dropdowns, menus, toasts) as copyable CSS plus an installable agent skill; implementation source for Charles Liu's 20-transition spec. Our component-motion layer owner candidate. Free tier first; Pro only with approval.
 
 ## AITMPL
-- https://aitmpl.com · tool/repo · MIT repo (davila7/claude-code-templates) · mentioned by: Joshua standing rule 12 Dec · verified 2026-12-24
+- https://aitmpl.com · tool/repo · MIT repo (davila7/claude-code-templates) · mentioned by: the owner standing rule 12 Dec · verified 2026-12-24
 
 1,980+ Claude Code components — skills, agents, commands, MCPs — installable via npx claude-code-templates. Standing rule: check creative-design/frontend-design skill, then frontend-developer agent, before any front-end build. Preview every file before install.
 
@@ -100,7 +100,7 @@ Border beams, thinking orbs and AI wait-state effects as small npm packages (by 
 ## HorizonX
 - https://horizonx.so · kits/shaders · Subscription from ~US$24.99/mo · mentioned by: Charles Liu index · verified 2026-12-24
 
-1,000+ UI kits, templates, shaders and 3D scenes as Figma files or code, MCP with membership. Paid catalogue — inspiration only for us; never copy assets without a subscription Joshua approved.
+1,000+ UI kits, templates, shaders and 3D scenes as Figma files or code, MCP with membership. Paid catalogue — inspiration only for us; never copy assets without a subscription the owner approved.
 
 ## Phosphor Icons
 - https://phosphoricons.com · icons · MIT, free commercial · mentioned by: Seed tips · verified 2026-12-24
@@ -110,7 +110,7 @@ Border beams, thinking orbs and AI wait-state effects as small npm packages (by 
 ## Impeccable
 - https://github.com/pbakaus/impeccable · skill repo · Free; not installed · mentioned by: Lindsay.ai · verified 2026-12-24
 
-Design-vocabulary/taste skill for coding agents: steer with polish/bolder, review with critique/audit, catch AI slop before shipping. Trial first on a real page vs unskilled output, only with Joshua's approval.
+Design-vocabulary/taste skill for coding agents: steer with polish/bolder, review with critique/audit, catch AI slop before shipping. Trial first on a real page vs unskilled output, only with the owner's approval.
 
 ## GSAP skills
 - https://github.com/greensock/gsap-skills · skill repo · Free official; not installed · mentioned by: Lindsay.ai · verified 2026-12-24
@@ -130,7 +130,7 @@ Charles Liu's public skill pack — the real artefact behind his POLISH reel, no
 ## Code & Chill store
 - https://codeandchill.store · template store · Paid templates/apps; pattern only · mentioned by: Code & Chill watch · verified 2026-12-24
 
-277 templates / 85 components / 32 apps (24 Dec 2026): glass dashboards, KPI cards, gauges, liquid forms, progress buttons. Licence allows unlimited client projects but no resell/share of source. For us: pattern taxonomy and inspiration; build original unless Joshua approves a purchase.
+277 templates / 85 components / 32 apps (24 Dec 2026): glass dashboards, KPI cards, gauges, liquid forms, progress buttons. Licence allows unlimited client projects but no resell/share of source. For us: pattern taxonomy and inspiration; build original unless owner approves a purchase.
 
 ## GetLayers
 - https://getlayers.ai · prompt library · Paid (tiers ~US$139–249); pattern only · mentioned by: Den Kravchu · verified 2026-12-24
@@ -145,4 +145,4 @@ Apple-inspired UI skill named in seed tips and saved as a GitHub fork (Emil-kolw
 ## Saved GitHub forks shortlist
 - https://github.com/JoshuAI-888 · repos (unvetted) · Check per repo · mentioned by: GitHub JoshuAI-888 · verified 2026-12-24
 
-Joshua's saved UI/design forks found by topic search 24 Dec: smoothui, swiftui-flx, tauri-ui, screenshot-to-code, tambo-gen-ui + openui-gen-ui (generative UI), financial-agent-ui, hallmark-design-skill, animate.css, flexoki, archify, erd-studio, WrenAI generative BI, OpenTerminal, MAM-design-kit (own, private). Inbox/unvetted: vet licence + quality before use; Repo Compass catalogue pending Dot.
+the owner's saved UI/design forks found by topic search 24 Dec: smoothui, swiftui-flx, tauri-ui, screenshot-to-code, tambo-gen-ui + openui-gen-ui (generative UI), financial-agent-ui, hallmark-design-skill, animate.css, flexoki, archify, erd-studio, WrenAI generative BI, OpenTerminal, MAM-design-kit (own, private). Inbox/unvetted: vet licence + quality before use; Repo Compass catalogue pending Dot.
