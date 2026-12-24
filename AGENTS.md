@@ -123,3 +123,23 @@ even when the rule existed — checking is part of the build, not optional.
       1-2 named motions per component, cite pattern + source in notes.
 - [ ] KPI sparklines labelled or clearly decorative (aria-hidden);
       weights/contributions sum to the stated total.
+
+## Full-coverage element inventory (mandatory, test2 24 Dec 2026)
+
+Long briefs cause silent element drops (both agents missed named
+elements that existed as demos). Before coding, extract EVERY element
+the brief names into an inventory table in your notes: element ->
+demo id/area -> implemented? After coding, grep your own file for each
+element name and mark pass/fail; a named element absent = build not
+done. Do not substitute an unnamed equivalent for a named pattern.
+
+Frequently dropped — implement explicitly when briefed, from demos:
+spotlight-card (pointer-tracked radial highlight, touch = static glow),
+magnetic-button (translate toward pointer <=6px, reset on leave,
+disabled under reduced-motion/touch), skeleton (shimmer blocks matching
+final layout, aria-busy), tooltip-grow (focus+tap, not hover-only),
+marquee, bento-grid, dock-magnify, swipe-actions (+ non-gesture path),
+ios-toggle-stepper, breadcrumb, confetti (reduced-motion: no burst),
+typing-dots, avatar stack (negative margin, text never overlaps faces),
+text-scramble (final text in DOM/aria-label, no glyph overlap, settles
+<1.2s), chart keyboard values (focusable points or data table).
