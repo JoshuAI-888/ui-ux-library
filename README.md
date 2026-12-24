@@ -49,7 +49,7 @@ never copied — patterns are paraphrased and reimplemented originally.
 ## Viewing / GitHub Pages
 
 - Local: open `docs/index.html` (overview + references) or
-  `demos/index.html` (57 live examples) — relative paths only, no build step.
+  `demos/index.html` (75 live examples) — relative paths only, no build step.
 - GitHub Pages: Settings → Pages → deploy from branch `main`, folder `/` (root; root index.html redirects to docs/, so demos/ and categories/ links resolve)
   (`.nojekyll` included). The gallery and category files are linked relatively
   and work from Pages or a local checkout alike.

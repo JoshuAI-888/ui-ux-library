@@ -124,6 +124,60 @@ button.ghost{background:transparent;color:var(--ink);border:1px solid var(--line
 .trunc{width:230px;white-space:nowrap;overflow:hidden;font-family:ui-monospace,monospace;font-size:14px}
 .prox label{display:block;font-size:13px;color:var(--mut)}.prox .grp{margin-bottom:18px}.prox input{width:210px;background:#0b0d11;border:1px solid var(--line);border-radius:8px;color:var(--ink);padding:8px;font-size:16px}
 .checklist{margin:0;padding-left:18px;color:var(--mut);font-size:14px;text-align:left}
+
+/* act-now Dot priorities 24 Dec: original reimplementations */
+.spot{position:relative;width:240px;padding:20px;border-radius:16px;background:#10131a;border:1px solid var(--line);overflow:hidden}
+.spot::before{content:"";position:absolute;inset:0;background:radial-gradient(180px circle at var(--x,50%) var(--y,50%),#5eead433,transparent 65%);opacity:0;transition:opacity .3s}
+.spot:hover::before,.spot:focus-within::before{opacity:1}.spot b,.spot p{position:relative}.spot p{color:var(--mut);margin:6px 0 0}
+.magnet{transition:transform .35s cubic-bezier(.2,1.4,.3,1)}
+.scramble{font-family:ui-monospace,monospace;font-size:24px;font-weight:700;letter-spacing:.04em}
+.gradtext{font-size:30px;font-weight:800;background:linear-gradient(90deg,#5eead4,#38bdf8,#fbbf24,#5eead4);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:gradmove 5s linear infinite}
+@keyframes gradmove{to{background-position:300% 0}}
+.beam{position:relative;width:240px;padding:20px;border-radius:16px;background:#10131a;overflow:hidden}
+.beam::before{content:"";position:absolute;inset:0;border-radius:16px;padding:2px;background:conic-gradient(from var(--a,0deg),transparent 0 70%,var(--acc) 85%,transparent 100%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:beamspin 3.5s linear infinite}
+@property --a{syntax:'<angle>';initial-value:0deg;inherits:false}
+@keyframes beamspin{to{--a:360deg}}
+.dock{display:flex;gap:8px;align-items:flex-end;background:#ffffff10;border:1px solid var(--line);padding:10px 14px;border-radius:20px}
+.dock button{width:42px;height:42px;border-radius:12px;border:0;background:linear-gradient(135deg,#134e4a,#0f766e);color:#fff;font-size:19px;cursor:pointer;transition:transform .25s cubic-bezier(.2,1.5,.3,1);transform-origin:bottom}
+.dock button:hover,.dock button:focus-visible{transform:scale(1.45) translateY(-4px)}
+.specimen{width:260px;border-radius:var(--r,14px);padding:16px;background:var(--surface,#1c212b);color:var(--on,#e8eaf0);transition:.35s}
+.specimen h4{margin:0 0 4px;font-size:var(--fs,20px)}.specimen p{margin:0 0 12px;opacity:.75;font-size:14px}
+.specimen .tokbtn{background:var(--brand,#0f766e);color:#fff;border:0;border-radius:calc(var(--r,14px)*.7);padding:9px 16px;font-weight:700;cursor:pointer}
+.specimen code{display:block;margin-top:12px;font-size:11.5px;opacity:.7;white-space:pre-wrap}
+.glassmat{width:250px;padding:18px;border-radius:22px;background:linear-gradient(150deg,#ffffff2b,#ffffff0d);backdrop-filter:blur(14px) saturate(1.6);border:1px solid #ffffff33;box-shadow:0 16px 36px #0007}
+.glassmat small{color:#cbd5e1}.glassmat b{font-size:22px;display:block}
+.swiperow{width:260px;overflow:hidden;border-radius:14px;background:#0b0d11}
+.swipe-track{display:flex;transition:transform .4s cubic-bezier(.2,1.2,.3,1)}
+.swipe-main{min-width:260px;padding:14px 16px;background:#1c212b}.swipe-main small{color:var(--mut);display:block}
+.swipe-act{min-width:76px;border:0;color:#fff;font-weight:700;cursor:pointer}.swipe-act.archive{background:#0f766e}.swipe-act.del{background:#b91c1c}
+.iosrow{display:flex;gap:18px;align-items:center}
+.switch{width:56px;height:32px;border-radius:999px;border:0;background:#3f4756;position:relative;cursor:pointer;transition:.3s}
+.switch::after{content:"";position:absolute;top:3px;left:3px;width:26px;height:26px;border-radius:50%;background:#fff;transition:.3s cubic-bezier(.2,1.4,.3,1)}
+.switch[aria-checked=true]{background:#22c55e}.switch[aria-checked=true]::after{left:27px}
+.stepper{display:flex;background:#2a303d;border-radius:10px;overflow:hidden}.stepper button{width:44px;height:36px;background:none;border:0;color:var(--ink);font-size:20px;cursor:pointer}.stepper output{min-width:44px;display:grid;place-items:center;font-variant-numeric:tabular-nums}
+.island{background:#000;border-radius:999px;padding:10px 18px;display:flex;gap:10px;align-items:center;transition:.5s cubic-bezier(.2,1.3,.3,1);cursor:pointer;border:1px solid var(--line);color:var(--ink)}
+.island .wave{display:flex;gap:2px}.island .wave i{width:3px;height:12px;background:var(--acc);border-radius:2px;animation:bob .8s infinite}
+.island.open{border-radius:26px;padding:16px 20px}.island .more{display:none}.island.open .more{display:block;color:var(--mut);font-size:13px}
+.acc{width:260px}.acc button{width:100%;text-align:left;background:#1c212b;color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:12px 16px;cursor:pointer;font-size:15px}
+.acc .panel{display:grid;grid-template-rows:0fr;transition:grid-template-rows .4s cubic-bezier(.2,1.1,.3,1)}.acc .panel>div{overflow:hidden;color:var(--mut);padding:0 16px}
+.acc.open .panel{grid-template-rows:1fr}.acc.open .panel>div{padding:10px 16px}
+.bento{display:grid;grid-template-columns:1.4fr 1fr;gap:8px;width:260px}.bento div{background:#1c212b;border:1px solid var(--line);border-radius:14px;padding:12px;font-size:13px;color:var(--mut)}
+.bento .wide{grid-column:span 2}.bento b{color:var(--ink);display:block;font-size:17px}
+.flint{width:260px}.flint .bars{display:flex;align-items:flex-end;gap:14px;height:110px;border-bottom:2px solid var(--line);padding:0 8px}
+.flint .bar{flex:1;background:linear-gradient(180deg,#2dd4bf,#0f766e);border-radius:6px 6px 0 0;position:relative;transition:height .6s cubic-bezier(.2,1.1,.3,1)}
+.flint .bar span{position:absolute;top:-22px;left:50%;transform:translateX(-50%);font-weight:700;font-variant-numeric:tabular-nums;font-size:13px}
+.flint .lbls{display:flex;gap:14px;padding:6px 8px 0}.flint .lbls span{flex:1;text-align:center;color:var(--mut);font-size:12px}
+.flint small{color:var(--mut);display:block;margin-top:8px}
+.copymorph{min-width:130px}.copymorph.done{background:#22c55e;color:#052e16}
+.ease{width:260px}.ease .track{height:26px;border-bottom:1px dashed var(--line);position:relative;margin-bottom:8px}
+.ease .ball{width:20px;height:20px;border-radius:50%;background:var(--acc);position:absolute;left:0;top:2px}
+.ease small{color:var(--mut)}
+.targets{display:flex;gap:14px;align-items:center}.targets button{border-radius:12px;border:1px solid var(--line);background:#1c212b;color:var(--ink);cursor:pointer}
+.targets .small{width:28px;height:28px}.targets .big{min-width:44px;min-height:44px;padding:10px 16px}
+.tauri{width:260px;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:#14181f}
+.tauri .bar{display:flex;align-items:center;gap:6px;padding:9px 12px;background:#1c212b;font-size:13px;color:var(--mut)}
+.tauri .bar i{width:11px;height:11px;border-radius:50%;background:#f87171}.tauri .bar i:nth-child(2){background:#fbbf24}.tauri .bar i:nth-child(3){background:#22c55e}
+.tauri .body{padding:16px;color:var(--mut);font-size:14px}
 .hidden{display:none!important}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:opacity .2s!important}}
 </style></head><body>
@@ -426,7 +480,99 @@ Springs, 200–400ms, reduced-motion respected, keyboard focus visible.</p></hea
 <h3>Proximity grouping</h3><div class="src">Source: Charles Liu polish Dec 2026</div><p class="how">Label+field tight; group gap at least twice the inner gap.</p>
 <div class="stage"><form class="prox"><div class="grp"><label>Fund</label><input value="Growth"></div><div class="grp"><label>Amount</label><input value="10,000"></div></form></div>
 <details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
-</article></main>
+</article><article class="card" id="spotlight-card" data-cat="micro" data-text="spotlight card react bits pattern —  (licence noassertion, inspect per component; original reimplementation) pointer-tracked radial glow reveals card border/content. feature grids; touch = static card, focus-within lights it.">
+<h3>Spotlight card</h3><div class="src">Source: React Bits pattern — <a href="https://github.com/DavidHDev/react-bits">DavidHDev/react-bits</a> (licence NOASSERTION, inspect per component; original reimplementation)</div><p class="how">Pointer-tracked radial glow reveals card border/content. Feature grids; touch = static card, focus-within lights it.</p>
+<div class="stage"><div class="spot" tabindex="0"><b>Spotlight</b><p>Move pointer or tab here — glow follows.</p></div></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="magnetic-button" data-cat="micro" data-text="magnetic button react bits pattern —  (licence noassertion, inspect per component; original reimplementation) button leans toward cursor within a radius, springs back. primary cta only; disabled for touch/reduced motion.">
+<h3>Magnetic button</h3><div class="src">Source: React Bits pattern — <a href="https://github.com/DavidHDev/react-bits">DavidHDev/react-bits</a> (licence NOASSERTION, inspect per component; original reimplementation)</div><p class="how">Button leans toward cursor within a radius, springs back. Primary CTA only; disabled for touch/reduced motion.</p>
+<div class="stage"><button class="act magnet" id="magnet">Get started</button></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="text-scramble" data-cat="hero" data-text="text scramble decode react bits pattern —  (licence noassertion, inspect per component; original reimplementation) headline resolves from random glyphs on hover/focus. hero eyebrow or section title; keep final text in aria-label.">
+<h3>Text scramble decode</h3><div class="src">Source: React Bits pattern — <a href="https://github.com/DavidHDev/react-bits">DavidHDev/react-bits</a> (licence NOASSERTION, inspect per component; original reimplementation)</div><p class="how">Headline resolves from random glyphs on hover/focus. Hero eyebrow or section title; keep final text in aria-label.</p>
+<div class="stage"><div class="scramble" id="scramble" tabindex="0" aria-label="ALPHA EDGE">ALPHA EDGE</div></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="gradient-text" data-cat="hero" data-text="animated gradient text react bits pattern —  (licence noassertion, inspect per component; original reimplementation) slow gradient pan across headline text. one phrase per hero; ensure contrast at every stop.">
+<h3>Animated gradient text</h3><div class="src">Source: React Bits pattern — <a href="https://github.com/DavidHDev/react-bits">DavidHDev/react-bits</a> (licence NOASSERTION, inspect per component; original reimplementation)</div><p class="how">Slow gradient pan across headline text. One phrase per hero; ensure contrast at every stop.</p>
+<div class="stage"><div class="gradtext">Invest with edge</div></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="border-beam" data-cat="micro" data-text="border beam react bits pattern —  (licence noassertion, inspect per component; original reimplementation) light travels the card border to draw the eye. highlight one card (pricing/pro); pause under reduced motion.">
+<h3>Border beam</h3><div class="src">Source: React Bits pattern — <a href="https://github.com/DavidHDev/react-bits">DavidHDev/react-bits</a> (licence NOASSERTION, inspect per component; original reimplementation)</div><p class="how">Light travels the card border to draw the eye. Highlight one card (pricing/pro); pause under reduced motion.</p>
+<div class="stage"><div class="beam"><b>Pro plan</b><p style="color:var(--mut);margin:6px 0 0">Beam circles the border.</p></div></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="dock-magnify" data-cat="micro" data-text="dock magnification react bits pattern —  (licence noassertion, inspect per component; original reimplementation) icons scale up on hover/focus like a dock. toolbars/launcher rows; keyboard focus magnifies too.">
+<h3>Dock magnification</h3><div class="src">Source: React Bits pattern — <a href="https://github.com/DavidHDev/react-bits">DavidHDev/react-bits</a> (licence NOASSERTION, inspect per component; original reimplementation)</div><p class="how">Icons scale up on hover/focus like a dock. Toolbars/launcher rows; keyboard focus magnifies too.</p>
+<div class="stage"><div class="dock"><button aria-label="Home">⌂</button><button aria-label="Charts">▦</button><button aria-label="Search">⌕</button><button aria-label="Settings">⚙</button><button aria-label="Profile">◉</button></div></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="design-token-specimen" data-cat="principles" data-text="design.md token specimen awesome design.md —  (mit; no third-party brand assets) tokens in a design.md block drive rendered components. switch theme: only token values change, markup identical. brand-kit layer.">
+<h3>DESIGN.md token specimen</h3><div class="src">Source: Awesome DESIGN.md — <a href="https://github.com/VoltAgent/awesome-design-md">VoltAgent/awesome-design-md</a> (MIT; no third-party brand assets)</div><p class="how">Tokens in a DESIGN.md block drive rendered components. Switch theme: only token values change, markup identical. Brand-kit layer.</p>
+<div class="stage"><div><div class="specimen" id="specimen"><h4>Quarterly review</h4><p>Tokens render this card.</p><button class="tokbtn">Primary action</button><code id="tokcode"></code></div>
+<p><button class="ghost" onclick="themeSpec(0)">Calm</button> <button class="ghost" onclick="themeSpec(1)">Bold</button></p></div></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="glass-material" data-cat="dashboard" data-text="glass material card swiftui pattern as html approximation —  (mit) frosted material with saturation boost over colour. ios-style sheets/widgets; keep text contrast ≥4.5:1.">
+<h3>Glass material card</h3><div class="src">Source: SwiftUI pattern as HTML approximation — <a href="https://github.com/twostraws/SwiftUI-Agent-Skill">twostraws/SwiftUI-Agent-Skill</a> (MIT)</div><p class="how">Frosted material with saturation boost over colour. iOS-style sheets/widgets; keep text contrast ≥4.5:1.</p>
+<div class="stage"><div style="background:linear-gradient(130deg,#0f766e,#7c3aed);padding:22px;border-radius:18px"><div class="glassmat"><small>Portfolio</small><b>$128,450</b><small>+2.4% today</small></div></div></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="swipe-actions" data-cat="micro" data-text="list row swipe actions swiftui pattern as html approximation —  (mit) swipe or use buttons to reveal archive/delete. always provide non-gesture path; destructive action confirms.">
+<h3>List row swipe actions</h3><div class="src">Source: SwiftUI pattern as HTML approximation — <a href="https://github.com/twostraws/SwiftUI-Agent-Skill">twostraws/SwiftUI-Agent-Skill</a> (MIT)</div><p class="how">Swipe or use buttons to reveal Archive/Delete. Always provide non-gesture path; destructive action confirms.</p>
+<div class="stage"><div class="swiperow"><div class="swipe-track" id="swipetrack"><div class="swipe-main"><b>Q3 earnings note</b><small>Swipe left, or tab to actions</small></div><button class="swipe-act archive" onclick="swipeReset('Archived ✓')">Archive</button><button class="swipe-act del" onclick="swipeReset('Deleted — undo in toast')">Delete</button></div></div>
+<p><button class="ghost" onclick="swipeOpen()">Reveal actions</button> <span id="swipemsg" role="status"></span></p></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="ios-toggle-stepper" data-cat="micro" data-text="ios toggle + stepper swiftui pattern as html approximation —  (mit) native-feel switch (role=switch) and stepper with tabular value. settings/forms; 44pt targets.">
+<h3>iOS toggle + stepper</h3><div class="src">Source: SwiftUI pattern as HTML approximation — <a href="https://github.com/twostraws/SwiftUI-Agent-Skill">twostraws/SwiftUI-Agent-Skill</a> (MIT)</div><p class="how">Native-feel switch (role=switch) and stepper with tabular value. Settings/forms; 44pt targets.</p>
+<div class="stage"><div class="iosrow"><button class="switch" role="switch" aria-checked="true" aria-label="Notifications" onclick="this.setAttribute('aria-checked',this.getAttribute('aria-checked')!=='true')"></button><div class="stepper"><button aria-label="Decrease" onclick="stepIt(-1)">−</button><output id="stepval">3</output><button aria-label="Increase" onclick="stepIt(1)">+</button></div></div></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="dynamic-island" data-cat="micro" data-text="dynamic island pill swiftui pattern as html approximation —  (mit) live-activity pill expands on tap to show detail. status/now-playing; button semantics, not hover-only.">
+<h3>Dynamic Island pill</h3><div class="src">Source: SwiftUI pattern as HTML approximation — <a href="https://github.com/twostraws/SwiftUI-Agent-Skill">twostraws/SwiftUI-Agent-Skill</a> (MIT)</div><p class="how">Live-activity pill expands on tap to show detail. Status/now-playing; button semantics, not hover-only.</p>
+<div class="stage"><button class="island" id="island" aria-expanded="false" onclick="islandIt()"><span class="wave"><i></i><i></i><i></i></span><b>Now playing</b><span class="more">Track title · 1:24 left — tap to collapse</span></button></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="smooth-accordion" data-cat="micro" data-text="smooth accordion smoothui pattern —  (mit) height animates via grid-rows 0fr→1fr, no js measuring. faq/settings; aria-expanded on the button.">
+<h3>Smooth accordion</h3><div class="src">Source: SmoothUI pattern — <a href="https://github.com/educlopez/smoothui">educlopez/smoothui</a> (MIT)</div><p class="how">Height animates via grid-rows 0fr→1fr, no JS measuring. FAQ/settings; aria-expanded on the button.</p>
+<div class="stage"><div class="acc" id="acc"><button aria-expanded="false" onclick="accIt()">What is included?</button><div class="panel"><div>Everything in the library: rules, demos, sources and licences, synced across repo, Chooser and Alpha.</div></div></div></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="bento-grid" data-cat="hero" data-text="bento grid ui layouts pattern —  (mit) mixed-size cells, one hero cell, scannable proof points. landing features; collapses to single column on mobile.">
+<h3>Bento grid</h3><div class="src">Source: UI Layouts pattern — <a href="https://github.com/ui-layouts/uilayouts">ui-layouts/uilayouts</a> (MIT)</div><p class="how">Mixed-size cells, one hero cell, scannable proof points. Landing features; collapses to single column on mobile.</p>
+<div class="stage"><div class="bento"><div><b>95</b>references</div><div><b>73</b>skills</div><div class="wide"><b>75</b>live demos, sources retained</div></div></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="flint-chart" data-cat="dashboard" data-text="spec-driven bar chart flint chart pattern —  (mit) chart from a declarative spec; every bar labelled with value + unit, source noted. toggle dataset to see spec re-render.">
+<h3>Spec-driven bar chart</h3><div class="src">Source: Flint Chart pattern — <a href="https://github.com/microsoft/flint-chart">microsoft/flint-chart</a> (MIT)</div><p class="how">Chart from a declarative spec; every bar labelled with value + unit, source noted. Toggle dataset to see spec re-render.</p>
+<div class="stage"><div class="flint"><div class="bars" id="flintbars"></div><div class="lbls"><span>Q1</span><span>Q2</span><span>Q3</span><span>Q4</span></div><small>Revenue, NZ$m · source: spec object in code</small><p><button class="ghost" onclick="flintIt()">Switch dataset</button></p></div></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="copy-morph" data-cat="micro" data-text="copy button morph microinteractions.dev pattern —  (mit) copy confirms in place: label morphs to copied ✓ then reverts. commit on click, never on blur/animation end.">
+<h3>Copy button morph</h3><div class="src">Source: microinteractions.dev pattern — <a href="https://github.com/juandinella/microinteractions.dev">juandinella/microinteractions.dev</a> (MIT)</div><p class="how">Copy confirms in place: label morphs to Copied ✓ then reverts. Commit on click, never on blur/animation end.</p>
+<div class="stage"><button class="act copymorph" id="copymorph" onclick="copyMorph()">Copy link</button></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="easing-compare" data-cat="principles" data-text="easing comparison motion design skill —  (mit) same distance/duration, three easings. library tokens: spring for components, ease-out entrances, never linear.">
+<h3>Easing comparison</h3><div class="src">Source: Motion Design Skill — <a href="https://github.com/LottieFiles/motion-design-skill">LottieFiles/motion-design-skill</a> (MIT)</div><p class="how">Same distance/duration, three easings. Library tokens: spring for components, ease-out entrances, never linear.</p>
+<div class="stage"><div class="ease"><div class="track"><div class="ball" data-e="linear"></div></div><small>linear — robotic</small><div class="track"><div class="ball" data-e="cubic-bezier(.2,.8,.3,1)"></div></div><small>ease-out — entrances</small><div class="track"><div class="ball" data-e="cubic-bezier(.2,1.5,.3,1)"></div></div><small>spring — components</small><p><button class="ghost" onclick="easeIt()">Play</button></p></div></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="touch-targets" data-cat="principles" data-text="44pt touch targets apple design skill / hig —  (mit; verify vs apple hig) 28px target fails thumbs; 44×44pt minimum with spacing. audit icon buttons, steppers, row actions.">
+<h3>44pt touch targets</h3><div class="src">Source: Apple Design Skill / HIG — <a href="https://github.com/dickwu/apple-design-skill">dickwu/apple-design-skill</a> (MIT; verify vs Apple HIG)</div><p class="how">28px target fails thumbs; 44×44pt minimum with spacing. Audit icon buttons, steppers, row actions.</p>
+<div class="stage"><div class="targets"><button class="small" aria-label="Too small example">✕</button><span style="color:var(--mut)">28px ✗</span><button class="big">44pt ✓</button></div></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="tauri-window" data-cat="principles" data-text="desktop window chrome tauri ui pattern —  (mit) desktop shell: traffic-light controls, draggable title bar, native keyboard paths. review tauri permissions before adoption.">
+<h3>Desktop window chrome</h3><div class="src">Source: Tauri UI pattern — <a href="https://github.com/agmmnn/tauri-ui">agmmnn/tauri-ui</a> (MIT)</div><p class="how">Desktop shell: traffic-light controls, draggable title bar, native keyboard paths. Review Tauri permissions before adoption.</p>
+<div class="stage"><div class="tauri"><div class="bar"><i></i><i></i><i></i><span style="margin-left:6px">Library — desktop</span></div><div class="body">Content area. Title bar drags the window; controls keep OS order and shortcuts.</div></div></div>
+<details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+</main>
 <footer style="max-width:1200px;margin:auto;padding:0 20px 32px;color:var(--mut)">
 Sources retained per card; patterns paraphrased and reimplemented originally.
 Paid source/prompts never copied. See ../SOURCES.md and ../IMPLEMENTATION.md.
@@ -483,4 +629,42 @@ const kpi=document.getElementById('kpi');let kv=0;const target=128450;
 if(reduced){kpi.textContent='$'+target.toLocaleString()}
 else{const t=setInterval(()=>{kv+=target/40;if(kv>=target){kv=target;clearInterval(t)}
   kpi.textContent='$'+Math.floor(kv).toLocaleString()},30)}
+
+// act-now demos
+document.querySelector('.spot')?.addEventListener('pointermove',e=>{const r=e.currentTarget.getBoundingClientRect();
+ e.currentTarget.style.setProperty('--x',((e.clientX-r.left)/r.width*100)+'%');
+ e.currentTarget.style.setProperty('--y',((e.clientY-r.top)/r.height*100)+'%')});
+const mag=document.getElementById('magnet');
+if(mag&&!reduced){mag.addEventListener('pointermove',e=>{const r=mag.getBoundingClientRect();
+ mag.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.3}px,${(e.clientY-r.top-r.height/2)*.3}px)`});
+ mag.addEventListener('pointerleave',()=>mag.style.transform='')}
+const scr=document.getElementById('scramble');
+function scrambleIt(){if(!scr)return;const target='ALPHA EDGE';if(reduced){scr.textContent=target;return}
+ const glyphs='ABCDEFGHIJKLMNOPQRSTUVWXYZ#%&';let frame=0;
+ const iv=setInterval(()=>{frame++;scr.textContent=[...target].map((c,i)=>i<frame/2||c===' '?c:glyphs[Math.floor(Math.random()*glyphs.length)]).join('');
+  if(frame>target.length*2){clearInterval(iv);scr.textContent=target}},40)}
+scr?.addEventListener('pointerenter',scrambleIt);scr?.addEventListener('focus',scrambleIt);
+const themes=[{brand:'#0f766e',surface:'#1c212b',on:'#e8eaf0',r:'14px',fs:'20px'},{brand:'#b45309',surface:'#fff7ed',on:'#431407',r:'4px',fs:'24px'}];
+function themeSpec(i){const s=document.getElementById('specimen'),th=themes[i];
+ for(const k in th)s.style.setProperty('--'+k,th[k]);
+ document.getElementById('tokcode').textContent='--brand:'+th.brand+' --radius:'+th.r+' --title:'+th.fs}
+themeSpec(0);
+function swipeOpen(){document.getElementById('swipetrack').style.transform='translateX(-152px)'}
+function swipeReset(m){document.getElementById('swipetrack').style.transform='';document.getElementById('swipemsg').textContent=m}
+let stepV=3;function stepIt(d){stepV=Math.max(0,Math.min(9,stepV+d));document.getElementById('stepval').textContent=stepV}
+function islandIt(){const i=document.getElementById('island');i.classList.toggle('open');
+ i.setAttribute('aria-expanded',i.classList.contains('open'))}
+function accIt(){const a=document.getElementById('acc');a.classList.toggle('open');
+ a.querySelector('button').setAttribute('aria-expanded',a.classList.contains('open'))}
+const flintSets=[[42,58,51,74],[30,44,66,59]];let flintI=0;
+function flintRender(){const data=flintSets[flintI],max=Math.max(...data);
+ document.getElementById('flintbars').innerHTML=data.map(v=>`<div class="bar" style="height:${v/max*88}px"><span>${v}</span></div>`).join('')}
+function flintIt(){flintI=1-flintI;flintRender()} flintRender();
+function copyMorph(){const b=document.getElementById('copymorph');
+ navigator.clipboard&&navigator.clipboard.writeText(location.href);
+ b.textContent='Copied ✓';b.classList.add('done');
+ setTimeout(()=>{b.textContent='Copy link';b.classList.remove('done')},1400)}
+function easeIt(){document.querySelectorAll('.ease .ball').forEach(b=>{
+ b.animate([{transform:'translateX(0)'},{transform:'translateX(232px)'}],
+ {duration:reduced?1:900,easing:b.dataset.e,fill:'forwards'})})}
 </script></body></html>

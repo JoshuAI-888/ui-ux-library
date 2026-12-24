@@ -9,6 +9,8 @@ Verified 2026-12-24. Demo gallery: `demos/index.html` (self-contained, no extern
 
 ## Implemented (live demo)
 
+- Act-now Dot priorities (24 Dec, 18 new cards, 57→75 demos): React Bits spotlight/magnetic/scramble/gradient-text/border-beam/dock (`#spotlight-card`…), Awesome DESIGN.md token specimen (`#design-token-specimen`), SwiftUI glass material/swipe actions/toggle+stepper/Dynamic Island, SmoothUI accordion, UI Layouts bento, Flint spec chart, microinteractions copy morph, Motion easing compare, Apple 44pt targets, Tauri window chrome. Original reimplementations; React Bits licence NOASSERTION — inspect per component.
+
 - Charles Liu 17 polish rules — `demos/index.html#polish-rules`
 - Charles Liu polish rules Dec 2026 (type scale, text-wrap, middle truncation, proximity) — `demos/index.html#type-scale`
 - Charles Liu hero/polish Dec 2026 (fluted glass, scrim, font aesthetics, poster treatments, footer reward, Jakob's law) — `demos/index.html#fluted-glass`
@@ -41,7 +43,7 @@ Verified 2026-12-24. Demo gallery: `demos/index.html` (self-contained, no extern
 - Den patterns beyond demo subset (loading screens, 3D/globe/helix effects, CTA/footer variants): named in catalogue, demo subset only.
 - janm_ux 43 resources: reference links, not reimplemented.
 - Skills (Impeccable, transitions.dev, GSAP, Make Interfaces, charles-skills): verified, NOT installed; trial Impeccable first after owner approval.
-- Gaps not yet catalogued: WCAG accessibility depth, form validation, data-table/chart encoding, UX writing, IA, design tokens, performance budgets, i18n, research/testing. Native mobile partially filled 24 Dec by Dot references (SwiftUI Agent Skill, Apple Design Skill, Appllama, SwiftUI FLX) — reference only, no demos.
+- Gaps not yet catalogued: WCAG accessibility depth, form validation, data-table/chart encoding, UX writing, IA, design tokens, performance budgets, i18n, research/testing. Native mobile partially filled 24 Dec by Dot references; SwiftUI/Apple patterns now have HTML-approximation demos (glass material, swipe actions, toggle/stepper, Dynamic Island, 44pt targets).
 - Unfiled Facebook saves (~2,285): UX/UI items may sit there; newest-100 triage would surface them.
 
 ## Sync rule
