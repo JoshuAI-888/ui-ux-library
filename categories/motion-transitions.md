@@ -16,3 +16,11 @@ Motion and transitions — springs, 200-400ms components, 600ms entrances max, r
 - Source: GreenSock (via Lindsay.ai) — https://github.com/greensock/gsap-skills
 - Licence: Free official; not installed | Status: filed | Implementation: reference | Verified: 2026-12-24
 - How to use: Scroll-motion layer: ScrollTrigger, pinning, parallax, timelines. Safest install of Lindsay four.
+
+## Dot Repo Compass motion sources (merged 2026-12-24)
+Reference rows in `index.json`: animate.css, lottie-web, GSAP runtime
+(custom terms — distinct from GSAP skills), Motion AI Kit,
+microinteractions.dev (act now; reorder commits explicitly, never on blur),
+Emil Kowalski skills (act now, canonical), Motion Design Skill (act now),
+Scroll Craft, Morphicons, Paper Shaders (starred-only, hero/decorative).
+Library timing/reduced-motion rules prevail over every source.

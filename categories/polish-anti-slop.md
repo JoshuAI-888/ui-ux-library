@@ -21,3 +21,11 @@ Polish and anti-slop — taste layer, finishing rules, AI-tell removal.
 - Source: Facebook save, author unverified — https://facebook.com/reel/1517817833599927/
 - Licence: Unverified | Status: inbox | Implementation: pending | Verified: 2026-12-24
 - How to use: Inspect author/content before filing; likely overlaps Charles unslop / Impeccable.
+
+## Dot Repo Compass taste sources (merged 2026-12-24)
+Reference/skill rows in `index.json`: UI Skills rules (act now),
+Taste Skill, anti-slop, Hallmark, design-taste (starred-only), Genjutsu,
+UX/UI Agent Skills, Awesome DESIGN.md (starred-only, act now — design-system
+documents; no copying third-party brand assets), Astryx, Flexoki.
+Impeccable remains the single review owner; these are mines for missing
+rules, never stacked defaults.

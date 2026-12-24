@@ -42,10 +42,10 @@ Tool for designing custom grid/pixel typefaces by editing letterforms on a grid.
 
 Pixel-style icon package with a distinctive retro grid look. Use when the brand is deliberately pixel/retro; for general product UI prefer Phosphor. Verify the licence of the specific pack before commercial use.
 
-## UI Skills
-- https://ui-skills.com · skills directory · Mixed; verify per skill · mentioned by: janm_ux / seed tips · verified 2026-12-24
+## UI Skills (ibelick/ui-skills)
+- https://github.com/ibelick/ui-skills · skill repo / directory · MIT · mentioned by: janm_ux / seed tips / Dot · verified 2026-12-24
 
-Directory of UI-focused agent skills (named in janm_ux's skill roundups alongside /animate, /interface-design, /data-visualization style skills). Agents browse it to discover a skill for a gap, then apply our rule: AITMPL first, preview scripts, owner approves any install. Exact catalogue not independently verified 24 Dec — treat listings as leads.
+Act now (Dot): design-engineering rules and concrete UI guidance for coding agents; exact upstream reconciled with the ui-skills.com directory. Starred and forked, not runtime tested. Map individual rules to brand-kit tokens; AITMPL first, preview scripts, owner approves any install.
 
 ## SkillsSH (skills.sh)
 - https://skills.sh · skills directory · Mixed; verify per skill · mentioned by: janm_ux · verified 2026-12-24
@@ -137,12 +137,59 @@ Charles Liu's public skill pack — the real artefact behind his POLISH reel, no
 
 Den Kravchu's paid prompt library of cinematic website templates/sections/3D scenes: copy prompt, paste into Claude, get a site; source + MCP only on top tier. We take only the free named-pattern vocabulary; paid prompts/source are never copied or retrieved.
 
-## Emil Kowalski UI skill
-- https://github.com/emilkowalski · skill (lead) · Verify per repo · mentioned by: Seed tips / saved forks · verified 2026-12-24
+## Emil Kowalski skills (emilkowalski/skills)
+- https://github.com/emilkowalski/skills · skill repo · MIT · mentioned by: Seed tips / Dot · verified 2026-12-24
 
-Apple-inspired UI skill named in seed tips and saved as a GitHub fork (Emil-kolwaski-design-skills). Dedupe against Impeccable/Charles before any trial; exact repo/licence not independently verified 24 Dec.
+Act now (Dot): design-engineering guidance with motion and visual polish; canonical upstream, starred and forked, not runtime tested. The attentiondotnet wrapper is a near-duplicate — do not import both.
 
 ## Saved GitHub forks shortlist
-- https://github.com/JoshuAI-888 · repos (unvetted) · Check per repo · mentioned by: GitHub JoshuAI-888 · verified 2026-12-24
+- https://github.com/JoshuAI-888 · collection pointer · Per-repo licence in index · mentioned by: Dot Repo Compass · verified 2026-12-24
 
-the owner's saved UI/design forks found by topic search 24 Dec: smoothui, swiftui-flx, tauri-ui, screenshot-to-code, tambo-gen-ui + openui-gen-ui (generative UI), financial-agent-ui, hallmark-design-skill, animate.css, flexoki, archify, erd-studio, WrenAI generative BI, OpenTerminal, MAM-design-kit (own, private). Inbox/unvetted: vet licence + quality before use; Repo Compass catalogue pending Dot.
+Merged 24 Dec 2026 via Dot's UI/UX slice: 70 families as individual index rows (10 starred-only). Leftovers not in the slice: erd-studio, WrenAI, OpenTerminal, MAM-design-kit (own, private).
+
+## Dot Repo Compass UI/UX slice — merged 2026-12-24
+
+70 collection families imported as individual rows in `index.json`
+(references/skills), paraphrased from Dot's metadata-only slice; nothing
+installed or runtime tested, per-component licence still to verify before
+reuse. Duplicates merged in place, not re-added: Impeccable,
+Make Interfaces Feel Better, UI Skills (ibelick/ui-skills) and
+Emil Kowalski skills (emilkowalski/skills); Charles and AITMPL anchors
+reconciled (neither observed in the collection). Priorities: React Bits,
+Awesome DESIGN.md and SwiftUI Agent Skill first.
+
+Starred-only (10, no fork observed — fork/star status flagged in index):
+DavidHDev/react-bits (act now, NOASSERTION), h3nryprod01/design-taste (MIT),
+MengTo/Skills (MIT), VoltAgent/awesome-design-md (act now, MIT),
+juliobsz/skills (MIT), twostraws/SwiftUI-Agent-Skill (act now, MIT),
+paper-design/shaders (Apache-2.0), dgreenheck/webgpu-claude-skill (unknown
+licence), Barty-Bart/motion-graphics (NOASSERTION), CanvyDocs/CanvyDocs
+(AGPL-3.0).
+
+Starred and forked (60): animate-css/animate.css, airbnb/lottie-web,
+greensock/GSAP (custom terms), motiondivision/ai-kit, kepano/flexoki,
+educlopez/smoothui (act now), ui-layouts/uilayouts (act now),
+cocopon/tweakpane, microsoft/flint-chart (act now), ibelick/ui-skills
+(act now, merged), jakubkrehel/make-interfaces-feel-better (act now,
+merged), Leonxlnx/taste-skill, miqdadbadjuber/anti-slop, Nutlope/hallmark,
+pbakaus/impeccable (merged), AThevon/genjutsu, ckryptickunal/OpenDesigner,
+meta/astryx (act now), plugin87/ux-ui-agent-skills, agmmnn/tauri-ui
+(act now), CopilotKit/OpenIntelligentUI, tambo-ai/tambo (archived — do not
+adopt), thesysdev/open-intelligent-ui, thesysdev/openui,
+microsoft/fluentui-emoji, guillermolg00/morphicons, Jaksenc/icon-design,
+abi/screenshot-to-code, bernaferrari/FigmaToCode (GPL-3.0),
+ethanplusai/designtaste, MengTo/threeui, DavidHDev/canvas-ui,
+prazzon/Flexbox-Labs, Appllama/appllama-skills,
+juandinella/microinteractions.dev (act now),
+attentiondotnet/emilkowalski_skills (near-duplicate wrapper — upstream
+canonical), emilkowalski/skills (act now, merged),
+LottieFiles/motion-design-skill (act now), felipemenezes098/swiftui-flx
+(AGPL-3.0), dickwu/apple-design-skill (act now), storytold/figcraft,
+superdesigndev/superdesign, nateherkai/scroll-craft, megh-bari/pattern-craft,
+kuroi17/flimsy, nilbuild/page-mascot, microsoft/data-formulator,
+Aryanutkarsh/SeeCode, cathrynlavery/diagram-design, tt-a1i/archify,
+virattt/financial-agent-ui, lucasmarkes/hairline, blendi-remade/dioramas,
+mrdoob/three.js, pmndrs/react-postprocessing,
+algorithm-visualizer/algorithm-visualizer, iart-ai/motion-skills,
+Leonxlnx/cinetic, Aaryan1524/Visualize, careerhackeralex/visualize.
+Full purpose/licence/activity/overlap/install caution per repo: `index.json`.

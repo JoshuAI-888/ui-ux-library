@@ -1,6 +1,6 @@
 # skills-tools
 
-Exhaustive skills catalogue, 2026-12-24. 57 skills/routes. Nothing installed; preview files/scripts first, owner approves every install. One owner per layer: taste / component-motion / scroll-motion / components / dashboard / deploy.
+Exhaustive skills catalogue, 2026-12-24. 73 skills/routes (57 + 17 Dot-merged − 1 duplicate Emil row removed). Nothing installed; preview files/scripts first, owner approves every install. One owner per layer: taste / component-motion / scroll-motion / components / dashboard / deploy.
 
 WARNING: skills.sh rankings were gamed by ~9,100 fake infostealer skills (24 Dec 2026). Never install from rankings; verify publisher, preview scripts.
 
@@ -345,3 +345,17 @@ WARNING: skills.sh rankings were gamed by ~9,100 fake infostealer skills (24 Dec
 - Licence: Own | Status: verified | Layer: picker | Verified: 2026-12-24
 - What/when: Pick rules/patterns/demos from this library before building.
 - Install route: Install only with owner approval; agents read repo directly meanwhile
+
+## Dot Repo Compass skills (merged 2026-12-24, none installed)
+17 new skill rows in `index.json`: design-taste, MengTo Skills, juliobsz
+skills, SwiftUI Agent Skill (priority, starred-only), WebGPU Claude Skill,
+motion-graphics, Motion AI Kit, UI Skills rules (ibelick/ui-skills),
+Taste Skill, anti-slop, Genjutsu, UX/UI Agent Skills, Appllama Skills,
+Motion Design Skill, Icon Design, Motion Skills, Diagram Design.
+Duplicates merged in place: Impeccable (Apache-2.0), Make Interfaces Feel
+Better (MIT), Hallmark (Nutlope/hallmark, MIT), Emil Kowalski skills
+(emilkowalski/skills, MIT; wrapper not imported), Apple Design Skill
+(dickwu/apple-design-skill, MIT). Taste-layer warning: Impeccable is the
+review owner — design-taste/taste-skill/anti-slop/hallmark are reference
+mines for missing rules, never stacked defaults. Preview scripts and
+licence-check every skill; owner approves any install.

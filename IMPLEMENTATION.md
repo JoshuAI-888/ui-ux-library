@@ -2,8 +2,9 @@
 
 Verified 2026-12-24. Demo gallery: `demos/index.html` (self-contained, no external deps).
 
-- Entries: 23 (20 filed, 3 inbox)
+- Entries: 23 (21 filed, 2 inbox)
 - Named rules/patterns/resources unpacked: 313
+- References: 95 (29 + 66 Dot-merged); Skills: 73 (57 + 17 Dot-merged − 1 duplicate Emil row)
 - Entries with live demo: 9; reference-only: 12; pending: 2
 
 ## Implemented (live demo)
@@ -36,13 +37,13 @@ Verified 2026-12-24. Demo gallery: `demos/index.html` (self-contained, no extern
 ## Pending
 
 - Facebook AI-slop reel: author/content unverified, inspect before filing.
-- Saved GitHub forks shortlist: unvetted; dedupe Emil/Hallmark vs Impeccable/Charles; Repo Compass catalogue pending Dot.
+- Saved GitHub forks leftovers not in Dot slice: erd-studio, WrenAI, OpenTerminal, MAM-design-kit (own, private) — still unvetted.
 - Den patterns beyond demo subset (loading screens, 3D/globe/helix effects, CTA/footer variants): named in catalogue, demo subset only.
 - janm_ux 43 resources: reference links, not reimplemented.
 - Skills (Impeccable, transitions.dev, GSAP, Make Interfaces, charles-skills): verified, NOT installed; trial Impeccable first after owner approval.
-- Gaps not yet catalogued: WCAG accessibility depth, form validation, data-table/chart encoding, UX writing, IA, native mobile HIG/Material, design tokens, performance budgets, i18n, research/testing.
+- Gaps not yet catalogued: WCAG accessibility depth, form validation, data-table/chart encoding, UX writing, IA, design tokens, performance budgets, i18n, research/testing. Native mobile partially filled 24 Dec by Dot references (SwiftUI Agent Skill, Apple Design Skill, Appllama, SwiftUI FLX) — reference only, no demos.
 - Unfiled Facebook saves (~2,285): UX/UI items may sit there; newest-100 triage would surface them.
 
 ## Sync rule
 Every new find: add entry to index.json + category file + demo if implementable + Chooser + Alpha mirror, same run, deduped by source URL/title. Update this tracker and SOURCES.md verified date.
-- TODO (Dot Repo Compass): merge Dot's stars/forks export when it arrives (requested 24 Dec 17:45 via Alpha _comms, Drive id 1btb5wtavyWc--bOJIJlFQ6iQARwkYSpb; Dot has not acknowledged Repo Compass since 12 Dec — do not block on it). On arrival: dedupe against inbox shortlist, licence-check each, retain source, file UI/design keepers here + Chooser + Alpha.
+- Dot Repo Compass: DONE 24 Dec 2026. Export received (70 UI/UX families + Charles/AITMPL anchors, 10 starred-only) and merged: 66 new reference rows, 17 new skill rows, duplicates merged in place (Impeccable, Make Interfaces Feel Better, UI Skills, Emil; anchors Charles/AITMPL reconciled, neither in collection), 1 duplicate Emil skill row removed. No new area created — all fit existing categories. Priorities: React Bits, Awesome DESIGN.md, SwiftUI Agent Skill (all starred-only). Tambo archived/do-not-adopt. Metadata only: nothing installed, starred, forked or runtime tested; per-component licence check before reuse. Chooser + Alpha mirror sync still to do in the same-run rule.

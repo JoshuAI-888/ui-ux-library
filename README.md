@@ -6,7 +6,9 @@ where feasible, a **live implementation** in `demos/index.html` showing agents
 exactly how to build it.
 
 Built 24 Dec 2026 from a full verification scan of the owner's sources
-(see `SOURCES.md`). Kept in sync with the UI Element Chooser (canonical
+(see `SOURCES.md`). Dot's Repo Compass UI/UX slice merged the same day:
+70 collection families (10 starred-only) as reference/skill rows —
+95 references, 73 skills, 23 entries; duplicates merged in place. Kept in sync with the UI Element Chooser (canonical
 growing home, 22 entries / 16 sources at build; 23 repo entries here because
 Charles Liu's 17 polish rules are unpacked as their own entry) and the Alpha
 Library Pillar 1 mirror. New finds are added here, to the Chooser and to Alpha

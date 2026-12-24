@@ -11,3 +11,11 @@ Dashboards and data — KPI cards, gauges with numeric labels (never colour alon
 - Source: Code & Chill — https://codeandchill.store/templates/lucent
 - Licence: Paid US$91; pattern only | Status: filed | Implementation: demo | Verified: 2026-12-24
 - How to use: KPI overview + drag pipeline + quota ring + Cmd-K + live appearance panel for deal/fund/research screens. Demo: [demos/index.html#kpi-glass](../demos/index.html#kpi-glass).
+
+## Dot Repo Compass data sources (merged 2026-12-24)
+Reference rows in `index.json`: Flint Chart (act now, MIT, agent-readable
+chart representation; units/source/axis/missing-data checks still apply),
+Data Formulator (exploration UI patterns), Financial Agent UI (unknown
+licence, interface examples only), Tweakpane (parameter panels),
+Diagram Design / Archify / SeeCode (diagrams; animation never source of
+truth).

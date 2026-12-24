@@ -12,7 +12,12 @@ Component libraries and inspiration sources — verify licence per component, ne
 - Licence: Paid prompts/courses untouched | Status: filed | Implementation: reference | Verified: 2026-12-24
 - How to use: Inspiration workflow: pick a shot, screenshot start/middle/end, note duration/feel, recreate with spring, report timing. Sites: 60fps.design, Design Spells, Mobbin, MotionSites previews, UI Skills.
 
-## Saved GitHub forks UI/design shortlist (JoshuAI-888, unvetted)
-- Source: JoshuAI-888 GitHub forks — https://github.com/JoshuAI-888
-- Licence: Forks saved, not vetted | Status: inbox | Implementation: pending | Verified: 2026-12-24
-- How to use: smoothui, swiftui-flx, tauri-ui, screenshot-to-code, tambo/openui generative UI, financial-agent-ui, hallmark + Emil design skills, animate.css, flexoki, archify, erd-studio, WrenAI, OpenTerminal, MAM-design-kit (own). Dedupe Emil/Hallmark vs Impeccable/Charles; Repo Compass pending Dot.
+## Saved GitHub forks UI/design collection — merged via Dot Repo Compass
+- Source: Dot UI/UX slice, 24 Dec 2026 — https://github.com/JoshuAI-888
+- Licence: per repo in index | Status: filed | Implementation: reference | Verified: 2026-12-24
+- How to use: collection pointer only; use individual reference/skill rows. Leftovers not in Dot slice: erd-studio, WrenAI, OpenTerminal, MAM-design-kit (own).
+
+## Dot Repo Compass collection (merged 2026-12-24)
+- Source: Dot UI/UX slice — individual rows in `index.json` references/skills
+- Licence: per repo | Status: filed | Implementation: reference | Verified: 2026-12-24
+- How to use: 70 families (10 starred-only). Component priorities: React Bits (starred-only, NOASSERTION — licence check first), SmoothUI, UI Layouts, Canvas UI, ThreeUI, Tauri UI (desktop), Astryx + Awesome DESIGN.md (design systems), generative UI: OpenUI / OpenIntelligentUI / thesysdev open-intelligent-ui (Tambo archived, do not adopt), native: SwiftUI Agent Skill + SwiftUI FLX + Apple Design Skill. Nothing installed; preview and licence-check per component.

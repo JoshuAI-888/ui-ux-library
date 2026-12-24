@@ -18,5 +18,6 @@ Scan date: 2026-12-24. Own-words paraphrase; source URLs retained. Limits stated
 | Facebook Design and UI collection | saved list | 2026-12-24 live check | 12 items | Paraphrase only | 1 poster post misfiled; ~2,285 unfiled saves not yet triaged for UX/UI |
 | Alpha Library seed entries | library | 2026-12-24 fold (104 entries) | Mirrored | Own-words | Drive canonical until brain migration |
 | UI Element Chooser | library | 2026-12-24 (22 entries/16 sources) | Canonical growing home | Own-words | This repo syncs with it |
-| Saved GitHub forks (JoshuAI-888) | repos | 2026-12-24 topic search | Inbox/unvetted | Check per repo | Stars not visible via connector; Repo Compass pending Dot |
+| Saved GitHub forks (JoshuAI-888) | repos | 2026-12-24 topic search | Merged via Dot | Check per repo | Leftovers erd-studio/WrenAI/OpenTerminal/MAM-design-kit unvetted |
+| Dot Repo Compass UI/UX slice | collection export | 2026-12-24 | Merged: 70 families, 10 starred-only | Per repo in index | Metadata only, not runtime tested; classification by name/description/topic/lineage, not code audit |
 | Component libraries (BoardUI etc.) | libraries | 2026-12-24 cross-check | Reference | Mixed MIT/paid | Counts/pricing vary by source/date |
