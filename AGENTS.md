@@ -17,6 +17,8 @@ You are building UI. This repo is the shared UI/UX canon. Follow it.
 ## Non-negotiable rules
 
 - **Retain the source** of every rule you apply or add: name + URL + licence.
+- **Never name the owner** in this public repo: say "the owner", never a
+  personal name, in titles, rules, approvals or commit messages.
 - **Never copy paid source or paid prompts** (Code & Chill templates,
   GetLayers prompts, MotionSites prompts, Pro component tiers). Paraphrase
   the pattern, build original code.
