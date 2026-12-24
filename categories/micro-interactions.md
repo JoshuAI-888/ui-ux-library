@@ -1,3 +1,13 @@
+---
+area: micro-interactions
+title: Micro-interactions
+use_when: buttons, toggles, feedback, small state changes
+demo_filter: micro
+demo_gallery: demos/index.html
+related_areas: [motion-transitions, forms-inputs]
+index: index.json (filter category == micro-interactions)
+---
+
 # micro-interactions
 
 Named micro-interactions — ask an agent by name, 1-2 per component, never decorate everything.

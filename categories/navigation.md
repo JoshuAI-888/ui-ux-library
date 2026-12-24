@@ -1,3 +1,13 @@
+---
+area: navigation
+title: Navigation
+use_when: tabs, menus, sheets, routing chrome
+demo_filter: micro
+demo_gallery: demos/index.html
+related_areas: [micro-interactions, layout-spacing]
+index: index.json (filter category == navigation)
+---
+
 # navigation
 
 Navigation — pill morphs, drawers, curtain menus, search drop, brand-settings theming.

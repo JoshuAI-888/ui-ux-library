@@ -1,3 +1,13 @@
+---
+area: motion-transitions
+title: Motion & transitions
+use_when: named transitions, scroll motion, easing, springs
+demo_filter: motion
+demo_gallery: demos/index.html
+related_areas: [micro-interactions]
+index: index.json (filter category == motion-transitions)
+---
+
 # motion-transitions
 
 Motion and transitions — springs, 200-400ms components, 600ms entrances max, reduced-motion opacity fades, touch and keyboard parity, one motion owner per layer.

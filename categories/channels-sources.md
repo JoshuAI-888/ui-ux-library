@@ -1,3 +1,13 @@
+---
+area: channels-sources
+title: Channels & sources
+use_when: creators/channels watched, source provenance
+demo_filter: principles
+demo_gallery: demos/index.html
+related_areas: [skills-tools]
+index: index.json (filter category == channels-sources)
+---
+
 # channels-sources
 
 Channels and sources — watch status, verdicts, verification limits.

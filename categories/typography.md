@@ -1,3 +1,13 @@
+---
+area: typography
+title: Typography
+use_when: type scale, truncation, font choice
+demo_filter: principles
+demo_gallery: demos/index.html
+related_areas: [hero-landing, polish-anti-slop]
+index: index.json (filter category == typography)
+---
+
 # typography
 
 Typography — type scale, line height, wrapping, truncation.

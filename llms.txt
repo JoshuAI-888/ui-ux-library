@@ -1,0 +1,27 @@
+# UI/UX Library — agent map (llms.txt)
+
+Start: AGENTS.md (rules + routing table) -> index.json (machine index) -> categories/<area>.md -> demos/index.html#<demo-id>.
+Stack order: brand kit -> AITMPL first check -> one owner skill per layer -> deploy gate.
+Rules: scan first, never duplicate; retain source+licence; never copy paid source; never name the owner; preview skill scripts; no install/buy/signup without owner approval.
+Validate after any edit: python3 scripts/validate.py
+
+## Areas (category = area id in index.json)
+- dashboards-data | categories/dashboards-data.md | demo_filter=dashboard | use when: KPI cards, gauges, charts, tables, Cmd-K, data screens | entries 2, references 10, skills 6, demos 4 | related: principles-ux, components-libraries
+- hero-landing | categories/hero-landing.md | demo_filter=hero | use when: landing pages, hero sections, marketing polish | entries 3, references 1, skills 6, demos 7 | related: typography, motion-transitions, polish-anti-slop
+- motion-transitions | categories/motion-transitions.md | demo_filter=motion | use when: named transitions, scroll motion, easing, springs | entries 3, references 20, skills 11, demos 19 | related: micro-interactions
+- micro-interactions | categories/micro-interactions.md | demo_filter=micro | use when: buttons, toggles, feedback, small state changes | entries 1, references 2, skills 0, demos 33 | related: motion-transitions, forms-inputs
+- forms-inputs | categories/forms-inputs.md | demo_filter=micro | use when: forms, validation, error/empty states, pickers | entries 0, references 2, skills 2, demos 0 | related: principles-ux, micro-interactions
+- navigation | categories/navigation.md | demo_filter=micro | use when: tabs, menus, sheets, routing chrome | entries 1, references 0, skills 0, demos 0 | related: micro-interactions, layout-spacing
+- layout-spacing | categories/layout-spacing.md | demo_filter=principles | use when: spacing scale, grids, bento, proximity | entries 0, references 3, skills 1, demos 0 | related: hero-landing, dashboards-data
+- typography | categories/typography.md | demo_filter=principles | use when: type scale, truncation, font choice | entries 1, references 1, skills 0, demos 0 | related: hero-landing, polish-anti-slop
+- polish-anti-slop | categories/polish-anti-slop.md | demo_filter=principles | use when: taste review, removing AI-slop look, detail rules | entries 4, references 7, skills 16, demos 0 | related: typography, hero-landing
+- principles-ux | categories/principles-ux.md | demo_filter=principles | use when: states, accessibility basics, touch targets, heuristics | entries 2, references 2, skills 2, demos 12 | related: forms-inputs, layout-spacing
+- components-libraries | categories/components-libraries.md | demo_filter=micro | use when: choosing component libraries, icons, kits | entries 3, references 22, skills 7, demos 0 | related: skills-tools, dashboards-data
+- skills-tools | categories/skills-tools.md | demo_filter=principles | use when: agent skills, directories, install routes, tooling | entries 2, references 25, skills 22, demos 0 | related: components-libraries, polish-anti-slop
+- channels-sources | categories/channels-sources.md | demo_filter=principles | use when: creators/channels watched, source provenance | entries 1, references 0, skills 0, demos 0 | related: skills-tools
+
+## Files
+- index.json: areas[], entries[], references[], skills[], demos[] — every item has id, category, tags (incl. synonyms), use_when, licence; skills add layer+install_route+status; demos add anchor + backlinks.
+- demos/index.html: 75 live demos, filter chips all/motion/micro/principles/hero/dashboard, card id = index demos[].id.
+- references/SITES-AND-REPOS.md: investigated sites/repos. SOURCES.md: provenance/watch. IMPLEMENTATION.md: implemented vs pending. METADATA.md: audit + routing tests.
+- skills/ui-ux-library-picker/SKILL.md: picker workflow. CLAUDE.md: Claude-specific rules.

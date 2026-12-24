@@ -1,3 +1,13 @@
+---
+area: polish-anti-slop
+title: Polish & anti-slop
+use_when: taste review, removing AI-slop look, detail rules
+demo_filter: principles
+demo_gallery: demos/index.html
+related_areas: [typography, hero-landing]
+index: index.json (filter category == polish-anti-slop)
+---
+
 # polish-anti-slop
 
 Polish and anti-slop — taste layer, finishing rules, AI-tell removal.

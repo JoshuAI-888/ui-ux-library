@@ -1,3 +1,13 @@
+---
+area: layout-spacing
+title: Layout & spacing
+use_when: spacing scale, grids, bento, proximity
+demo_filter: principles
+demo_gallery: demos/index.html
+related_areas: [hero-landing, dashboards-data]
+index: index.json (filter category == layout-spacing)
+---
+
 # layout-spacing
 
 Layout and spacing — one scale, grouping gaps, proximity.

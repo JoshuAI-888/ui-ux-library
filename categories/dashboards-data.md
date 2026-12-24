@@ -1,3 +1,13 @@
+---
+area: dashboards-data
+title: Dashboards & data
+use_when: KPI cards, gauges, charts, tables, Cmd-K, data screens
+demo_filter: dashboard
+demo_gallery: demos/index.html
+related_areas: [principles-ux, components-libraries]
+index: index.json (filter category == dashboards-data)
+---
+
 # dashboards-data
 
 Dashboards and data — KPI cards, gauges with numeric labels (never colour alone), drag boards, Cmd-K.

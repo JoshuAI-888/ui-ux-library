@@ -1,3 +1,13 @@
+---
+area: principles-ux
+title: UX principles
+use_when: states, accessibility basics, touch targets, heuristics
+demo_filter: principles
+demo_gallery: demos/index.html
+related_areas: [forms-inputs, layout-spacing]
+index: index.json (filter category == principles-ux)
+---
+
 # principles-ux
 
 UX principles — build order, failure states, Fitts, Jakob's law, spacing.

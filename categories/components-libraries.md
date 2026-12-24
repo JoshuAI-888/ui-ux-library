@@ -1,3 +1,13 @@
+---
+area: components-libraries
+title: Components & libraries
+use_when: choosing component libraries, icons, kits
+demo_filter: micro
+demo_gallery: demos/index.html
+related_areas: [skills-tools, dashboards-data]
+index: index.json (filter category == components-libraries)
+---
+
 # components-libraries
 
 Component libraries and inspiration sources — verify licence per component, never copy paid source.

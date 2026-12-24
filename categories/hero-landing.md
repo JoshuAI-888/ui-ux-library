@@ -1,3 +1,13 @@
+---
+area: hero-landing
+title: Hero & landing
+use_when: landing pages, hero sections, marketing polish
+demo_filter: hero
+demo_gallery: demos/index.html
+related_areas: [typography, motion-transitions, polish-anti-slop]
+index: index.json (filter category == hero-landing)
+---
+
 # hero-landing
 
 Hero and landing — fluted glass, scrim, motif thread, poster treatments, footer reward.

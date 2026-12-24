@@ -14,6 +14,27 @@ You are building UI. This repo is the shared UI/UX canon. Follow it.
 4. Copy implementation approach from `demos/index.html` cards; adapt to the
    project's stack. Demos are original vanilla CSS/JS reimplementations.
 
+
+## Routing table (task -> area -> demo filter -> owner layer)
+
+| Task | Area file | Demo filter | Owner skill layer |
+|---|---|---|---|
+| dashboard/KPI/chart | `categories/dashboards-data.md` | dashboard | dashboard |
+| landing/hero | `categories/hero-landing.md` | hero | hero |
+| transitions/scroll motion | `categories/motion-transitions.md` | motion | component-motion / scroll-motion |
+| buttons/feedback | `categories/micro-interactions.md` | micro | component-motion |
+| forms/errors/pickers | `categories/forms-inputs.md` | micro | components |
+| tabs/menus/sheets | `categories/navigation.md` | micro | components |
+| layout/spacing/grid | `categories/layout-spacing.md` | principles | taste |
+| type/fonts | `categories/typography.md` | principles | taste |
+| anti-slop review/polish | `categories/polish-anti-slop.md` | principles | taste |
+| states/a11y/touch | `categories/principles-ux.md` | principles | taste |
+| choose component library | `categories/components-libraries.md` | micro | components |
+| find/install a skill | `categories/skills-tools.md` | principles | directory (preview first) |
+| source provenance/watch | `categories/channels-sources.md` | principles | — |
+
+Machine routing: `llms.txt` (map), `index.json` areas[]/tags/use_when, `METADATA.md` (audit + query tests). Run `python3 scripts/validate.py` after edits; it must pass.
+
 ## Non-negotiable rules
 
 - **Retain the source** of every rule you apply or add: name + URL + licence.

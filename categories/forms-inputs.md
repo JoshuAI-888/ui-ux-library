@@ -1,3 +1,13 @@
+---
+area: forms-inputs
+title: Forms & inputs
+use_when: forms, validation, error/empty states, pickers
+demo_filter: micro
+demo_gallery: demos/index.html
+related_areas: [principles-ux, micro-interactions]
+index: index.json (filter category == forms-inputs)
+---
+
 # forms-inputs
 
 Forms and inputs — glass/liquid fields, OTP, payment, validation states. Gap: full validation rules not yet catalogued.

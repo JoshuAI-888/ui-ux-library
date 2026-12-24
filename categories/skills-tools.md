@@ -1,3 +1,13 @@
+---
+area: skills-tools
+title: Skills & tools
+use_when: agent skills, directories, install routes, tooling
+demo_filter: principles
+demo_gallery: demos/index.html
+related_areas: [components-libraries, polish-anti-slop]
+index: index.json (filter category == skills-tools)
+---
+
 # skills-tools
 
 Exhaustive skills catalogue, 2026-12-24. 73 skills/routes (57 + 17 Dot-merged − 1 duplicate Emil row removed). Nothing installed; preview files/scripts first, owner approves every install. One owner per layer: taste / component-motion / scroll-motion / components / dashboard / deploy.
