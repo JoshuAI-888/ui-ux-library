@@ -8,7 +8,7 @@ exactly how to build it.
 Built 24 Dec 2026 from a full verification scan of the owner's sources
 (see `SOURCES.md`). Dot's Repo Compass UI/UX slice merged the same day:
 70 collection families (10 starred-only) as reference/skill rows —
-95 references, 73 skills, 23 entries; duplicates merged in place. Kept in sync with the UI Element Chooser (canonical
+95 references, 73 skills, 23 entries at that merge; duplicates merged in place. Current counts: see `index.json`. Kept in sync with the UI Element Chooser (canonical
 growing home, 22 entries / 16 sources at build; 23 repo entries here because
 Charles Liu's 17 polish rules are unpacked as their own entry) and the Alpha
 Library Pillar 1 mirror. New finds are added here, to the Chooser and to Alpha
@@ -49,7 +49,7 @@ never copied — patterns are paraphrased and reimplemented originally.
 ## Viewing / GitHub Pages
 
 - Local: open `docs/index.html` (overview + references) or
-  `demos/index.html` (75 live examples) — relative paths only, no build step.
+  `demos/index.html` (76 live examples) — relative paths only, no build step.
 - GitHub Pages: Settings → Pages → deploy from branch `main`, folder `/` (root; root index.html redirects to docs/, so demos/ and categories/ links resolve)
   (`.nojekyll` included). The gallery and category files are linked relatively
   and work from Pages or a local checkout alike.

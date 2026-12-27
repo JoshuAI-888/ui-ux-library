@@ -7,7 +7,7 @@ MANDATORY before/after any build: AGENTS.md "Build preflight checklist" (390px f
 Validate after any edit: python3 scripts/validate.py
 
 ## Areas (category = area id in index.json)
-- dashboards-data | categories/dashboards-data.md | demo_filter=dashboard | use when: KPI cards, gauges, charts, tables, Cmd-K, data screens | entries 2, references 10, skills 6, demos 4 | related: principles-ux, components-libraries
+- dashboards-data | categories/dashboards-data.md | demo_filter=dashboard | use when: KPI cards, gauges, charts, tables, Cmd-K, data screens | entries 3, references 12, skills 6, demos 5 | related: principles-ux, components-libraries
 - hero-landing | categories/hero-landing.md | demo_filter=hero | use when: landing pages, hero sections, marketing polish | entries 3, references 1, skills 6, demos 7 | related: typography, motion-transitions, polish-anti-slop
 - motion-transitions | categories/motion-transitions.md | demo_filter=motion | use when: named transitions, scroll motion, easing, springs | entries 3, references 20, skills 11, demos 19 | related: micro-interactions
 - micro-interactions | categories/micro-interactions.md | demo_filter=micro | use when: buttons, toggles, feedback, small state changes | entries 1, references 2, skills 0, demos 33 | related: motion-transitions, forms-inputs
@@ -23,6 +23,6 @@ Validate after any edit: python3 scripts/validate.py
 
 ## Files
 - index.json: areas[], entries[], references[], skills[], demos[] — every item has id, category, tags (incl. synonyms), use_when, licence; skills add layer+install_route+status; demos add anchor + backlinks.
-- demos/index.html: 75 live demos, filter chips all/motion/micro/principles/hero/dashboard, card id = index demos[].id.
+- demos/index.html: 76 live demos, filter chips all/motion/micro/principles/hero/dashboard, card id = index demos[].id.
 - references/SITES-AND-REPOS.md: investigated sites/repos. SOURCES.md: provenance/watch. IMPLEMENTATION.md: implemented vs pending. METADATA.md: audit + routing tests.
 - skills/ui-ux-library-picker/SKILL.md: picker workflow. CLAUDE.md: Claude-specific rules.

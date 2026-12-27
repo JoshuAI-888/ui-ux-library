@@ -193,3 +193,11 @@ mrdoob/three.js, pmndrs/react-postprocessing,
 algorithm-visualizer/algorithm-visualizer, iart-ai/motion-skills,
 Leonxlnx/cinetic, Aaryan1524/Visualize, careerhackeralex/visualize.
 Full purpose/licence/activity/overlap/install caution per repo: `index.json`.
+
+## ONS line-chart missing-data guidance
+- https://service-manual.ons.gov.uk/data-visualisation/chart-types/line-chart#missing-data · official guidance · Open Government Licence v3.0 except where stated · verified 2026-12-28
+Use for scheduled time series where missing observations must interrupt lines, not become zero. See [canonical pattern](../demos/index.html#zero-missing-gap).
+
+## W3C WAI complex images
+- https://www.w3.org/WAI/tutorials/images/complex/ · official guidance · [W3C Document License](https://www.w3.org/WAI/about/using-wai-material/) · reference only · verified 2026-12-28
+Use for an accessible chart description and separate structured tabular data. See [canonical pattern](../demos/index.html#zero-missing-gap); original code and wording.

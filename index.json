@@ -1,7 +1,7 @@
 {
   "library": "UI/UX Library",
   "version": "0.1.0",
-  "verified": "2026-12-24",
+  "verified": "2026-12-28",
   "stack_order": [
     "1 brand kit file",
     "2 AITMPL first check",
@@ -9,17 +9,17 @@
     "4 deploy gate (performance/SEO/GEO)"
   ],
   "counts": {
-    "entries": 23,
-    "sources": 17,
-    "named_items_total": 313,
-    "filed": 21,
+    "entries": 24,
+    "sources": 19,
+    "named_items_total": 314,
+    "filed": 22,
     "inbox": 2,
-    "references": 95,
+    "references": 97,
     "skills": 73,
     "dot_collection_families": 70,
     "dot_starred_only": 10,
     "dot_duplicates_merged": 6,
-    "demos": 75,
+    "demos": 76,
     "areas": 13
   },
   "entries": [
@@ -666,6 +666,50 @@
       ],
       "use_when": "Four-skills list circulated since Sep 2026; skills filed individually; re-check only if the owner shares another reel..",
       "area_file": "categories/channels-sources.md"
+    },
+    {
+      "id": "rule-zero-missing-gap",
+      "title": "Zero, missing, and gap",
+      "category": "dashboards-data",
+      "kind": "rule",
+      "source_name": "ONS line-chart guidance; W3C WAI complex images",
+      "source_url": "https://service-manual.ons.gov.uk/data-visualisation/chart-types/line-chart#missing-data",
+      "source_links": [
+        {
+          "name": "ONS",
+          "url": "https://service-manual.ons.gov.uk/data-visualisation/chart-types/line-chart#missing-data",
+          "licence": "Open Government Licence v3.0, except where stated"
+        },
+        {
+          "name": "W3C WAI",
+          "url": "https://www.w3.org/WAI/tutorials/images/complex/",
+          "licence": "W3C Document License; reference only",
+          "licence_url": "https://www.w3.org/WAI/about/using-wai-material/"
+        }
+      ],
+      "licence": "ONS: Open Government Licence v3.0 except where stated; WAI: W3C Document License (reference only, original implementation)",
+      "status": "filed",
+      "implementation": "demo",
+      "demo_anchor": "demos/index.html#zero-missing-gap",
+      "how_to_use": "Show measured zero as an actual mark; leave a break at unavailable scheduled observations. Summaries and accessible table use the same filtered data. Label the observed simple mean and coverage; no observations means unavailable, not zero.",
+      "named_items": 1,
+      "verified": "2026-12-28",
+      "tags": [
+        "dashboards-data",
+        "chart",
+        "line chart",
+        "missing data",
+        "null",
+        "zero",
+        "gap",
+        "coverage",
+        "mean",
+        "empty state",
+        "accessible table",
+        "data integrity"
+      ],
+      "use_when": "Scheduled time-series observations include zero, null, or an empty selection.",
+      "area_file": "categories/dashboards-data.md"
     }
   ],
   "references": [
@@ -3031,6 +3075,64 @@
       "status": "reference",
       "area_file": "categories/dashboards-data.md",
       "demo_anchor": null
+    },
+    {
+      "id": "ref-ons-line-chart-missing-data",
+      "name": "ONS line-chart missing-data guidance",
+      "url": "https://service-manual.ons.gov.uk/data-visualisation/chart-types/line-chart#missing-data",
+      "type": "guidance",
+      "licence": "Open Government Licence v3.0 except where stated",
+      "summary": "Represent missing scheduled observations as discontinuities. Do not imply a value or interpolate by default.",
+      "mentioned_by": "Official guidance",
+      "verified": "2026-12-28",
+      "category": "dashboards-data",
+      "tags": [
+        "dashboards-data",
+        "chart",
+        "line chart",
+        "missing data",
+        "null",
+        "zero",
+        "gap",
+        "coverage",
+        "mean",
+        "empty state",
+        "accessible table",
+        "data integrity"
+      ],
+      "use_when": "Represent missing scheduled observations as discontinuities. Do not imply a value or interpolate by default.",
+      "status": "reference",
+      "area_file": "categories/dashboards-data.md",
+      "demo_anchor": "demos/index.html#zero-missing-gap"
+    },
+    {
+      "id": "ref-wai-complex-images",
+      "name": "W3C WAI complex images",
+      "url": "https://www.w3.org/WAI/tutorials/images/complex/",
+      "type": "guidance",
+      "licence": "W3C Document License; reference only (see https://www.w3.org/WAI/about/using-wai-material/)",
+      "summary": "Provide a short chart description plus independently navigable structured values. The original demo uses an adjacent HTML table rather than flattening table semantics into a description.",
+      "mentioned_by": "Official guidance",
+      "verified": "2026-12-28",
+      "category": "dashboards-data",
+      "tags": [
+        "dashboards-data",
+        "chart",
+        "line chart",
+        "missing data",
+        "null",
+        "zero",
+        "gap",
+        "coverage",
+        "mean",
+        "empty state",
+        "accessible table",
+        "data integrity"
+      ],
+      "use_when": "Provide a short chart description plus independently navigable structured values. The original demo uses an adjacent HTML table rather than flattening table semantics into a description.",
+      "status": "reference",
+      "area_file": "categories/dashboards-data.md",
+      "demo_anchor": "demos/index.html#zero-missing-gap"
     }
   ],
   "skills": [
@@ -6308,6 +6410,38 @@
         "ref-tauri-ui-agmmnn-tauri-ui"
       ],
       "skill_ids": []
+    },
+    {
+      "id": "zero-missing-gap",
+      "title": "Zero, missing, and gap",
+      "demo_filter": "dashboard",
+      "category": "dashboards-data",
+      "area_file": "categories/dashboards-data.md",
+      "anchor": "demos/index.html#zero-missing-gap",
+      "source": "ONS; W3C WAI (licences in source links)",
+      "how_to_use": "Show measured zero as an actual mark; leave a break at unavailable scheduled observations. Summaries and accessible table use the same filtered data. Label the observed simple mean and coverage; no observations means unavailable, not zero.",
+      "tags": [
+        "dashboards-data",
+        "chart",
+        "line chart",
+        "missing data",
+        "null",
+        "zero",
+        "gap",
+        "coverage",
+        "mean",
+        "empty state",
+        "accessible table",
+        "data integrity"
+      ],
+      "entry_ids": [
+        "rule-zero-missing-gap"
+      ],
+      "reference_ids": [
+        "ref-ons-line-chart-missing-data",
+        "ref-wai-complex-images"
+      ],
+      "skill_ids": []
     }
   ],
   "taxonomy": {
@@ -6348,10 +6482,10 @@
         "components-libraries"
       ],
       "counts": {
-        "entries": 2,
-        "references": 10,
+        "entries": 3,
+        "references": 12,
         "skills": 6,
-        "demos": 4
+        "demos": 5
       }
     },
     {

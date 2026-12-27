@@ -21,3 +21,9 @@ Scan date: 2026-12-24. Own-words paraphrase; source URLs retained. Limits stated
 | Saved GitHub forks (JoshuAI-888) | repos | 2026-12-24 topic search | Merged via Dot | Check per repo | Leftovers erd-studio/WrenAI/OpenTerminal/MAM-design-kit unvetted |
 | Dot Repo Compass UI/UX slice | collection export | 2026-12-24 | Merged: 70 families, 10 starred-only | Per repo in index | Metadata only, not runtime tested; classification by name/description/topic/lineage, not code audit |
 | Component libraries (BoardUI etc.) | libraries | 2026-12-24 cross-check | Reference | Mixed MIT/paid | Counts/pricing vary by source/date |
+
+## Verified addition — 2026-12-28
+| Source | Type | Last verified | Watch status | Licence | Limits |
+|---|---|---|---|---|---|
+| [ONS line charts](https://service-manual.ons.gov.uk/data-visualisation/chart-types/line-chart#missing-data) | official guidance | 2026-12-28 | Reference | Open Government Licence v3.0 except where stated | Missing scheduled observations, no invented values |
+| [W3C WAI complex images](https://www.w3.org/WAI/tutorials/images/complex/) | official guidance | 2026-12-28 | Reference | W3C Document License | Link/reference, original example only |

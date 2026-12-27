@@ -38,3 +38,9 @@ truth).
   gauge with numeric+word, sign+arrow never colour alone, bars over donut
   for comparison, measured contrast, sums reconcile. Verify rendered at
   390px and desktop before finishing; report pass/fail per item.
+
+## Zero, missing, and gap (verified 2026-12-28)
+- Sources: [ONS line-chart guidance](https://service-manual.ons.gov.uk/data-visualisation/chart-types/line-chart#missing-data) — Open Government Licence v3.0, except where stated; [W3C WAI complex images](https://www.w3.org/WAI/tutorials/images/complex/) — [W3C Document License](https://www.w3.org/WAI/about/using-wai-material/); use as reference only. Original synthetic data and implementation, no copied source examples.
+- How to use: Show measured zero as an actual mark; leave a break at unavailable scheduled observations. Summaries and accessible table use the same filtered data. Label the observed simple mean and coverage; no observations means unavailable, not zero. In a time series of scheduled periods, a missing observation is unknown, not measured zero. Draw only consecutive observed segments. If a product explicitly models an estimate, label it as such. Use a short chart description and a separately captioned table with scoped headers.
+- Example: Jan 4%, Feb measured 0%, Mar unavailable, Apr 8%. The observed-period arithmetic mean is 4% across 3 of 4 periods; the full-period mean is unavailable. Filter to Mar: no observations, no fabricated mean or mark. Keep this illustrative statistic separate from compounded or portfolio return calculations.
+- Implementation: [interactive demo](../demos/index.html#zero-missing-gap). Original, dependency-free, no external data, no repository star/fork/List needed for guidance websites. Assistive-technology conformance requires additional testing.

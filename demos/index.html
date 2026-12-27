@@ -180,6 +180,18 @@ button.ghost{background:transparent;color:var(--ink);border:1px solid var(--line
 .tauri .body{padding:16px;color:var(--mut);font-size:14px}
 .hidden{display:none!important}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:opacity .2s!important}}
+/* Zero, missing, and gap — local card, no motion. */
+#zero-missing-gap .gap-stage{display:block;min-width:0;width:100%;font-variant-numeric:tabular-nums}
+#zero-missing-gap label{display:block;font-size:14px;font-weight:600;margin-bottom:5px}
+#zero-missing-gap select{width:100%;min-height:44px;max-width:100%;font-size:16px;padding:8px;color:var(--ink);background:var(--card);border:1px solid var(--mut);border-radius:8px}
+#zero-missing-gap svg{display:block;width:100%;height:auto;font-size:12px;color:var(--mut);margin:12px 0}
+#zero-missing-gap table{width:100%;border-collapse:collapse;font-size:14px}
+#zero-missing-gap caption{text-align:left;font-weight:600;margin-bottom:5px}
+#zero-missing-gap th,#zero-missing-gap td{text-align:left;border-bottom:1px solid var(--line);padding:5px 4px;overflow-wrap:anywhere}
+#zero-missing-gap .gap-status{margin:10px 0;font-size:15px;line-height:1.45}
+#zero-missing-gap .gap-note{font-size:13px;color:var(--mut);margin:6px 0}
+#zero-missing-gap{min-width:0;scroll-margin-top:140px}
+#zero-missing-gap .src a{color:var(--acc);text-decoration:underline}
 </style></head><body>
 <header><h1>UI/UX Library — live demos</h1>
 <p>Original vanilla CSS/JS implementations of the named rules and patterns in
@@ -544,7 +556,7 @@ Springs, 200–400ms, reduced-motion respected, keyboard focus visible.</p></hea
 </article>
 <article class="card" id="bento-grid" data-cat="hero" data-text="bento grid ui layouts pattern —  (mit) mixed-size cells, one hero cell, scannable proof points. landing features; collapses to single column on mobile.">
 <h3>Bento grid</h3><div class="src">Source: UI Layouts pattern — <a href="https://github.com/ui-layouts/uilayouts">ui-layouts/uilayouts</a> (MIT)</div><p class="how">Mixed-size cells, one hero cell, scannable proof points. Landing features; collapses to single column on mobile.</p>
-<div class="stage"><div class="bento"><div><b>95</b>references</div><div><b>73</b>skills</div><div class="wide"><b>75</b>live demos, sources retained</div></div></div>
+<div class="stage"><div class="bento"><div><b>97</b>references</div><div><b>73</b>skills</div><div class="wide"><b>76</b>live demos, sources retained</div></div></div>
 <details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
 </article>
 <article class="card" id="flint-chart" data-cat="dashboard" data-text="spec-driven bar chart flint chart pattern —  (mit) chart from a declarative spec; every bar labelled with value + unit, source noted. toggle dataset to see spec re-render.">
@@ -571,6 +583,20 @@ Springs, 200–400ms, reduced-motion respected, keyboard focus visible.</p></hea
 <h3>Desktop window chrome</h3><div class="src">Source: Tauri UI pattern — <a href="https://github.com/agmmnn/tauri-ui">agmmnn/tauri-ui</a> (MIT)</div><p class="how">Desktop shell: traffic-light controls, draggable title bar, native keyboard paths. Review Tauri permissions before adoption.</p>
 <div class="stage"><div class="tauri"><div class="bar"><i></i><i></i><i></i><span style="margin-left:6px">Library — desktop</span></div><div class="body">Content area. Title bar drags the window; controls keep OS order and shortcuts.</div></div></div>
 <details><summary>Code</summary><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+<article class="card" id="zero-missing-gap" data-cat="dashboard" data-text="zero missing and gap line chart missing data null measured zero coverage arithmetic mean accessible table">
+<h3 id="gap-title">Zero, missing, and gap</h3>
+<div class="src">Sources: <a href="https://service-manual.ons.gov.uk/data-visualisation/chart-types/line-chart#missing-data">ONS (OGL v3.0)</a> · <a href="https://www.w3.org/WAI/tutorials/images/complex/">W3C WAI (Document License, reference only)</a></div>
+<p class="how">A measured zero is visible; an unavailable scheduled observation leaves a gap. The statistic and table share one filtered dataset.</p>
+<div class="stage gap-stage">
+<label for="gap-filter">Period selection</label>
+<select id="gap-filter"><option value="all">Jan–Apr · all periods</option><option value="early">Jan–Feb · observed periods</option><option value="march">Mar · unavailable period</option></select>
+<p id="gap-status" class="gap-status" role="status" aria-live="polite"></p>
+<svg id="gap-chart" role="img" aria-labelledby="gap-chart-title" viewBox="0 0 280 158"><title id="gap-chart-title">Synthetic monthly rate chart</title></svg>
+<p id="gap-note" class="gap-note"></p>
+<table><caption>Selected monthly rates (synthetic)</caption><thead><tr><th scope="col">Month</th><th scope="col">Rate</th><th scope="col">Status</th></tr></thead><tbody id="gap-rows"></tbody></table>
+</div>
+<details><summary>Code</summary><p>Use the card-scoped CSS and script below in the page source as well as this stage markup. The script renders all three outputs from the same selection.</p><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
 </article>
 </main>
 <footer style="max-width:1200px;margin:auto;padding:0 20px 32px;color:var(--mut)">
@@ -667,4 +693,35 @@ function copyMorph(){const b=document.getElementById('copymorph');
 function easeIt(){document.querySelectorAll('.ease .ball').forEach(b=>{
  b.animate([{transform:'translateX(0)'},{transform:'translateX(232px)'}],
  {duration:reduced?1:900,easing:b.dataset.e,fill:'forwards'})})}
+</script>
+<script>
+(() => {
+  const data = [{month:"Jan",rate:4},{month:"Feb",rate:0},{month:"Mar",rate:null},{month:"Apr",rate:8}];
+  const select=document.querySelector("#gap-filter"), svg=document.querySelector("#gap-chart"), table=document.querySelector("#gap-rows");
+  const status=document.querySelector("#gap-status"), note=document.querySelector("#gap-note");
+  const ns="http://www.w3.org/2000/svg";
+  const el=(tag,attrs={},txt="")=>{const n=document.createElementNS(ns,tag);for(const [k,v] of Object.entries(attrs))n.setAttribute(k,v);if(txt)n.textContent=txt;return n};
+  const x=(i,n)=>n===1?156:32+220*i/(n-1), y=v=>122-12*v;
+  function render(){
+    const rows=data.filter((r,i)=>select.value==="all"||(select.value==="early"&&i<2)||(select.value==="march"&&i===2));
+    const observed=rows.filter(r=>Number.isFinite(r.rate)), n=observed.length;
+    const mean=n?observed.reduce((s,r)=>s+r.rate,0)/n:null;
+    const coverage=n+" of "+rows.length+" periods observed";
+    status.textContent=n?"Observed simple mean: "+mean.toLocaleString("en-NZ",{maximumFractionDigits:2})+"% · "+coverage:"No observations · "+coverage;
+    note.textContent=n===rows.length?"All selected periods observed.":n?"Full-period mean unavailable. Missing is not zero.":"No rate or mean can be reported.";
+    svg.replaceChildren(el("title",{id:"gap-chart-title"},status.textContent+". "+note.textContent));
+    if(n){
+      [0,4,8].forEach(v=>{svg.append(el("line",{x1:32,y1:y(v),x2:252,y2:y(v),stroke:"#394554","stroke-width":1}),el("text",{x:26,y:y(v)+4,fill:"currentColor","text-anchor":"end"},v+"%"))});
+      rows.forEach((r,i)=>{
+        const cx=x(i,rows.length);
+        svg.append(el("text",{x:cx,y:146,fill:"currentColor","text-anchor":"middle"},r.month));
+        if(!Number.isFinite(r.rate))return;
+        if(i>0&&Number.isFinite(rows[i-1].rate))svg.append(el("line",{"data-segment":rows[i-1].month+"-"+r.month,x1:x(i-1,rows.length),y1:y(rows[i-1].rate),x2:cx,y2:y(r.rate),stroke:"#5eead4","stroke-width":2.5}));
+        svg.append(el("circle",{"data-observation":r.month,cx,cy:y(r.rate),r:4.5,fill:"#5eead4",stroke:"#10131a","stroke-width":1.5}));
+      });
+    }else svg.append(el("text",{x:140,y:78,fill:"currentColor","text-anchor":"middle"},"No observations"));
+    table.replaceChildren(...rows.map(r=>{const tr=document.createElement("tr"),cells=[r.month,Number.isFinite(r.rate)?r.rate+"%":"—",Number.isFinite(r.rate)?"Observed":"Unavailable"];cells.forEach((t,i)=>{const cell=document.createElement(i===0?"th":"td");if(i===0)cell.scope="row";cell.textContent=t;tr.append(cell)});return tr}));
+  }
+  select.addEventListener("change",render);render();
+})();
 </script></body></html>

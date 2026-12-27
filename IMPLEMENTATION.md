@@ -1,13 +1,15 @@
 # Implementation tracker
 
-Verified 2026-12-24. Demo gallery: `demos/index.html` (self-contained, no external deps).
+Verified 2026-12-28. Demo gallery: `demos/index.html` (self-contained, no external deps).
 
-- Entries: 23 (21 filed, 2 inbox)
-- Named rules/patterns/resources unpacked: 313
-- References: 95 (29 + 66 Dot-merged); Skills: 73 (57 + 17 Dot-merged − 1 duplicate Emil row)
-- Entries with live demo: 9; reference-only: 12; pending: 2
+- Entries: 24 (22 filed, 2 inbox)
+- Named rules/patterns/resources unpacked: 314
+- References: 97 (29 initial + 66 Dot-merged + 2 official guidance); Skills: 73 (57 + 17 Dot-merged − 1 duplicate Emil row)
+- Entries with live demo: 10; reference-only: 12; pending: 2
 
 ## Implemented (live demo)
+
+- Zero, missing, and gap — `demos/index.html#zero-missing-gap` (28 Dec): one original time-series card, two official sources, separate table and selection-scoped coverage. Not a duplicate of the Flint bar-chart entry; no repo to star/fork/list. 76 live cards. Chromium 390px/1440px reduced-motion DOM check: 4%/3-of-4, 2%/2-of-2, March unavailable, one Jan–Feb segment, measured-zero mark and isolated April mark; table row count, visible keyboard focus, 16px selection input, no horizontal overflow and no JS errors. No network loading/error/offline state needed for this local fixture; no screen-reader or portfolio-return validation.
 
 - Act-now Dot priorities (24 Dec, 18 new cards, 57→75 demos): React Bits spotlight/magnetic/scramble/gradient-text/border-beam/dock (`#spotlight-card`…), Awesome DESIGN.md token specimen (`#design-token-specimen`), SwiftUI glass material/swipe actions/toggle+stepper/Dynamic Island, SmoothUI accordion, UI Layouts bento, Flint spec chart, microinteractions copy morph, Motion easing compare, Apple 44pt targets, Tauri window chrome. Original reimplementations; React Bits licence NOASSERTION — inspect per component.
 
