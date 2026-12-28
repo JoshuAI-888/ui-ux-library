@@ -27,3 +27,9 @@ Scan date: 2026-12-24. Own-words paraphrase; source URLs retained. Limits stated
 |---|---|---|---|---|---|
 | [ONS line charts](https://service-manual.ons.gov.uk/data-visualisation/chart-types/line-chart#missing-data) | official guidance | 2026-12-28 | Reference | Open Government Licence v3.0 except where stated | Missing scheduled observations, no invented values |
 | [W3C WAI complex images](https://www.w3.org/WAI/tutorials/images/complex/) | official guidance | 2026-12-28 | Reference | W3C Document License | Link/reference, original example only |
+
+## Verified addition — 2026-12-29
+| Source | Type | Last verified | Watch status | Licence | Limits |
+|---|---|---|---|---|---|
+| [React documentation: fetching data](https://react.dev/learn/you-might-not-need-an-effect#fetching-data) | official guidance | 2026-12-29 | Reference | CC BY 4.0 documentation | Race-condition concept only; independent code |
+| [W3C WAI status messages](https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html) | official guidance | 2026-12-29 | Reference | W3C Document License | Link/reference, original example only |

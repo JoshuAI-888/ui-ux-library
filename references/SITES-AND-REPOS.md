@@ -201,3 +201,11 @@ Use for scheduled time series where missing observations must interrupt lines, n
 ## W3C WAI complex images
 - https://www.w3.org/WAI/tutorials/images/complex/ · official guidance · [W3C Document License](https://www.w3.org/WAI/about/using-wai-material/) · reference only · verified 2026-12-28
 Use for an accessible chart description and separate structured tabular data. See [canonical pattern](../demos/index.html#zero-missing-gap); original code and wording.
+
+## React documentation — fetching data
+- https://react.dev/learn/you-might-not-need-an-effect#fetching-data · [CC BY 4.0](https://github.com/reactjs/react.dev/blob/main/LICENSE-DOCS.md) documentation · verified 2026-12-29
+Concept reference for guarding asynchronous results. [Original demo](../demos/index.html#current-request-refresh); no React source reused.
+
+## W3C WAI — status messages
+- https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html · [W3C Document License](https://www.w3.org/WAI/about/using-wai-material/) · reference only · verified 2026-12-29
+Use for accessible status feedback without focus displacement. [Original demo](../demos/index.html#current-request-refresh); not a conformance claim.

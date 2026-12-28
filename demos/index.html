@@ -192,6 +192,18 @@ button.ghost{background:transparent;color:var(--ink);border:1px solid var(--line
 #zero-missing-gap .gap-note{font-size:13px;color:var(--mut);margin:6px 0}
 #zero-missing-gap{min-width:0;scroll-margin-top:140px}
 #zero-missing-gap .src a{color:var(--acc);text-decoration:underline}
+
+#current-request-refresh .rq-stage{display:flex;flex-direction:column;align-items:stretch;gap:10px;min-width:0;padding:12px;font-variant-numeric:tabular-nums}
+#current-request-refresh [hidden]{display:none!important}
+#current-request-refresh select{width:100%;min-width:0;font:inherit;font-size:16px;min-height:44px;color:var(--ink);background:#171a21;border:1px solid var(--mut);border-radius:8px;padding:8px}
+#current-request-refresh .rq-controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,120px),1fr));gap:8px}
+#current-request-refresh button{min-height:44px;white-space:normal;padding:8px;line-height:1.35}
+#current-request-refresh .rq-result{border:1px solid var(--line);border-radius:10px;padding:12px;min-height:105px}
+#current-request-refresh .rq-result p{margin:4px 0;overflow-wrap:anywhere}
+#current-request-refresh .rq-status{min-height:3em;margin:0;overflow-wrap:anywhere}
+#current-request-refresh .rq-skeleton{height:34px;width:60%;border-radius:6px;background:#2b3342}
+#current-request-refresh .rq-note{font-size:13px;color:var(--mut);margin:0}
+
 </style></head><body>
 <header><h1>UI/UX Library — live demos</h1>
 <p>Original vanilla CSS/JS implementations of the named rules and patterns in
@@ -598,6 +610,21 @@ Springs, 200–400ms, reduced-motion respected, keyboard focus visible.</p></hea
 </div>
 <details><summary>Code</summary><p>Use the card-scoped CSS and script below in the page source as well as this stage markup. The script renders all three outputs from the same selection.</p><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
 </article>
+
+<article class="card" id="current-request-refresh" data-cat="dashboard" data-text="current request data refresh loading race condition stale response request identity error retry offline empty status message">
+<h3>Current-request data and refresh states</h3>
+<div class="src">Sources: <a href="https://react.dev/learn/you-might-not-need-an-effect#fetching-data">React docs (CC BY 4.0)</a> · <a href="https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html">W3C WAI (Document License; reference only)</a></div>
+<p class="how">Late results must not overwrite the current filter. Try a race, a failed refresh, or simulated offline mode. No network requests are made.</p>
+<div class="stage rq-stage">
+<label for="rq-scope">Selected dataset (synthetic)</label><select id="rq-scope"><option value="A">Group A</option><option value="B">Group B</option><option value="Empty">Empty group</option></select>
+<div class="rq-controls"><button type="button" class="act" id="rq-refresh">Refresh / retry</button><button type="button" class="ghost" id="rq-race">Run A/B race</button><button type="button" class="ghost" id="rq-failure">Simulate failure</button><button type="button" class="ghost" id="rq-offline" aria-pressed="false">Offline mode</button></div>
+<p class="rq-status" id="rq-status" role="status" aria-atomic="true">Ready: Group A.</p>
+<div class="rq-result" id="rq-result" aria-busy="false"><div id="rq-skeleton" class="rq-skeleton" aria-hidden="true" hidden></div><p id="rq-value">12 records</p><p class="rq-note" id="rq-provenance">Group A · snapshot 1</p></div>
+<p class="rq-note" id="rq-ignored">Superseded completions ignored: 0</p>
+</div>
+<details><summary>Code</summary><p>Use the scoped CSS and script in page source. This is a deterministic simulation of a request-generation gate, not a networking implementation.</p><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
+
 </main>
 <footer style="max-width:1200px;margin:auto;padding:0 20px 32px;color:var(--mut)">
 Sources retained per card; patterns paraphrased and reimplemented originally.
@@ -723,5 +750,47 @@ function easeIt(){document.querySelectorAll('.ease .ball').forEach(b=>{
     table.replaceChildren(...rows.map(r=>{const tr=document.createElement("tr"),cells=[r.month,Number.isFinite(r.rate)?r.rate+"%":"—",Number.isFinite(r.rate)?"Observed":"Unavailable"];cells.forEach((t,i)=>{const cell=document.createElement(i===0?"th":"td");if(i===0)cell.scope="row";cell.textContent=t;tr.append(cell)});return tr}));
   }
   select.addEventListener("change",render);render();
+})();
+</script>
+<script>
+(() => {
+  const $=id=>document.getElementById(id), scope=$("rq-scope"), status=$("rq-status"), result=$("rq-result"), value=$("rq-value"), provenance=$("rq-provenance"), skeleton=$("rq-skeleton"), ignoredLabel=$("rq-ignored"), offlineButton=$("rq-offline");
+  let generation=1, ignored=0, offline=false, cache={scope:"A",count:12,snapshot:1};
+  const counts={A:12,B:7,Empty:0}, label=s=>s==="Empty"?"Empty group":"Group "+s;
+  function paint(state,message) {
+    const same=cache&&cache.scope===scope.value;
+    result.setAttribute("aria-busy",String(state==="loading"));
+    skeleton.hidden=state!=="loading"||!!same;
+    value.hidden=!skeleton.hidden;
+    value.textContent=same?(cache.count===0?"No records (0)":cache.count+" records"):"No current result";
+    provenance.textContent=same?label(cache.scope)+" · snapshot "+cache.snapshot+(state==="ready"?"":" · retained, not refreshed"):"No snapshot for selected group";
+    status.textContent=message;
+  }
+  function start(s,{delay=450,fail=false}={}) {
+    const id=++generation;
+    scope.value=s;
+    if(offline){paint("offline","Offline (simulated). Reconnect, then retry.");return;}
+    paint("loading","Refreshing "+label(s)+"…");
+    setTimeout(()=>{
+      if(id!==generation||scope.value!==s||offline){
+        ignoredLabel.textContent="Superseded completions ignored: "+(++ignored);return;
+      }
+      if(fail){paint("error","Refresh failed (simulated). Retry when ready.");return;}
+      cache={scope:s,count:counts[s],snapshot:id};
+      paint("ready",counts[s]===0?"No records returned for "+label(s)+".":"Updated "+label(s)+": "+counts[s]+" records.");
+    },delay);
+  }
+  scope.addEventListener("change",()=>start(scope.value));
+  $("rq-refresh").addEventListener("click",()=>start(scope.value));
+  $("rq-failure").addEventListener("click",()=>start(scope.value,{fail:true}));
+  $("rq-race").addEventListener("click",()=>{
+    if(offline){paint("offline","Offline (simulated). Reconnect, then retry.");return;}
+    start("A",{delay:1100});start("B",{delay:250});
+  });
+  offlineButton.addEventListener("click",()=>{
+    offline=!offline; ++generation; offlineButton.setAttribute("aria-pressed",String(offline));
+    paint(offline?"offline":"error",offline?"Offline (simulated). Reconnect, then retry.":"Online (simulated). Refresh to request new data.");
+  });
+  paint("ready","Ready: Group A.");
 })();
 </script></body></html>

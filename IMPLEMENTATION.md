@@ -1,13 +1,15 @@
 # Implementation tracker
 
-Verified 2026-12-28. Demo gallery: `demos/index.html` (self-contained, no external deps).
+Verified 2026-12-29. Demo gallery: `demos/index.html` (self-contained, no external deps).
 
-- Entries: 24 (22 filed, 2 inbox)
-- Named rules/patterns/resources unpacked: 314
-- References: 97 (29 initial + 66 Dot-merged + 2 official guidance); Skills: 73 (57 + 17 Dot-merged − 1 duplicate Emil row)
-- Entries with live demo: 10; reference-only: 12; pending: 2
+- Entries: 25 (23 filed, 2 inbox)
+- Named rules/patterns/resources unpacked: 315
+- References: 99 (29 initial + 66 Dot-merged + 4 official guidance); Skills: 73 (57 + 17 Dot-merged − 1 duplicate Emil row)
+- Entries with live demo: 11; reference-only: 12; pending: 2
 
 ## Implemented (live demo)
+
+- Current-request data and refresh states — `demos/index.html#current-request-refresh` (29 Dec): original synthetic request-race demo. Distinct from pull-to-refresh motion, skeleton animation and zero/missing data. React documentation and W3C WAI guidance; no repo source to star/fork/list. 77 live cards. Chromium 390px/1440px reduced-motion DOM checks passed: cross-scope skeleton, retained same-scope snapshot, out-of-order success and failure rejection, current failure/retry, confirmed empty, offline invalidation/recovery, visible keyboard focus, 16px select, 44px buttons, no horizontal overflow or JS errors. Scoped status role and busy attribute checked; no real network or assistive-technology test. No chart/gauge, signed values or motion required for this card..
 
 - Zero, missing, and gap — `demos/index.html#zero-missing-gap` (28 Dec): one original time-series card, two official sources, separate table and selection-scoped coverage. Not a duplicate of the Flint bar-chart entry; no repo to star/fork/list. 76 live cards. Chromium 390px/1440px reduced-motion DOM check: 4%/3-of-4, 2%/2-of-2, March unavailable, one Jan–Feb segment, measured-zero mark and isolated April mark; table row count, visible keyboard focus, 16px selection input, no horizontal overflow and no JS errors. No network loading/error/offline state needed for this local fixture; no screen-reader or portfolio-return validation.
 
