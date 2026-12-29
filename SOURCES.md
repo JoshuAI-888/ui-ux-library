@@ -33,3 +33,8 @@ Scan date: 2026-12-24. Own-words paraphrase; source URLs retained. Limits stated
 |---|---|---|---|---|---|
 | [React documentation: fetching data](https://react.dev/learn/you-might-not-need-an-effect#fetching-data) | official guidance | 2026-12-29 | Reference | CC BY 4.0 documentation | Race-condition concept only; independent code |
 | [W3C WAI status messages](https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html) | official guidance | 2026-12-29 | Reference | W3C Document License | Link/reference, original example only |
+
+## Verified enrichment — 2026-12-30
+| Source | Type | Last verified | Watch status | Licence | Limits |
+|---|---|---|---|---|---|
+| [Reanimate](https://github.com/NiazMorshed2007/reanimate) | skill repo | 2026-12-30 | Reference; pending trial | [MIT tool](https://github.com/NiazMorshed2007/reanimate/blob/3f7a55a2986a84ca2173e86ee9127eefe31d046d/LICENSE) | [Pinned workflow](https://github.com/NiazMorshed2007/reanimate/blob/3f7a55a2986a84ca2173e86ee9127eefe31d046d/skills/reanimate/SKILL.md); earlier social attribution unconfirmed; no run or install; only upstream Claude Code test; no third-party content reuse |

@@ -129,10 +129,10 @@ WARNING: skills.sh rankings were gamed by ~9,100 fake infostealer skills (24 Dec
 - Install route: AITMPL first; preview; owner approves
 
 ## Reanimate
-- Source: janm_ux via UI Skills — https://ui-skills.com
-- Licence: Verify per skill | Status: inbox | Layer: component-motion | Verified: 2026-12-24
-- What/when: Recreate motion from a reference (screenshot start/middle/end workflow).
-- Install route: AITMPL first; preview; owner approves
+- Source: [NiazMorshed2007/reanimate](https://github.com/NiazMorshed2007/reanimate) (likely match to the earlier janm_ux / UI Skills lead; attribution unconfirmed).
+- Licence: MIT tool; reference rights separate | Status: source verified; trial pending | Layer: component-motion | Verified: 2026-12-30
+- What/when: See [Motion & transitions canonical entry](motion-transitions.md#reanimate). Use motion verification, not a second pattern implementation.
+- Install route: AITMPL first; preview pinned source and dependencies; owner approves. Not installed.
 
 ## figma-designer
 - Source: janm_ux via UI Skills — https://ui-skills.com

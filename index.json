@@ -1,7 +1,7 @@
 {
   "library": "UI/UX Library",
   "version": "0.1.0",
-  "verified": "2026-12-29",
+  "verified": "2026-12-30",
   "stack_order": [
     "1 brand kit file",
     "2 AITMPL first check",
@@ -10,7 +10,7 @@
   ],
   "counts": {
     "entries": 25,
-    "sources": 21,
+    "sources": 22,
     "named_items_total": 315,
     "filed": 23,
     "inbox": 2,
@@ -3691,23 +3691,36 @@
     },
     {
       "name": "Reanimate",
-      "source": "janm_ux via UI Skills",
-      "url": "https://ui-skills.com",
-      "licence": "Verify per skill",
-      "status": "inbox",
+      "source": "NiazMorshed2007/reanimate (likely match to the earlier janm_ux / UI Skills mention; attribution not confirmed); source reviewed; starred, forked and design-list categorised",
+      "url": "https://github.com/NiazMorshed2007/reanimate",
+      "licence": "MIT tool; third-party reference assets and code retain their own rights",
+      "status": "verified",
       "layer": "component-motion",
-      "what_when": "Recreate motion from a reference (screenshot start/middle/end workflow).",
-      "install_route": "AITMPL first; preview; owner approves",
-      "verified": "2026-12-24",
+      "what_when": "Measure and improve motion on owned or synthetic references: fix capture settings, specify property tracks, compare timing, easing, geometry and occlusion, then make bounded corrections. Source reviewed; runtime trial pending.",
+      "install_route": "AITMPL first; preview pinned files and dependencies; owner approval required; not installed",
+      "verified": "2026-12-30",
       "id": "skill-reanimate",
       "category": "motion-transitions",
       "tags": [
         "motion-transitions",
-        "motion"
+        "motion",
+        "component-motion",
+        "animation-qa",
+        "frame-comparison",
+        "easing",
+        "agent-skill",
+        "claude-skill",
+        "verification"
       ],
-      "use_when": "Recreate motion from a reference (screenshot start/middle/end workflow).",
+      "use_when": "Measure and improve motion on owned or synthetic references: fix capture settings, specify property tracks, compare timing, easing, geometry and occlusion, then make bounded corrections. Source reviewed; runtime trial pending.",
       "area_file": "categories/motion-transitions.md",
-      "demo_anchor": null
+      "demo_anchor": null,
+      "source_revision": "3f7a55a2986a84ca2173e86ee9127eefe31d046d",
+      "license_url": "https://github.com/NiazMorshed2007/reanimate/blob/3f7a55a2986a84ca2173e86ee9127eefe31d046d/LICENSE",
+      "workflow_url": "https://github.com/NiazMorshed2007/reanimate/blob/3f7a55a2986a84ca2173e86ee9127eefe31d046d/skills/reanimate/SKILL.md",
+      "collection_status": "Starred, forked, design list verified",
+      "implementation": "reference; trial pending",
+      "limitations": "Bun 1.1+; macOS/Linux documented, Windows untested; only Claude Code tested upstream; first run downloads about 250 MB; no local execution. Default tolerances are criteria, not proof of performance."
     },
     {
       "name": "figma-designer",

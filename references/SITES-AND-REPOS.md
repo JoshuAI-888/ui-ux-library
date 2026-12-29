@@ -209,3 +209,7 @@ Concept reference for guarding asynchronous results. [Original demo](../demos/in
 ## W3C WAI — status messages
 - https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html · [W3C Document License](https://www.w3.org/WAI/about/using-wai-material/) · reference only · verified 2026-12-29
 Use for accessible status feedback without focus displacement. [Original demo](../demos/index.html#current-request-refresh); not a conformance claim.
+
+## Reanimate (skill reference)
+- https://github.com/NiazMorshed2007/reanimate · motion verification · [MIT tool](https://github.com/NiazMorshed2007/reanimate/blob/3f7a55a2986a84ca2173e86ee9127eefe31d046d/LICENSE); reference-specific rights separate · verified 2026-12-30.
+See the existing [canonical skill entry](../categories/motion-transitions.md#reanimate) for capture settings, independent geometry checks, maturity and trial restrictions. This cross-link is not a second catalogue row.

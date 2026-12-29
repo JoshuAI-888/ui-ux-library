@@ -1,6 +1,6 @@
 # Implementation tracker
 
-Verified 2026-12-29. Demo gallery: `demos/index.html` (self-contained, no external deps).
+Verified 2026-12-30. Demo gallery: `demos/index.html` (self-contained, no external deps).
 
 - Entries: 25 (23 filed, 2 inbox)
 - Named rules/patterns/resources unpacked: 315
@@ -41,6 +41,8 @@ Verified 2026-12-29. Demo gallery: `demos/index.html` (self-contained, no extern
 - Channel: Lindsay.ai, no watch (relay, not originator) — https://facebook.com/reel/1480388100921444/
 
 ## Pending
+
+- Reanimate (30 Dec): enriched existing `skill-reanimate` rather than adding a new row or demo; source now pinned, MIT tool licence and collection status verified, social attribution still unconfirmed. [Motion & transitions](categories/motion-transitions.md#reanimate) records capture parity, per-property checks and independent mid-frame geometry/occlusion gates. This tooling reference needs an authorized original fixture and dependency review for runtime testing; no install, script execution or copied assets. Existing 77 demos, 99 references and 73 skills unchanged. Chooser/Alpha mirror via named handoff.
 
 - Facebook AI-slop reel: author/content unverified, inspect before filing.
 - Saved GitHub forks leftovers not in Dot slice: erd-studio, WrenAI, OpenTerminal, MAM-design-kit (own, private) — still unvetted.
