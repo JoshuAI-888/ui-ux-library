@@ -38,3 +38,9 @@ Scan date: 2026-12-24. Own-words paraphrase; source URLs retained. Limits stated
 | Source | Type | Last verified | Watch status | Licence | Limits |
 |---|---|---|---|---|---|
 | [Reanimate](https://github.com/NiazMorshed2007/reanimate) | skill repo | 2026-12-30 | Reference; pending trial | [MIT tool](https://github.com/NiazMorshed2007/reanimate/blob/3f7a55a2986a84ca2173e86ee9127eefe31d046d/LICENSE) | [Pinned workflow](https://github.com/NiazMorshed2007/reanimate/blob/3f7a55a2986a84ca2173e86ee9127eefe31d046d/skills/reanimate/SKILL.md); earlier social attribution unconfirmed; no run or install; only upstream Claude Code test; no third-party content reuse |
+
+## Verified addition — 2026-12-31
+| Source | Type | Last verified | Watch status | Licence | Limits |
+|---|---|---|---|---|---|
+| [W3C WAI dragging movements](https://www.w3.org/WAI/WCAG22/Understanding/dragging-movements.html) | official guidance | 2026-12-31 | Reference | W3C Document License | Link only; original implementation |
+| [W3C WAI rearrangeable listbox](https://www.w3.org/WAI/ARIA/apg/patterns/listbox/examples/listbox-rearrangeable/) | illustrative guidance | 2026-12-31 | Reference | W3C Document License | No APG code copied; target AT testing required |

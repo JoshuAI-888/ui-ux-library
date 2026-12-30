@@ -204,6 +204,17 @@ button.ghost{background:transparent;color:var(--ink);border:1px solid var(--line
 #current-request-refresh .rq-skeleton{height:34px;width:60%;border-radius:6px;background:#2b3342}
 #current-request-refresh .rq-note{font-size:13px;color:var(--mut);margin:0}
 
+
+#drag-without-dragging .reorder-stage{display:flex;flex-direction:column;align-items:stretch;gap:8px;padding:12px;min-width:0}
+#drag-without-dragging ol{margin:0;padding-left:25px;min-width:0}
+#drag-without-dragging li{border:1px solid var(--line);border-radius:8px;margin:5px 0;padding:7px;overflow-wrap:anywhere}
+#drag-without-dragging .row-controls{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+#drag-without-dragging button{min-height:44px;font-size:16px;color:var(--ink);padding:5px 10px}
+#drag-without-dragging button[aria-disabled=true]{opacity:.64;cursor:default}
+#drag-without-dragging button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+#drag-without-dragging .grab{cursor:grab;display:inline-block;color:var(--acc);padding:6px 0;min-height:32px}
+#drag-without-dragging .rstatus{min-height:3em;margin:0;color:var(--ink)}
+#drag-without-dragging li[data-drop=true]{outline:2px dashed var(--acc);outline-offset:1px}
 </style></head><body>
 <header><h1>UI/UX Library — live demos</h1>
 <p>Original vanilla CSS/JS implementations of the named rules and patterns in
@@ -625,6 +636,15 @@ Springs, 200–400ms, reduced-motion respected, keyboard focus visible.</p></hea
 <details><summary>Code</summary><p>Use the scoped CSS and script in page source. This is a deterministic simulation of a request-generation gate, not a networking implementation.</p><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
 </article>
 
+<article class="card" id="drag-without-dragging" data-cat="principles" data-text="reorder drag dropping move up down keyboard click tap accessibility touch">
+<h3>Reorder without dragging</h3><div class="src">Sources: <a href="https://www.w3.org/WAI/WCAG22/Understanding/dragging-movements.html">W3C WAI SC 2.5.7</a> · <a href="https://www.w3.org/WAI/ARIA/apg/patterns/listbox/examples/listbox-rearrangeable/">WAI ARIA APG</a> (document licence, reference only)</div>
+<p class="how">Move a task by dropping its handle on another row, or use Up / Down with a tap, click or keyboard. Each path commits the same order. No action on canceled drag.</p>
+<div class="stage reorder-stage"><ol id="reorder-list" aria-label="Task order"><li data-key="brief"><strong>Brief</strong> <span class="grab" aria-hidden="true" draggable="true">⋮⋮ Drag</span><div class="row-controls"><button type="button" class="ghost move" data-dir="-1" aria-label="Move Brief up">↑ Up</button><button type="button" class="ghost move" data-dir="1" aria-label="Move Brief down">↓ Down</button></div></li>
+<li data-key="evidence"><strong>Evidence</strong> <span class="grab" aria-hidden="true" draggable="true">⋮⋮ Drag</span><div class="row-controls"><button type="button" class="ghost move" data-dir="-1" aria-label="Move Evidence up">↑ Up</button><button type="button" class="ghost move" data-dir="1" aria-label="Move Evidence down">↓ Down</button></div></li>
+<li data-key="review"><strong>Review</strong> <span class="grab" aria-hidden="true" draggable="true">⋮⋮ Drag</span><div class="row-controls"><button type="button" class="ghost move" data-dir="-1" aria-label="Move Review up">↑ Up</button><button type="button" class="ghost move" data-dir="1" aria-label="Move Review down">↓ Down</button></div></li>
+</ol><p id="reorder-status" class="rstatus" role="status" aria-atomic="true">Ready. Three tasks.</p><button class="ghost" type="button" id="reorder-reset">Reset order</button></div>
+<details><summary>Code</summary><p>Use the card-scoped CSS and script in page source. The native HTML drag path targets desktop; touch users can tap the explicit controls.</p><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
+</article>
 </main>
 <footer style="max-width:1200px;margin:auto;padding:0 20px 32px;color:var(--mut)">
 Sources retained per card; patterns paraphrased and reimplemented originally.
@@ -793,4 +813,53 @@ function easeIt(){document.querySelectorAll('.ease .ball').forEach(b=>{
   });
   paint("ready","Ready: Group A.");
 })();
-</script></body></html>
+</script>
+<script>
+(() => {
+ const list=document.querySelector("#reorder-list"), status=document.querySelector("#reorder-status");
+ const labels={brief:"Brief",evidence:"Evidence",review:"Review"}, initial=["brief","evidence","review"];
+ const nodes=new Map([...list.children].map(n=>[n.dataset.key,n]));
+ let order=initial.slice(), dragging=null;
+ function render(){
+   order.forEach((key,i)=>{
+     const row=nodes.get(key); list.append(row);
+     row.querySelector('[data-dir="-1"]').setAttribute("aria-disabled",String(i===0));
+     row.querySelector('[data-dir="1"]').setAttribute("aria-disabled",String(i===order.length-1));
+   });
+ }
+ function move(key,to,focusDirection){
+   const from=order.indexOf(key);
+   if(from<0||!Number.isInteger(to)||to<0||to>=order.length||from===to)return;
+   const focused=list.contains(document.activeElement)?document.activeElement:null;
+   order.splice(from,1);order.splice(to,0,key);render();
+   if(focusDirection!==undefined)nodes.get(key).querySelector('[data-dir="'+focusDirection+'"]').focus();
+   else if(focused)focused.focus();
+   status.textContent=labels[key]+" moved to position "+(to+1)+" of "+order.length+".";
+ }
+ function clearDrag(){dragging=null;nodes.forEach(n=>delete n.dataset.drop)}
+ list.addEventListener("click",event=>{
+   const button=event.target.closest("button.move");if(!button||button.getAttribute("aria-disabled")==="true")return;
+   const key=button.closest("li").dataset.key,dir=Number(button.dataset.dir);
+   clearDrag();move(key,order.indexOf(key)+dir,dir);
+ });
+ list.addEventListener("dragstart",event=>{
+   const handle=event.target.closest(".grab");if(!handle)return;
+   dragging=handle.closest("li").dataset.key;
+   event.dataTransfer.setData("text/plain",dragging);event.dataTransfer.effectAllowed="move";
+ });
+ list.addEventListener("dragover",event=>{
+   const row=event.target.closest("li");if(!dragging||!row||!nodes.has(row.dataset.key))return;
+   event.preventDefault();event.dataTransfer.dropEffect="move";
+   nodes.forEach(n=>delete n.dataset.drop);row.dataset.drop="true";
+ });
+ list.addEventListener("drop",event=>{
+   const row=event.target.closest("li"),key=dragging;clearDrag();
+   if(!key||!row||event.dataTransfer.getData("text/plain")!==key)return;
+   event.preventDefault();move(key,order.indexOf(row.dataset.key));
+ });
+ list.addEventListener("dragend",clearDrag);
+ document.querySelector("#reorder-reset").addEventListener("click",()=>{clearDrag();order=initial.slice();render();status.textContent="Original order restored."});
+ render();
+})();
+</script>
+</body></html>

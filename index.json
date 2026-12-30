@@ -1,7 +1,7 @@
 {
   "library": "UI/UX Library",
   "version": "0.1.0",
-  "verified": "2026-12-30",
+  "verified": "2026-12-31",
   "stack_order": [
     "1 brand kit file",
     "2 AITMPL first check",
@@ -9,17 +9,17 @@
     "4 deploy gate (performance/SEO/GEO)"
   ],
   "counts": {
-    "entries": 25,
-    "sources": 22,
-    "named_items_total": 315,
-    "filed": 23,
+    "entries": 26,
+    "sources": 24,
+    "named_items_total": 316,
+    "filed": 24,
     "inbox": 2,
-    "references": 99,
+    "references": 101,
     "skills": 73,
     "dot_collection_families": 70,
     "dot_starred_only": 10,
     "dot_duplicates_merged": 6,
-    "demos": 77,
+    "demos": 78,
     "areas": 13
   },
   "entries": [
@@ -755,6 +755,51 @@
       ],
       "use_when": "Filters, searches or refresh requests may overlap or fail on a data screen.",
       "area_file": "categories/dashboards-data.md"
+    },
+    {
+      "id": "rule-drag-without-dragging",
+      "title": "Reorder without dragging",
+      "category": "principles-ux",
+      "kind": "rule",
+      "source_name": "W3C WAI WCAG 2.2 Understanding SC 2.5.7; WAI ARIA APG rearrangeable listbox",
+      "source_url": "https://www.w3.org/WAI/WCAG22/Understanding/dragging-movements.html",
+      "source_links": [
+        {
+          "name": "W3C WAI WCAG 2.2 SC 2.5.7",
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/dragging-movements.html",
+          "licence": "W3C Document License; reference only",
+          "licence_url": "https://www.w3.org/WAI/about/using-wai-material/"
+        },
+        {
+          "name": "W3C WAI ARIA APG rearrangeable listbox example",
+          "url": "https://www.w3.org/WAI/ARIA/apg/patterns/listbox/examples/listbox-rearrangeable/",
+          "licence": "W3C Document License; reference only",
+          "licence_url": "https://www.w3.org/WAI/about/using-wai-material/"
+        }
+      ],
+      "licence": "W3C Document License; reference only; original independent implementation",
+      "status": "filed",
+      "implementation": "demo",
+      "demo_anchor": "demos/index.html#drag-without-dragging",
+      "how_to_use": "Provide visible click/tap Move up and Move down controls when drag reorders a list. Use the same stable-ID move operation for both paths, keep focus with the moved item, announce its final position, and do not change order on canceled drag or animation completion. Keyboard shortcuts alone are not sufficient pointer alternatives.",
+      "named_items": 1,
+      "verified": "2026-12-31",
+      "tags": [
+        "principles-ux",
+        "accessibility",
+        "reorder",
+        "drag and drop",
+        "dragging movements",
+        "single pointer",
+        "touch",
+        "keyboard",
+        "move up",
+        "move down",
+        "focus",
+        "WCAG 2.5.7"
+      ],
+      "use_when": "Reordering queues, cards, sections, playlists or prioritised items using a mouse, touch, or keyboard.",
+      "area_file": "categories/principles-ux.md"
     }
   ],
   "references": [
@@ -3236,6 +3281,64 @@
       "status": "reference",
       "area_file": "categories/dashboards-data.md",
       "demo_anchor": "demos/index.html#current-request-refresh"
+    },
+    {
+      "id": "ref-wai-dragging-movements",
+      "name": "W3C WAI WCAG 2.2 Understanding SC 2.5.7",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/dragging-movements.html",
+      "type": "guidance",
+      "licence": "W3C Document License; reference only (see https://www.w3.org/WAI/about/using-wai-material/)",
+      "summary": "Offer an equivalent click/tap path for author-defined dragging operations; keyboard access is a separate requirement. Exceptions apply to essential dragging and unmodified user-agent functionality.",
+      "mentioned_by": "Official guidance",
+      "verified": "2026-12-31",
+      "category": "principles-ux",
+      "tags": [
+        "principles-ux",
+        "accessibility",
+        "reorder",
+        "drag and drop",
+        "dragging movements",
+        "single pointer",
+        "touch",
+        "keyboard",
+        "move up",
+        "move down",
+        "focus",
+        "WCAG 2.5.7"
+      ],
+      "use_when": "Offer an equivalent click/tap path for author-defined dragging operations; keyboard access is a separate requirement. Exceptions apply to essential dragging and unmodified user-agent functionality.",
+      "status": "reference",
+      "area_file": "categories/principles-ux.md",
+      "demo_anchor": "demos/index.html#drag-without-dragging"
+    },
+    {
+      "id": "ref-wai-reorder-focus",
+      "name": "W3C WAI ARIA APG rearrangeable listbox",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/listbox/examples/listbox-rearrangeable/",
+      "type": "guidance",
+      "licence": "W3C Document License; reference only (see https://www.w3.org/WAI/about/using-wai-material/)",
+      "summary": "Illustrative guidance for keeping focus on rearranged items and announcing moves. Prefer native controls when sufficient; test assistive technology in the target environment.",
+      "mentioned_by": "Official guidance",
+      "verified": "2026-12-31",
+      "category": "principles-ux",
+      "tags": [
+        "principles-ux",
+        "accessibility",
+        "reorder",
+        "drag and drop",
+        "dragging movements",
+        "single pointer",
+        "touch",
+        "keyboard",
+        "move up",
+        "move down",
+        "focus",
+        "WCAG 2.5.7"
+      ],
+      "use_when": "Illustrative guidance for keeping focus on rearranged items and announcing moves. Prefer native controls when sufficient; test assistive technology in the target environment.",
+      "status": "reference",
+      "area_file": "categories/principles-ux.md",
+      "demo_anchor": "demos/index.html#drag-without-dragging"
     }
   ],
   "skills": [
@@ -6590,6 +6693,38 @@
         "ref-wai-status-messages"
       ],
       "skill_ids": []
+    },
+    {
+      "id": "drag-without-dragging",
+      "title": "Reorder without dragging",
+      "demo_filter": "principles",
+      "category": "principles-ux",
+      "area_file": "categories/principles-ux.md",
+      "anchor": "demos/index.html#drag-without-dragging",
+      "source": "W3C WAI WCAG 2.2 Understanding SC 2.5.7; WAI ARIA APG rearrangeable listbox (reference only)",
+      "how_to_use": "Provide visible click/tap Move up and Move down controls when drag reorders a list. Use the same stable-ID move operation for both paths, keep focus with the moved item, announce its final position, and do not change order on canceled drag or animation completion. Keyboard shortcuts alone are not sufficient pointer alternatives.",
+      "tags": [
+        "principles-ux",
+        "accessibility",
+        "reorder",
+        "drag and drop",
+        "dragging movements",
+        "single pointer",
+        "touch",
+        "keyboard",
+        "move up",
+        "move down",
+        "focus",
+        "WCAG 2.5.7"
+      ],
+      "entry_ids": [
+        "rule-drag-without-dragging"
+      ],
+      "reference_ids": [
+        "ref-wai-dragging-movements",
+        "ref-wai-reorder-focus"
+      ],
+      "skill_ids": []
     }
   ],
   "taxonomy": {
@@ -6783,10 +6918,10 @@
         "layout-spacing"
       ],
       "counts": {
-        "entries": 2,
-        "references": 2,
+        "entries": 3,
+        "references": 4,
         "skills": 2,
-        "demos": 12
+        "demos": 13
       }
     },
     {

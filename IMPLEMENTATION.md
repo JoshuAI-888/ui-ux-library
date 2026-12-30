@@ -1,13 +1,15 @@
 # Implementation tracker
 
-Verified 2026-12-30. Demo gallery: `demos/index.html` (self-contained, no external deps).
+Verified 2026-12-31. Demo gallery: `demos/index.html` (self-contained, no external deps).
 
-- Entries: 25 (23 filed, 2 inbox)
-- Named rules/patterns/resources unpacked: 315
-- References: 99 (29 initial + 66 Dot-merged + 4 official guidance); Skills: 73 (57 + 17 Dot-merged − 1 duplicate Emil row)
-- Entries with live demo: 11; reference-only: 12; pending: 2
+- Entries: 26 (24 filed, 2 inbox)
+- Named rules/patterns/resources unpacked: 316
+- References: 101 (29 initial + 66 Dot-merged + 6 official guidance); Skills: 73 (57 + 17 Dot-merged − 1 duplicate Emil row)
+- Entries with live demo: 12; reference-only: 12; pending: 2
 
 ## Implemented (live demo)
+
+- Reorder without dragging — `demos/index.html#drag-without-dragging` (31 Dec): original accessibility rule and synthetic ordered-list card, 78 live cards. W3C WAI SC 2.5.7 and APG guidance linked; no repo to fork/star/list. No overlap with generic swipe alternatives or existing explicit reorder-commit note. Isolated Chromium 390px/1440px reduced-motion DOM tests: native-button click and keyboard Enter, identical result with simulated drop, first/last boundary guard, focus retention, status position, canceled and unrelated drops ignored, 44px controls, no horizontal scroll or JavaScript exceptions. No physical touch, real pointer drag, assistive-technology or production conformance test. No animation, network or external dependency required. Source-only guidance; demo code written independently.
 
 - Current-request data and refresh states — `demos/index.html#current-request-refresh` (29 Dec): original synthetic request-race demo. Distinct from pull-to-refresh motion, skeleton animation and zero/missing data. React documentation and W3C WAI guidance; no repo source to star/fork/list. 77 live cards. Chromium 390px/1440px reduced-motion DOM checks passed: cross-scope skeleton, retained same-scope snapshot, out-of-order success and failure rejection, current failure/retry, confirmed empty, offline invalidation/recovery, visible keyboard focus, 16px select, 44px buttons, no horizontal overflow or JS errors. Scoped status role and busy attribute checked; no real network or assistive-technology test. No chart/gauge, signed values or motion required for this card..
 

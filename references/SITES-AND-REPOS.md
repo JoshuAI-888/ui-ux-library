@@ -213,3 +213,8 @@ Use for accessible status feedback without focus displacement. [Original demo](.
 ## Reanimate (skill reference)
 - https://github.com/NiazMorshed2007/reanimate · motion verification · [MIT tool](https://github.com/NiazMorshed2007/reanimate/blob/3f7a55a2986a84ca2173e86ee9127eefe31d046d/LICENSE); reference-specific rights separate · verified 2026-12-30.
 See the existing [canonical skill entry](../categories/motion-transitions.md#reanimate) for capture settings, independent geometry checks, maturity and trial restrictions. This cross-link is not a second catalogue row.
+
+## W3C WAI — dragging movements and rearrangeable listbox
+- https://www.w3.org/WAI/WCAG22/Understanding/dragging-movements.html · official WCAG 2.2 guidance · [W3C Document License](https://www.w3.org/WAI/about/using-wai-material/) · verified 2026-12-31.
+- https://www.w3.org/WAI/ARIA/apg/patterns/listbox/examples/listbox-rearrangeable/ · illustrative ARIA APG example, not production-ready · same licence, reference only.
+Use these when an interface requires drag-to-reorder. Include ordinary click/tap alternatives independent of keyboard shortcuts; preserve item identity and focus. [Original demo](../demos/index.html#drag-without-dragging); no WAI code reproduced.

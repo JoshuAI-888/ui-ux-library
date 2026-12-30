@@ -31,3 +31,9 @@ UX principles — build order, failure states, Fitts, Jakob's law, spacing.
 - Source: Seed principles — https://facebook.com/reel/1297190012534063/
 - Implementation: demo | Verified: 2026-12-24
 - How to use: Fitts full-width drag, hierarchy, one accent (Von Restorff), object constancy, snapping, tabular figures, animate only the delta, inertia. Demo: [demos/index.html#age-picker](../demos/index.html#age-picker).
+
+## Reorder without dragging
+- Sources: [W3C WAI, WCAG 2.2 SC 2.5.7](https://www.w3.org/WAI/WCAG22/Understanding/dragging-movements.html); [WAI ARIA APG, rearrangeable listbox](https://www.w3.org/WAI/ARIA/apg/patterns/listbox/examples/listbox-rearrangeable/).
+- Licence: [W3C Document License](https://www.w3.org/WAI/about/using-wai-material/); guidance linked only; original code, no copied example. Verified: 2026-12-31. Maturity: isolated working example; assistive-technology and physical touch tests not claimed.
+- How to use: Provide visible click/tap Move up and Move down controls when drag reorders a list. Use the same stable-ID move operation for both paths, keep focus with the moved item, announce its final position, and do not change order on canceled drag or animation completion. Keyboard shortcuts alone are not sufficient pointer alternatives. Essential dragging and unchanged browser-native dragging are scoped exceptions to SC 2.5.7. This example uses native list and button semantics, not a custom listbox. Distinguish active identity from rank; a drag preview never writes the committed order.
+- Demo: [Reorder without dragging](../demos/index.html#drag-without-dragging). For each path verify identical final order, focus retention, first/last boundaries and canceled or invalid drops. No GitHub repo source to star, fork or list.
