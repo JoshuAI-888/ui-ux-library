@@ -40,7 +40,7 @@ in the same run, deduped by source URL/title.
 
 Strong on agent-built web UI: anti-slop, motion/micro-interactions,
 dashboards, hero/polish, component sources. Not yet complete: WCAG depth,
-form validation, data-table/chart encoding, UX writing, information
+broader form validation, data-table/chart encoding, UX writing, information
 architecture, native mobile, design tokens, performance budgets, i18n,
 user research. Skills named here are verified but **not installed**;
 trial Impeccable first, only with the owner's approval. Paid source/prompts are
@@ -49,7 +49,7 @@ never copied — patterns are paraphrased and reimplemented originally.
 ## Viewing / GitHub Pages
 
 - Local: open `docs/index.html` (overview + references) or
-  `demos/index.html` (78 live examples) — relative paths only, no build step.
+  `demos/index.html` (79 live examples) — relative paths only, no build step.
 - GitHub Pages: Settings → Pages → deploy from branch `main`, folder `/` (root; root index.html redirects to docs/, so demos/ and categories/ links resolve)
   (`.nojekyll` included). The gallery and category files are linked relatively
   and work from Pages or a local checkout alike.

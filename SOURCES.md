@@ -44,3 +44,10 @@ Scan date: 2026-12-24. Own-words paraphrase; source URLs retained. Limits stated
 |---|---|---|---|---|---|
 | [W3C WAI dragging movements](https://www.w3.org/WAI/WCAG22/Understanding/dragging-movements.html) | official guidance | 2026-12-31 | Reference | W3C Document License | Link only; original implementation |
 | [W3C WAI rearrangeable listbox](https://www.w3.org/WAI/ARIA/apg/patterns/listbox/examples/listbox-rearrangeable/) | illustrative guidance | 2026-12-31 | Reference | W3C Document License | No APG code copied; target AT testing required |
+
+## Verified addition — 2027-01-01
+| Source | Type | Last verified | Watch status | Licence | Limits |
+|---|---|---|---|---|---|
+| [GOV.UK Design System — Recover from validation errors](https://design-system.service.gov.uk/patterns/validation/) | official guidance | 2027-01-01 | Reference | [Open Government Licence v3.0; except where otherwise stated; guidance reference only](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/) | Link only; original local demo; no AT conformance claim |
+| [GOV.UK Design System — Error summary](https://design-system.service.gov.uk/components/error-summary/) | official guidance | 2027-01-01 | Reference | [Open Government Licence v3.0; except where otherwise stated; guidance reference only](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/) | Link only; original local demo; no AT conformance claim |
+| [W3C WAI — Form user notifications](https://www.w3.org/WAI/tutorials/forms/notifications/) | official guidance | 2027-01-01 | Reference | [W3C Document License; guidance reference only](https://www.w3.org/WAI/about/using-wai-material/) | Link only; original local demo; no AT conformance claim |

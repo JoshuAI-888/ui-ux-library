@@ -1,13 +1,15 @@
 # Implementation tracker
 
-Verified 2026-12-31. Demo gallery: `demos/index.html` (self-contained, no external deps).
+Verified 2027-01-01. Demo gallery: `demos/index.html` (self-contained, no external deps).
 
-- Entries: 26 (24 filed, 2 inbox)
-- Named rules/patterns/resources unpacked: 316
-- References: 101 (29 initial + 66 Dot-merged + 6 official guidance); Skills: 73 (57 + 17 Dot-merged − 1 duplicate Emil row)
-- Entries with live demo: 12; reference-only: 12; pending: 2
+- Entries: 27 (25 filed, 2 inbox)
+- Named rules/patterns/resources unpacked: 317
+- References: 104 (29 initial + 66 Dot-merged + 9 official guidance); Skills: 73 (57 + 17 Dot-merged − 1 duplicate Emil row)
+- Entries with live demo: 13; reference-only: 13; pending: 1
 
 ## Implemented (live demo)
+
+- Recoverable form validation — `demos/index.html#recoverable-form-validation` (1 Jan 2027): synthetic form with explicit submit, retained draft and linked error summary. Distinct from error-shake and generic failure states; no duplicate. Three official guidance references; no repo to fork/star/list. No client data collection or network/persistence. Chromium 390px/1440px reduced-motion DOM checks: no pre-submit errors, two/one/zero error flow, consistent links and description IDs, focus outline, retained valid and invalid inputs, local success and repeat-failure preservation, integer boundary/decimal rejection, native keyboard submit, mobile filter and 44px controls, 16px inputs, no horizontal scroll or JS exceptions. This local fixture needs no network loading/offline state; no real mobile, screen-reader or backend tests.
 
 - Reorder without dragging — `demos/index.html#drag-without-dragging` (31 Dec): original accessibility rule and synthetic ordered-list card, 78 live cards. W3C WAI SC 2.5.7 and APG guidance linked; no repo to fork/star/list. No overlap with generic swipe alternatives or existing explicit reorder-commit note. Isolated Chromium 390px/1440px reduced-motion DOM tests: native-button click and keyboard Enter, identical result with simulated drop, first/last boundary guard, focus retention, status position, canceled and unrelated drops ignored, 44px controls, no horizontal scroll or JavaScript exceptions. No physical touch, real pointer drag, assistive-technology or production conformance test. No animation, network or external dependency required. Source-only guidance; demo code written independently.
 
@@ -51,7 +53,7 @@ Verified 2026-12-31. Demo gallery: `demos/index.html` (self-contained, no extern
 - Den patterns beyond demo subset (loading screens, 3D/globe/helix effects, CTA/footer variants): named in catalogue, demo subset only.
 - janm_ux 43 resources: reference links, not reimplemented.
 - Skills (Impeccable, transitions.dev, GSAP, Make Interfaces, charles-skills): verified, NOT installed; trial Impeccable first after owner approval.
-- Gaps not yet catalogued: WCAG accessibility depth, form validation, data-table/chart encoding, UX writing, IA, design tokens, performance budgets, i18n, research/testing. Native mobile partially filled 24 Dec by Dot references; SwiftUI/Apple patterns now have HTML-approximation demos (glass material, swipe actions, toggle/stepper, Dynamic Island, 44pt targets).
+- Gaps remaining: WCAG accessibility depth, broader form validation, data-table/chart encoding, UX writing, IA, design tokens, performance budgets, i18n, research/testing. Native mobile partially filled 24 Dec by Dot references; SwiftUI/Apple patterns now have HTML-approximation demos (glass material, swipe actions, toggle/stepper, Dynamic Island, 44pt targets).
 - Unfiled Facebook saves (~2,285): UX/UI items may sit there; newest-100 triage would surface them.
 
 ## Sync rule

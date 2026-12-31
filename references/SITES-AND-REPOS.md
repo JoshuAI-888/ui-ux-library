@@ -218,3 +218,10 @@ See the existing [canonical skill entry](../categories/motion-transitions.md#rea
 - https://www.w3.org/WAI/WCAG22/Understanding/dragging-movements.html · official WCAG 2.2 guidance · [W3C Document License](https://www.w3.org/WAI/about/using-wai-material/) · verified 2026-12-31.
 - https://www.w3.org/WAI/ARIA/apg/patterns/listbox/examples/listbox-rearrangeable/ · illustrative ARIA APG example, not production-ready · same licence, reference only.
 Use these when an interface requires drag-to-reorder. Include ordinary click/tap alternatives independent of keyboard shortcuts; preserve item identity and focus. [Original demo](../demos/index.html#drag-without-dragging); no WAI code reproduced.
+
+## GOV.UK Design System and W3C WAI — recoverable form validation
+- [GOV.UK Design System — Recover from validation errors](https://design-system.service.gov.uk/patterns/validation/) · [Open Government Licence v3.0; except where otherwise stated; guidance reference only](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/) · verified 2027-01-01.
+- [GOV.UK Design System — Error summary](https://design-system.service.gov.uk/components/error-summary/) · [Open Government Licence v3.0; except where otherwise stated; guidance reference only](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/) · verified 2027-01-01.
+- [W3C WAI — Form user notifications](https://www.w3.org/WAI/tutorials/forms/notifications/) · [W3C Document License; guidance reference only](https://www.w3.org/WAI/about/using-wai-material/) · verified 2027-01-01.
+
+[Original form demo](../demos/index.html#recoverable-form-validation): preserve fields and provide linked, actionable errors; no source examples copied.

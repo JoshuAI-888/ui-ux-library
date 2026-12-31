@@ -23,6 +23,6 @@ Validate after any edit: python3 scripts/validate.py
 
 ## Files
 - index.json: areas[], entries[], references[], skills[], demos[] — every item has id, category, tags (incl. synonyms), use_when, licence; skills add layer+install_route+status; demos add anchor + backlinks.
-- demos/index.html: 78 live demos, filter chips all/motion/micro/principles/hero/dashboard, card id = index demos[].id.
+- demos/index.html: 79 live demos, filter chips all/motion/micro/principles/hero/dashboard, card id = index demos[].id.
 - references/SITES-AND-REPOS.md: investigated sites/repos. SOURCES.md: provenance/watch. IMPLEMENTATION.md: implemented vs pending. METADATA.md: audit + routing tests.
 - skills/ui-ux-library-picker/SKILL.md: picker workflow. CLAUDE.md: Claude-specific rules.

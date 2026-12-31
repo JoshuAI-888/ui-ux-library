@@ -1,7 +1,7 @@
 {
   "library": "UI/UX Library",
   "version": "0.1.0",
-  "verified": "2026-12-31",
+  "verified": "2027-01-01",
   "stack_order": [
     "1 brand kit file",
     "2 AITMPL first check",
@@ -9,17 +9,17 @@
     "4 deploy gate (performance/SEO/GEO)"
   ],
   "counts": {
-    "entries": 26,
-    "sources": 24,
-    "named_items_total": 316,
-    "filed": 24,
+    "entries": 27,
+    "sources": 27,
+    "named_items_total": 317,
+    "filed": 25,
     "inbox": 2,
-    "references": 101,
+    "references": 104,
     "skills": 73,
     "dot_collection_families": 70,
     "dot_starred_only": 10,
     "dot_duplicates_merged": 6,
-    "demos": 78,
+    "demos": 79,
     "areas": 13
   },
   "entries": [
@@ -800,6 +800,58 @@
       ],
       "use_when": "Reordering queues, cards, sections, playlists or prioritised items using a mouse, touch, or keyboard.",
       "area_file": "categories/principles-ux.md"
+    },
+    {
+      "id": "rule-recoverable-form-validation",
+      "title": "Recoverable form validation",
+      "category": "forms-inputs",
+      "kind": "rule",
+      "source_name": "GOV.UK Design System — Recover from validation errors; GOV.UK Design System — Error summary; W3C WAI — Form user notifications",
+      "source_url": "https://design-system.service.gov.uk/patterns/validation/",
+      "source_links": [
+        {
+          "name": "GOV.UK Design System — Recover from validation errors",
+          "url": "https://design-system.service.gov.uk/patterns/validation/",
+          "licence": "Open Government Licence v3.0; except where otherwise stated; guidance reference only",
+          "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        },
+        {
+          "name": "GOV.UK Design System — Error summary",
+          "url": "https://design-system.service.gov.uk/components/error-summary/",
+          "licence": "Open Government Licence v3.0; except where otherwise stated; guidance reference only",
+          "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        },
+        {
+          "name": "W3C WAI — Form user notifications",
+          "url": "https://www.w3.org/WAI/tutorials/forms/notifications/",
+          "licence": "W3C Document License; guidance reference only",
+          "licence_url": "https://www.w3.org/WAI/about/using-wai-material/"
+        }
+      ],
+      "licence": "GOV.UK OGL v3.0 (exceptions apply); W3C Document License; linked guidance, independent demo",
+      "status": "filed",
+      "implementation": "demo",
+      "demo_anchor": "demos/index.html#recoverable-form-validation",
+      "how_to_use": "Validate on submission, retain every attempted answer, and focus a linked error overview when validation fails. Keep actionable messages next to the relevant controls; associate them programmatically, not by colour or animation alone. Separate invalid input from service failures; only report saved after confirmation.",
+      "named_items": 1,
+      "verified": "2027-01-01",
+      "tags": [
+        "forms-inputs",
+        "form validation",
+        "error summary",
+        "inline errors",
+        "accessible forms",
+        "aria-invalid",
+        "aria-describedby",
+        "focus management",
+        "retain values",
+        "submit",
+        "save",
+        "error recovery",
+        "keyboard"
+      ],
+      "use_when": "When editing or submitting structured settings, data entries, or multi-field forms.",
+      "area_file": "categories/forms-inputs.md"
     }
   ],
   "references": [
@@ -3339,6 +3391,96 @@
       "status": "reference",
       "area_file": "categories/principles-ux.md",
       "demo_anchor": "demos/index.html#drag-without-dragging"
+    },
+    {
+      "id": "ref-govuk-recover-validation",
+      "name": "GOV.UK Design System — Recover from validation errors",
+      "url": "https://design-system.service.gov.uk/patterns/validation/",
+      "type": "guidance",
+      "licence": "Open Government Licence v3.0; except where otherwise stated; guidance reference only (see https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/)",
+      "summary": "Preserve attempted answers and avoid unnecessary interruption; authoritative validation remains server-side.",
+      "mentioned_by": "Official guidance",
+      "verified": "2027-01-01",
+      "category": "forms-inputs",
+      "tags": [
+        "forms-inputs",
+        "form validation",
+        "error summary",
+        "inline errors",
+        "accessible forms",
+        "aria-invalid",
+        "aria-describedby",
+        "focus management",
+        "retain values",
+        "submit",
+        "save",
+        "error recovery",
+        "keyboard"
+      ],
+      "use_when": "When editing or submitting structured settings, data entries, or multi-field forms.",
+      "status": "reference",
+      "area_file": "categories/forms-inputs.md",
+      "demo_anchor": "demos/index.html#recoverable-form-validation"
+    },
+    {
+      "id": "ref-govuk-error-summary",
+      "name": "GOV.UK Design System — Error summary",
+      "url": "https://design-system.service.gov.uk/components/error-summary/",
+      "type": "guidance",
+      "licence": "Open Government Licence v3.0; except where otherwise stated; guidance reference only (see https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/)",
+      "summary": "Focus the error overview after failed submission and provide links to the affected fields.",
+      "mentioned_by": "Official guidance",
+      "verified": "2027-01-01",
+      "category": "forms-inputs",
+      "tags": [
+        "forms-inputs",
+        "form validation",
+        "error summary",
+        "inline errors",
+        "accessible forms",
+        "aria-invalid",
+        "aria-describedby",
+        "focus management",
+        "retain values",
+        "submit",
+        "save",
+        "error recovery",
+        "keyboard"
+      ],
+      "use_when": "When editing or submitting structured settings, data entries, or multi-field forms.",
+      "status": "reference",
+      "area_file": "categories/forms-inputs.md",
+      "demo_anchor": "demos/index.html#recoverable-form-validation"
+    },
+    {
+      "id": "ref-wai-form-notifications",
+      "name": "W3C WAI — Form user notifications",
+      "url": "https://www.w3.org/WAI/tutorials/forms/notifications/",
+      "type": "guidance",
+      "licence": "W3C Document License; guidance reference only (see https://www.w3.org/WAI/about/using-wai-material/)",
+      "summary": "Pair field-specific explanations with an overall outcome and announce success.",
+      "mentioned_by": "Official guidance",
+      "verified": "2027-01-01",
+      "category": "forms-inputs",
+      "tags": [
+        "forms-inputs",
+        "form validation",
+        "error summary",
+        "inline errors",
+        "accessible forms",
+        "aria-invalid",
+        "aria-describedby",
+        "focus management",
+        "retain values",
+        "submit",
+        "save",
+        "error recovery",
+        "keyboard"
+      ],
+      "use_when": "When editing or submitting structured settings, data entries, or multi-field forms.",
+      "status": "reference",
+      "area_file": "categories/forms-inputs.md",
+      "demo_anchor": "demos/index.html#recoverable-form-validation"
     }
   ],
   "skills": [
@@ -6725,6 +6867,40 @@
         "ref-wai-reorder-focus"
       ],
       "skill_ids": []
+    },
+    {
+      "id": "recoverable-form-validation",
+      "title": "Recoverable form validation",
+      "demo_filter": "micro",
+      "category": "forms-inputs",
+      "area_file": "categories/forms-inputs.md",
+      "anchor": "demos/index.html#recoverable-form-validation",
+      "source": "GOV.UK Design System and W3C WAI (guidance only)",
+      "how_to_use": "Validate on submission, retain every attempted answer, and focus a linked error overview when validation fails. Keep actionable messages next to the relevant controls; associate them programmatically, not by colour or animation alone. Separate invalid input from service failures; only report saved after confirmation.",
+      "tags": [
+        "forms-inputs",
+        "form validation",
+        "error summary",
+        "inline errors",
+        "accessible forms",
+        "aria-invalid",
+        "aria-describedby",
+        "focus management",
+        "retain values",
+        "submit",
+        "save",
+        "error recovery",
+        "keyboard"
+      ],
+      "entry_ids": [
+        "rule-recoverable-form-validation"
+      ],
+      "reference_ids": [
+        "ref-govuk-recover-validation",
+        "ref-govuk-error-summary",
+        "ref-wai-form-notifications"
+      ],
+      "skill_ids": []
     }
   ],
   "taxonomy": {
@@ -6833,10 +7009,10 @@
         "micro-interactions"
       ],
       "counts": {
-        "entries": 0,
-        "references": 2,
+        "entries": 1,
+        "references": 5,
         "skills": 2,
-        "demos": 0
+        "demos": 1
       }
     },
     {

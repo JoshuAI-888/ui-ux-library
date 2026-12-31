@@ -215,6 +215,23 @@ button.ghost{background:transparent;color:var(--ink);border:1px solid var(--line
 #drag-without-dragging .grab{cursor:grab;display:inline-block;color:var(--acc);padding:6px 0;min-height:32px}
 #drag-without-dragging .rstatus{min-height:3em;margin:0;color:var(--ink)}
 #drag-without-dragging li[data-drop=true]{outline:2px dashed var(--acc);outline-offset:1px}
+
+#recoverable-form-validation{min-width:0;scroll-margin-top:180px}
+#recoverable-form-validation .rv-stage{display:block;min-width:0;padding:12px}
+#recoverable-form-validation .rv-form{display:grid;gap:9px;min-width:0}
+#recoverable-form-validation label{font-weight:600}
+#recoverable-form-validation input{width:100%;min-width:0;font:inherit;border:1px solid var(--mut);background:#0b0d11;color:var(--ink);border-radius:8px;padding:9px;min-height:44px;scroll-margin-top:180px}
+#recoverable-form-validation input[aria-invalid=true]{border:2px solid var(--bad)}
+#recoverable-form-validation p{margin:0;overflow-wrap:anywhere}
+#recoverable-form-validation .rv-hint{color:var(--mut);font-size:14px}
+#recoverable-form-validation .rv-error{color:var(--bad);font-size:14px}
+#recoverable-form-validation .rv-summary{border-left:4px solid var(--bad);padding:10px;background:var(--card);border-radius:4px;scroll-margin-top:180px;overflow-wrap:anywhere}
+#recoverable-form-validation .rv-summary:focus{outline:3px solid var(--acc2);outline-offset:2px}
+#recoverable-form-validation .rv-summary ul{padding-left:22px;margin:6px 0 0}
+#recoverable-form-validation a{color:var(--acc)}
+#recoverable-form-validation .rv-summary a{display:block;padding:10px 0;min-height:44px}
+#recoverable-form-validation button{min-height:44px;font-size:16px}
+#recoverable-form-validation .rv-result{margin-top:10px;padding-top:10px;border-top:1px solid var(--line);overflow-wrap:anywhere}
 </style></head><body>
 <header><h1>UI/UX Library — live demos</h1>
 <p>Original vanilla CSS/JS implementations of the named rules and patterns in
@@ -645,6 +662,33 @@ Springs, 200–400ms, reduced-motion respected, keyboard focus visible.</p></hea
 </ol><p id="reorder-status" class="rstatus" role="status" aria-atomic="true">Ready. Three tasks.</p><button class="ghost" type="button" id="reorder-reset">Reset order</button></div>
 <details><summary>Code</summary><p>Use the card-scoped CSS and script in page source. The native HTML drag path targets desktop; touch users can tap the explicit controls.</p><pre></pre><button class="ghost copy">Copy stage HTML</button></details>
 </article>
+
+<article class="card" id="recoverable-form-validation" data-cat="micro" data-text="form validation recoverable error summary inline messages aria-invalid focus submit save retain values keyboard accessibility">
+<h3>Recoverable form validation</h3>
+<div class="src">Sources: <a href="https://design-system.service.gov.uk/patterns/validation/">GOV.UK validation</a> · <a href="https://design-system.service.gov.uk/components/error-summary/">error summary</a> · <a href="https://www.w3.org/WAI/tutorials/forms/notifications/">W3C WAI form notifications</a></div>
+<p class="how">Try submitting the sample settings as-is. Correct the errors from their links, then submit again. All values stay in place. Nothing leaves this page.</p>
+<div class="stage rv-stage">
+<form id="rv-form" class="rv-form" novalidate>
+<section id="rv-summary" class="rv-summary" tabindex="-1" aria-labelledby="rv-summary-title" hidden>
+<strong id="rv-summary-title"></strong><p class="rv-hint">From the last submission. Edit and retry.</p><ul id="rv-list"></ul>
+</section>
+<label for="rv-title">View title (required)</label>
+<input id="rv-title" required autocomplete="off" maxlength="60">
+<p id="rv-title-error" class="rv-error" hidden></p>
+<label for="rv-interval">Refresh interval (required)</label>
+<p id="rv-interval-hint" class="rv-hint">Whole minutes, 1 to 60.</p>
+<input id="rv-interval" required inputmode="numeric" autocomplete="off" value="0" aria-describedby="rv-interval-hint">
+<p id="rv-interval-error" class="rv-error" hidden></p>
+<label for="rv-note">Note (optional)</label>
+<input id="rv-note" autocomplete="off" maxlength="80" value="Morning view">
+<button id="rv-submit" class="act" type="submit" disabled>Save sample settings</button>
+<p id="rv-status" role="status" aria-atomic="true">Nothing saved yet.</p>
+</form>
+<p id="rv-result" class="rv-result">Last accepted values: none.</p>
+</div>
+<details><summary>Code</summary><p>Includes original scoped CSS and JS in this page. The sample is local only; authoritative validation and persistence are separate production requirements.</p><pre></pre><button class="ghost copy" type="button">Copy stage HTML</button></details>
+</article>
+
 </main>
 <footer style="max-width:1200px;margin:auto;padding:0 20px 32px;color:var(--mut)">
 Sources retained per card; patterns paraphrased and reimplemented originally.
@@ -860,6 +904,49 @@ function easeIt(){document.querySelectorAll('.ease .ball').forEach(b=>{
  list.addEventListener("dragend",clearDrag);
  document.querySelector("#reorder-reset").addEventListener("click",()=>{clearDrag();order=initial.slice();render();status.textContent="Original order restored."});
  render();
+})();
+</script>
+
+<script>
+(()=>{
+ const form=document.querySelector("#rv-form"),overview=document.querySelector("#rv-summary"),
+ heading=document.querySelector("#rv-summary-title"),list=document.querySelector("#rv-list"),
+ status=document.querySelector("#rv-status"),result=document.querySelector("#rv-result");
+ const title=document.querySelector("#rv-title"),interval=document.querySelector("#rv-interval"),note=document.querySelector("#rv-note");
+ let saved=null;
+ const fields=[{el:title,hint:null,message:"Enter a view title.",valid:v=>v.trim().length>0&&v.length<=60},
+ {el:interval,hint:"rv-interval-hint",message:"Refresh interval must be a whole number from 1 to 60.",valid:v=>/^\d+$/.test(v.trim())&&Number(v)>=1&&Number(v)<=60}];
+ function renderErrors(){
+   list.replaceChildren();
+   let count=0;
+   for(const f of fields){
+     const invalid=!f.valid(f.el.value),msg=document.querySelector("#"+f.el.id+"-error");
+     msg.textContent=invalid?f.message:"";msg.hidden=!invalid;
+     if(invalid)f.el.setAttribute("aria-invalid","true");else f.el.removeAttribute("aria-invalid");
+     const described=[f.hint,invalid?msg.id:null].filter(Boolean).join(" ");
+     if(described)f.el.setAttribute("aria-describedby",described);else f.el.removeAttribute("aria-describedby");
+     if(invalid){
+       const item=document.createElement("li"),link=document.createElement("a");
+       link.href="#"+f.el.id;link.textContent=f.message;
+       link.addEventListener("click",event=>{event.preventDefault();f.el.focus();f.el.scrollIntoView({block:"center",behavior:"instant"});});
+       item.append(link);list.append(item);count++;
+     }
+   }
+   overview.hidden=count===0;heading.textContent=count+" "+(count===1?"field needs":"fields need")+" attention";
+   return count;
+ }
+ form.addEventListener("submit",event=>{
+   event.preventDefault();
+   if(renderErrors()){
+     status.textContent="Not saved. Correct the fields and try again.";
+     overview.focus();overview.scrollIntoView({block:"center",behavior:"instant"});return;
+   }
+   saved={title:title.value.trim(),interval:Number(interval.value),note:note.value};
+   result.textContent="Last accepted values: "+saved.title+" · "+saved.interval+" min · "+(saved.note||"No note");
+   status.textContent="Sample accepted locally. No data sent or persisted.";
+ });
+ form.addEventListener("input",()=>{status.textContent="Draft changed; not saved. Submit to check.";});
+ document.querySelector("#rv-submit").disabled=false;
 })();
 </script>
 </body></html>
